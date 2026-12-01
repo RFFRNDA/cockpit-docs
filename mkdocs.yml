@@ -1,0 +1,98 @@
+site_name: PAL Cockpit Docs
+site_description: Dokumentasi pengguna dan referensi portal PAL Cockpit.
+repo_url: https://github.com/Wafxd/cockpit-docs
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: id
+  palette:
+    - scheme: default
+      primary: black
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Ganti ke mode gelap
+    - scheme: slate
+      primary: black
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Ganti ke mode terang
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+
+nav:
+  - User Manual:
+      - Beranda: index.md
+      - Getting Started: getting-started.md
+  - Scripting API:
+    - Ringkasan & Lingkungan: reference/index.md
+    - Inti & Autentikasi:
+      - Ship Monitor: reference/ship_monitor.md
+      - Custom Auth: reference/custom_auth.md
+      - Audit: reference/audit.md
+      - Inbox: reference/inbox.md
+      - Token Manager: reference/token_manager.md
+      - Integration: reference/integration.md
+    - Proyek & Monitoring:
+      - Monitoring: reference/monitoring.md
+      - Pinishi: reference/pinishi.md
+      - Localization: reference/localization.md
+      - CEO Direction: reference/ceo_direction.md
+      - National Consolidator: reference/national_consolidator.md
+      - Agile: reference/agile.md
+    - Keuangan & Akuntansi:
+      - Finance: reference/finance.md
+      - Account Payable: reference/account_payable.md
+      - Account Receivable: reference/account_receivable.md
+      - Budget Cash: reference/budget_cash.md
+      - Currency: reference/currency.md
+      - Gl Analytics: reference/gl_analytics.md
+      - Project Finance: reference/project_finance.md
+      - Fraud Detection: reference/fraud_detection.md
+    - Pengadaan, Gudang & Risiko:
+      - SCM: reference/scm.md
+      - Import Monitoring: reference/import_monitoring.md
+      - Price Reference: reference/price_reference.md
+      - Warehouse: reference/warehouse.md
+    - Pendanaan & Investasi:
+      - Financing Partner: reference/financing_partner.md
+      - Investment Marketplace: reference/investment_marketplace.md
+      - Investment Portfolio: reference/investment_portfolio.md
+      - Escrow: reference/escrow.md
+      - Risk Engine: reference/risk_engine.md
+      - Payment Gateway: reference/payment_gateway.md
+      - Investor Relation: reference/investor_relation.md
+      - Shipfund: reference/shipfund.md
+    - AI, SDM & Eksekutif:
+      - AI Core: reference/ai_core.md
+      - Agent Insight: reference/agent_insight.md
+      - Executive: reference/executive.md
+      - Media Monitoring: reference/media_monitoring.md
+      - Secretary: reference/secretary.md
+      - Marketing: reference/marketing.md
+      - HCM System: reference/hcm_system.md

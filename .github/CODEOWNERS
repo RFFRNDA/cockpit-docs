@@ -1,0 +1,3 @@
+# Semua perubahan konfigurasi utama dan folder hasil static export wajib review maintainer
+/mkdocs.yml          @Wafxd
+/docs/reference/     @Wafxd
