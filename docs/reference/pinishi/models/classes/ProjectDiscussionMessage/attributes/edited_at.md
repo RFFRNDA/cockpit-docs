@@ -1,0 +1,7 @@
+# edited_at
+
+## Definition
+
+- **Type:** Attribute
+- **Namespace:** `pinishi.models`
+- **Class:** `ProjectDiscussionMessage`

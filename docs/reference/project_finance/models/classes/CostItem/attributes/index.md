@@ -1,0 +1,30 @@
+# Attributes (CostItem)
+
+| Attribute | Annotation | Description |
+| :--- | :--- | :--- |
+| [actual](actual.md) | - | - |
+| [actual_progress](actual_progress.md) | - | - |
+| [actual_quantity](actual_quantity.md) | - | - |
+| [actual_step](actual_step.md) | - | - |
+| [cash_bridge_classification](cash_bridge_classification.md) | - | - |
+| [cost_per_unit](cost_per_unit.md) | - | - |
+| [name](name.md) | - | - |
+| [name_override](name_override.md) | - | - |
+| [pillar](pillar.md) | - | - |
+| [pillar_class](pillar_class.md) | - | - |
+| [pl_classification](pl_classification.md) | - | - |
+| [planned](planned.md) | - | - |
+| [planned_progress](planned_progress.md) | - | - |
+| [planned_step](planned_step.md) | - | - |
+| [planned_step_override](planned_step_override.md) | - | - |
+| [procurement_start](procurement_start.md) | - | - |
+| [procurement_start_override](procurement_start_override.md) | - | - |
+| [project](project.md) | - | - |
+| [purchasing_plan](purchasing_plan.md) | - | - |
+| [quantity](quantity.md) | - | - |
+| [sequence_used_target_date](sequence_used_target_date.md) | - | - |
+| [sequence_used_target_date_override](sequence_used_target_date_override.md) | - | - |
+| [sequence_used_target_event](sequence_used_target_event.md) | - | - |
+| [sequence_used_target_event_override](sequence_used_target_event_override.md) | - | - |
+| [stage](stage.md) | - | - |
+| [wbs_element](wbs_element.md) | - | - |

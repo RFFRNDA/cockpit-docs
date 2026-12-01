@@ -1,0 +1,30 @@
+# Attributes (custom_auth.models)
+
+| Attribute | Annotation | Description |
+| :--- | :--- | :--- |
+| [ACCESS_CHUNK](ACCESS_CHUNK.md) | - | - |
+| [ACTION_ADD](ACTION_ADD.md) | - | - |
+| [ACTION_CHANGE](ACTION_CHANGE.md) | - | - |
+| [ACTION_CHOICES](ACTION_CHOICES.md) | - | - |
+| [ACTION_DELETE](ACTION_DELETE.md) | - | - |
+| [ACTION_EDIT](ACTION_EDIT.md) | - | - |
+| [ACTION_RANK](ACTION_RANK.md) | - | - |
+| [ACTION_VIEW](ACTION_VIEW.md) | - | - |
+| [DENY_RANK](DENY_RANK.md) | - | - |
+| [EFFECT_ALLOW](EFFECT_ALLOW.md) | - | - |
+| [EFFECT_CHOICES](EFFECT_CHOICES.md) | - | - |
+| [EFFECT_DENY](EFFECT_DENY.md) | - | - |
+| [FOLDS_AS_SCOPES](FOLDS_AS_SCOPES.md) | - | - |
+| [JATAH_ALLOW_KEYS](JATAH_ALLOW_KEYS.md) | - | - |
+| [JATAH_DENY_KEYS](JATAH_DENY_KEYS.md) | - | - |
+| [LEVEL_CHOICES](LEVEL_CHOICES.md) | - | - |
+| [LEVEL_NONE](LEVEL_NONE.md) | - | - |
+| [LEVEL_RANK](LEVEL_RANK.md) | - | - |
+| [MODULES](MODULES.md) | - | - |
+| [NARROWING_DENY](NARROWING_DENY.md) | - | - |
+| [RENAMED_ROLES](RENAMED_ROLES.md) | - | - |
+| [RINGKAS_LEVEL](RINGKAS_LEVEL.md) | - | - |
+| [role_duplicated](role_duplicated.md) | - | - |
+| [role_merged](role_merged.md) | - | - |
+| [WHATSAPP_NUMBER](WHATSAPP_NUMBER.md) | - | - |
+| [WILDCARD](WILDCARD.md) | - | - |

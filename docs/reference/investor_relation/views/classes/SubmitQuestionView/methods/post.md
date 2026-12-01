@@ -1,0 +1,17 @@
+# post
+
+## Definition
+
+- **Type:** Method
+- **Namespace:** `investor_relation.views`
+- **Class:** `SubmitQuestionView`
+
+```python
+def post(request)
+```
+
+## Parameters
+
+| Parameter | Type | Default |
+| :--- | :--- | :--- |
+| `request` | - | - |

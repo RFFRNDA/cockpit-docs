@@ -1,0 +1,33 @@
+# Attributes (GLEntry)
+
+| Attribute | Annotation | Description |
+| :--- | :--- | :--- |
+| [account](account.md) | - | - |
+| [account_code](account_code.md) | - | - |
+| [amount_in_currency](amount_in_currency.md) | - | - |
+| [analytic_account](analytic_account.md) | - | - |
+| [cost_center](cost_center.md) | - | - |
+| [cost_center_code](cost_center_code.md) | - | - |
+| [credit](credit.md) | - | - |
+| [currency](currency.md) | - | - |
+| [currency_rate](currency_rate.md) | - | - |
+| [date](date.md) | - | - |
+| [debit](debit.md) | - | - |
+| [fa_object_asset_name](fa_object_asset_name.md) | - | - |
+| [fa_object_code](fa_object_code.md) | - | - |
+| [fund_code](fund_code.md) | - | - |
+| [id_number](id_number.md) | - | - |
+| [journal](journal.md) | - | - |
+| [journal_entry](journal_entry.md) | - | - |
+| [label](label.md) | - | - |
+| [number_payment](number_payment.md) | - | - |
+| [objects](objects.md) | - | - |
+| [partner](partner.md) | - | - |
+| [project](project.md) | - | - |
+| [project_code](project_code.md) | - | - |
+| [quantity](quantity.md) | - | - |
+| [reference](reference.md) | - | - |
+| [status](status.md) | - | - |
+| [voucher_text](voucher_text.md) | - | - |
+| [voucher_type](voucher_type.md) | - | - |
+| [wbs](wbs.md) | - | - |

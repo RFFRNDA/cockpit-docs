@@ -1,0 +1,7 @@
+# pic_user
+
+## Definition
+
+- **Type:** Attribute
+- **Namespace:** `localization.models`
+- **Class:** `Obstacle`

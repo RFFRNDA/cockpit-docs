@@ -1,0 +1,19 @@
+# Yard
+
+A yard or site where a project's work happens; one project may use several.
+
+## Definition
+
+- **Type:** Class
+- **Namespace:** `pinishi.models`
+- **Bases:** `NamedLookup`
+
+```python
+class Yard
+```
+
+## Nested Classes
+
+| Class | Description |
+| :--- | :--- |
+| `Meta` | - |

@@ -1,0 +1,7 @@
+# amount
+
+## Definition
+
+- **Type:** Attribute
+- **Namespace:** `finance.models`
+- **Class:** `FacilityLimit`

@@ -1,0 +1,23 @@
+# EscrowDashboardView
+
+## Definition
+
+- **Type:** Class
+- **Namespace:** `escrow.views`
+- **Bases:** `TemplateView`
+
+```python
+class EscrowDashboardView
+```
+
+## Attributes
+
+| Attribute | Description |
+| :--- | :--- |
+| [template_name](attributes/template_name.md) | - |
+
+## Methods
+
+| Method | Description |
+| :--- | :--- |
+| [get_context_data](methods/get_context_data.md) | - |

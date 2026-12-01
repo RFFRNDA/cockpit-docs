@@ -1,0 +1,7 @@
+# investor_type
+
+## Definition
+
+- **Type:** Attribute
+- **Namespace:** `investment_marketplace.models`
+- **Class:** `Investor`

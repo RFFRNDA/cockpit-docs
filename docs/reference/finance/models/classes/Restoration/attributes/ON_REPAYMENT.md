@@ -1,0 +1,7 @@
+# ON_REPAYMENT
+
+## Definition
+
+- **Type:** Attribute
+- **Namespace:** `finance.models`
+- **Class:** `Restoration`

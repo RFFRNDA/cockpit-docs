@@ -1,0 +1,7 @@
+# why
+
+## Definition
+
+- **Type:** Attribute
+- **Namespace:** `pinishi.models`
+- **Class:** `MoMAgenda`
