@@ -1,5 +1,6 @@
 site_name: PAL Cockpit Docs
 site_description: Dokumentasi pengguna dan referensi portal PAL Cockpit.
+site_url: https://wafxd.github.io/cockpit-docs/
 repo_url: https://github.com/Wafxd/cockpit-docs
 edit_uri: edit/main/docs/
 
