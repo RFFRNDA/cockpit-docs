@@ -1,5 +1,7 @@
 # question_text
 
+Isi teks pertanyaan yang diajukan investor.
+
 ## Definition
 
 - **Type:** Attribute

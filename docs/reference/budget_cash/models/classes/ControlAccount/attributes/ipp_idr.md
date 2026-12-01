@@ -1,5 +1,7 @@
 # ipp_idr
 
+DecimalField nilai anggaran awal IPP pada versi aktif dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

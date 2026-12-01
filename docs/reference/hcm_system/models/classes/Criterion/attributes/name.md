@@ -1,5 +1,7 @@
 # name
 
+Nama kriteria penilaian di dalam dimensinya.
+
 ## Definition
 
 - **Type:** Attribute

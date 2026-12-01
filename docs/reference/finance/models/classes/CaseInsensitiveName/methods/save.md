@@ -1,5 +1,7 @@
 # save
 
+Menormalisasi `self.name` lewat `clean_name` sebelum memanggil `super().save()`.
+
 ## Definition
 
 - **Type:** Method

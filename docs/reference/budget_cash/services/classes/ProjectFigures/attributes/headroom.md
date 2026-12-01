@@ -1,5 +1,7 @@
 # headroom
 
+Total sisa anggaran (`headroom`) seluruh baris IPP beranggaran dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # currency_score
 
+Skor komponen mata uang (`0.8` untuk USD/EUR dan `0.2` untuk lainnya).
+
 ## Definition
 
 - **Type:** Attribute

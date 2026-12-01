@@ -1,5 +1,7 @@
 # material
 
+Nama material atau komponen pada Purchase Order impor.
+
 ## Definition
 
 - **Type:** Attribute

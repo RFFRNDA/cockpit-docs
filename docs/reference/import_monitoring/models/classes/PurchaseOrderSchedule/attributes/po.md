@@ -1,5 +1,7 @@
 # po
 
+Relasi ForeignKey ke `PurchaseOrder` pemilik jadwal tahapan.
+
 ## Definition
 
 - **Type:** Attribute

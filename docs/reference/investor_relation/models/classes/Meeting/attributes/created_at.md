@@ -1,5 +1,7 @@
 # created_at
 
+Waktu pencatatan jadwal rapat secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

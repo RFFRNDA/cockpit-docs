@@ -1,5 +1,7 @@
 # day
 
+Tanggal pembayaran dari dokumen ERP jika tersedia, atau None.
+
 ## Definition
 
 - **Type:** Attribute

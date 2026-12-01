@@ -1,5 +1,7 @@
 # bank_name
 
+Nama bank penyedia fasilitas kredit bagi vendor.
+
 ## Definition
 
 - **Type:** Attribute

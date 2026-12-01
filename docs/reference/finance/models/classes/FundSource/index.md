@@ -25,10 +25,10 @@ known, and the link, once it is, is a column here.
 
 | Attribute | Description |
 | :--- | :--- |
-| [name](attributes/name.md) | - |
+| [name](attributes/name.md) | CharField nama sumber dana kas yang dikelola Treasury. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint case-insensitive pada `Lower('name')`. |

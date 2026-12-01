@@ -16,13 +16,13 @@ class BoardMember
 
 | Attribute | Description |
 | :--- | :--- |
-| [board](attributes/board.md) | - |
-| [role](attributes/role.md) | - |
-| [user](attributes/user.md) | - |
+| [board](attributes/board.md) | Relasi ke Board tempat pengguna didaftarkan sebagai anggota. |
+| [role](attributes/role.md) | Peran anggota pada papan berdasarkan pilihan Role yaitu reporter atau assignee. |
+| [user](attributes/user.md) | Relasi ke pengguna yang menjadi anggota papan. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
-| `Role` | - |
+| `Meta` | Konfigurasi metadata model untuk menjaga keunikan kombinasi board, user, dan role. |
+| `Role` | Pilihan peran anggota papan yaitu Reporter dan Assignee. |

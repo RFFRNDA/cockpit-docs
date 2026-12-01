@@ -29,10 +29,10 @@ keeps it, moving the source row of a payment whose rate for that day changed.
 
 | Attribute | Description |
 | :--- | :--- |
-| [converter](attributes/converter.md) | - |
+| [converter](attributes/converter.md) | ForeignKey (`CASCADE`) ke `CurrencyConverter` yang bersumber dari baris pembayaran ERP ini. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint pada kombinasi `converter`, `source_table`, dan `source_id`. |

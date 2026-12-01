@@ -29,12 +29,12 @@ which removes it.
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [expiry_date](attributes/expiry_date.md) | - |
-| [facility](attributes/facility.md) | - |
+| [amount](attributes/amount.md) | DecimalField nilai agunan fasilitas kredit dengan validasi tidak negatif. |
+| [expiry_date](attributes/expiry_date.md) | DateField opsional tanggal kedaluwarsa agunan fasilitas. |
+| [facility](attributes/facility.md) | OneToOneField (`CASCADE`) ke `Facility` yang memiliki agunan ini. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi check constraint agar `amount` tidak bernilai negatif. |

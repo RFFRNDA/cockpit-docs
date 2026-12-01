@@ -1,5 +1,7 @@
 # PaymentBatchQuerySet
 
+GuardedQuerySet kustom untuk `PaymentBatch` yang mengelola filter fase proposal, penargetan draft, pengurutan, dan anotasi lini maupun posting ERP.
+
 ## Definition
 
 - **Type:** Class

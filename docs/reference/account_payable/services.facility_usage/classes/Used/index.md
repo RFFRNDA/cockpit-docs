@@ -16,11 +16,11 @@ class Used
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [as_of](attributes/as_of.md) | - |
-| [reason](attributes/reason.md) | - |
-| [uncounted](attributes/uncounted.md) | - |
-| [uncounted_why](attributes/uncounted_why.md) | - |
+| [amount](attributes/amount.md) | Total pemakaian limit fasilitas pada hari acuan, atau None jika belum dapat dihitung. |
+| [as_of](attributes/as_of.md) | Tanggal `as_of` dari daftar bank terbaru yang dibaca untuk fasilitas ini, atau None bila tidak diketahui. |
+| [reason](attributes/reason.md) | Kode alasan ketika `amount` bernilai None (`NO_RULE`, `NO_LISTS`, atau `NO_AMOUNT`), atau string kosong bila terhitung. |
+| [uncounted](attributes/uncounted.md) | Banyaknya item `Use` penahan limit yang tidak memiliki nominal sehingga tidak masuk hitungan `amount`. |
+| [uncounted_why](attributes/uncounted_why.md) | Properti yang memformat jumlah `uncounted` menjadi kalimat keterangan dokumen atau baris tanpa nominal. |
 | [why](attributes/why.md) | `reason` as a sentence, and '' for a facility that has an amount. |
 
 ## Methods

@@ -1,5 +1,7 @@
 # gaps
 
+Tuple nama kolom wajib lengkapi yang masih kosong pada `ObligoLine` terkait.
+
 ## Definition
 
 - **Type:** Attribute

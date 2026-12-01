@@ -1,5 +1,7 @@
 # kind
 
+Kode hasil penempatan atau masalah untuk nomor pembayaran terkait.
+
 ## Definition
 
 - **Type:** Attribute

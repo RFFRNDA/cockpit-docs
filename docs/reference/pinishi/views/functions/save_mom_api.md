@@ -1,5 +1,7 @@
 # save_mom_api
 
+Endpoint API POST untuk membuat atau memperbarui `MoM` beserta seluruh butir `MoMAgenda` terkait dalam format JSON.
+
 ## Definition
 
 - **Type:** Function

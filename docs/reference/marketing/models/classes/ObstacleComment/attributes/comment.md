@@ -1,5 +1,7 @@
 # comment
 
+Isi teks komentar pada kendala.
+
 ## Definition
 
 - **Type:** Attribute

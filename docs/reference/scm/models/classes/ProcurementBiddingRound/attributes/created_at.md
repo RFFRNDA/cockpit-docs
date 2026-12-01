@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp waktu dibuatnya putaran bidding pengadaan.
+
 ## Definition
 
 - **Type:** Attribute

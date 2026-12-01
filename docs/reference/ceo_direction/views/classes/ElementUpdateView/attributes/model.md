@@ -1,5 +1,7 @@
 # model
 
+Model StrategicDirection yang diperbarui oleh view ini.
+
 ## Definition
 
 - **Type:** Attribute

@@ -25,7 +25,7 @@ lihat `PaymentTerm` untuk kasus itu.
 
 | Attribute | Description |
 | :--- | :--- |
-| [DP](attributes/DP.md) | - |
-| [LC](attributes/LC.md) | - |
-| [SKBDN](attributes/SKBDN.md) | - |
-| [TT](attributes/TT.md) | - |
+| [DP](attributes/DP.md) | Pilihan instrumen pembayaran Down Payment (DP). |
+| [LC](attributes/LC.md) | Pilihan instrumen pembayaran Letter of Credit (LC). |
+| [SKBDN](attributes/SKBDN.md) | Pilihan instrumen pembayaran SKBDN. |
+| [TT](attributes/TT.md) | Pilihan instrumen pembayaran Telegraphic Transfer (TT). |

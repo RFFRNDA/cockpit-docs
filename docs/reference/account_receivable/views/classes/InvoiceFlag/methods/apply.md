@@ -1,5 +1,7 @@
 # apply
 
+Menyaring queryset `Invoice` menggunakan aturan watchlist `watchlist.flagged` untuk tanggal hari ini.
+
 ## Definition
 
 - **Type:** Method

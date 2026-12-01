@@ -1,5 +1,7 @@
 # reason
 
+Kode alasan ketika `amount` bernilai None (`NO_RULE`, `NO_LISTS`, atau `NO_AMOUNT`), atau string kosong bila terhitung.
+
 ## Definition
 
 - **Type:** Attribute

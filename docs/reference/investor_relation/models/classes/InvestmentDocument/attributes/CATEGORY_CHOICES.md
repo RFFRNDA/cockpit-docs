@@ -1,5 +1,7 @@
 # CATEGORY_CHOICES
 
+Daftar pilihan kategori dokumen investasi mulai dari CONTRACT hingga SEA_TRIAL.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # CREATED
 
+Konstanta jenis langkah riwayat (`'created'`) untuk pembuatan proposal.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # delete
 
+Menghapus baris PermissionGrant lalu menyegarkan cache akses dan flag admin milik user melalui _segarkan_penerima.
+
 ## Definition
 
 - **Type:** Method

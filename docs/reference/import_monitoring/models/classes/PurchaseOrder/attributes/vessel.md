@@ -1,5 +1,7 @@
 # vessel
 
+Nama kapal pengangkut atau keterangan kargo pengiriman.
+
 ## Definition
 
 - **Type:** Attribute

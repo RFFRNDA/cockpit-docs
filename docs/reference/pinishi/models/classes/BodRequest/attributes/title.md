@@ -1,5 +1,7 @@
 # title
 
+Judul singkat permintaan yang diajukan kepada BoD.
+
 ## Definition
 
 - **Type:** Attribute

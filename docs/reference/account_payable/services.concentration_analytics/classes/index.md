@@ -2,4 +2,4 @@
 
 | Class | Description |
 | :--- | :--- |
-| [ConcentrationAnalyticsService](ConcentrationAnalyticsService/index.md) | - |
+| [ConcentrationAnalyticsService](ConcentrationAnalyticsService/index.md) | Layanan analitik konsentrasi vendor yang mendelegasikan perhitungan Pareto ke `VendorAnalyticsService`. |

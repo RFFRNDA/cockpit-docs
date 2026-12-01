@@ -1,5 +1,7 @@
 # open_count
 
+Jumlah `APEntry` berstatus open milik vendor.
+
 ## Definition
 
 - **Type:** Attribute

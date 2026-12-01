@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan judul halaman `'Ubah Cash Flow Entry'` ke dalam konteks template.
+
 ## Definition
 
 - **Type:** Method

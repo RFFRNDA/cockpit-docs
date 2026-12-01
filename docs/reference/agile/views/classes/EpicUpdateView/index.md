@@ -1,5 +1,7 @@
 # EpicUpdateView
 
+UpdateView untuk memperbarui data satu Epic menggunakan EpicForm.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class EpicUpdateView
 
 | Attribute | Description |
 | :--- | :--- |
-| [form_class](attributes/form_class.md) | - |
-| [model](attributes/model.md) | - |
+| [form_class](attributes/form_class.md) | Kelas form EpicForm yang digunakan untuk menyunting epic. |
+| [model](attributes/model.md) | Model Epic yang diperbarui oleh view ini. |

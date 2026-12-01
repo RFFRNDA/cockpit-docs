@@ -1,5 +1,7 @@
 # currency_dashboard
 
+Mengembalikan distribusi jumlah entri dan total nominal per mata uang serta peta eksposur tiap mata uang.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # api_add_po
 
+Endpoint POST untuk membuat atau memperbarui `PurchaseOrder` beserta jadwal awal semua tahapnya serta mencatat `NotificationAlert`.
+
 ## Definition
 
 - **Type:** Function

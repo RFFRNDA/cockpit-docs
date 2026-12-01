@@ -1,5 +1,7 @@
 # get
 
+Menangani permintaan GET dengan mengalihkan pengunjung tanpa sesi ke halaman login apabila canvas bernilai True.
+
 ## Definition
 
 - **Type:** Method

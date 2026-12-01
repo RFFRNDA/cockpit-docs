@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [User](User.md) | - | - |
+| [User](User.md) | - | Model user aktif Django yang diperoleh melalui get_user_model(). |

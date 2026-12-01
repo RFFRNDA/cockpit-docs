@@ -1,5 +1,7 @@
 # obstacle
 
+FK opsional ke `Obstacle` yang dikomentari oleh BoD.
+
 ## Definition
 
 - **Type:** Attribute

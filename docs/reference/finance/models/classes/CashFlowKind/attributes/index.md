@@ -2,6 +2,6 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [code](code.md) | - | - |
-| [name](name.md) | - | - |
-| [objects](objects.md) | - | - |
+| [code](code.md) | - | CharField kode unik jenis pergerakan kas yang dirujuk oleh ETL dan kode program. |
+| [name](name.md) | - | CharField opsional label tampilan untuk jenis pergerakan kas. |
+| [objects](objects.md) | - | Manager default `CashFlowKind` berbasis `GuardedQuerySet`. |

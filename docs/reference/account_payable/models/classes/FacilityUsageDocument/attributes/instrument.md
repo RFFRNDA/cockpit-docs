@@ -1,5 +1,7 @@
 # instrument
 
+Relasi ke `PaymentInstrument` untuk jenis produk dokumen seperti SKBDN atau Bank Garansi.
+
 ## Definition
 
 - **Type:** Attribute

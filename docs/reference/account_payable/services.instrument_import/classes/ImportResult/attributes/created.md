@@ -1,5 +1,7 @@
 # created
 
+Jumlah `APEntry` baru yang dibuat saat impor LC/SKBDN.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # requested_finance_amount
 
+Nominal pembiayaan PO yang diajukan oleh vendor.
+
 ## Definition
 
 - **Type:** Attribute

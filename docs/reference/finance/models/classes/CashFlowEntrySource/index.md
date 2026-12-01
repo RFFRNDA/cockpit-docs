@@ -31,17 +31,17 @@ oleh `update_or_create` saja.
 
 | Attribute | Description |
 | :--- | :--- |
-| [entry](attributes/entry.md) | - |
-| [objects](attributes/objects.md) | - |
-| [revenue_center_basis](attributes/revenue_center_basis.md) | - |
-| [source_id](attributes/source_id.md) | - |
-| [source_table](attributes/source_table.md) | - |
+| [entry](attributes/entry.md) | ForeignKey (`CASCADE`) ke `CashFlowEntry` yang ditandai asalnya oleh penanda sumber ini. |
+| [objects](attributes/objects.md) | Manager default `CashFlowEntrySource` berbasis `GuardedQuerySet`. |
+| [revenue_center_basis](attributes/revenue_center_basis.md) | CharField opsional penanda aturan penentuan revenue center yang terakhir dipakai ETL. |
+| [source_id](attributes/source_id.md) | BigIntegerField primary key baris pada tabel sumber eksternal. |
+| [source_table](attributes/source_table.md) | CharField nama tabel asal pada sistem sumber eksternal. |
 | [split_count](attributes/split_count.md) | How many entries this source row was split into: its markers under the same table and id. |
-| [split_index](attributes/split_index.md) | - |
-| [synced_at](attributes/synced_at.md) | - |
+| [split_index](attributes/split_index.md) | PositiveSmallIntegerField indeks pecahan entri dari satu baris sumber (default `0`). |
+| [synced_at](attributes/synced_at.md) | DateTimeField (`auto_now=True`) waktu sinkronisasi terakhir penanda sumber. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint pada kombinasi `source_table`, `source_id`, dan `split_index`. |

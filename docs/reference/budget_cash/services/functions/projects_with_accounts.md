@@ -1,5 +1,7 @@
 # projects_with_accounts
 
+Mengembalikan queryset `pinishi.Project` yang memiliki minimal satu `ControlAccount`, terurut berdasarkan `code`.
+
 ## Definition
 
 - **Type:** Function

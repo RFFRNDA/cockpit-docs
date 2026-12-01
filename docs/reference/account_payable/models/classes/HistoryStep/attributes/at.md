@@ -1,5 +1,7 @@
 # at
 
+Timestamp terjadinya langkah riwayat proposal.
+
 ## Definition
 
 - **Type:** Attribute

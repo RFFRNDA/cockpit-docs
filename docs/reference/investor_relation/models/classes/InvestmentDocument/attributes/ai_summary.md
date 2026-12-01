@@ -1,5 +1,7 @@
 # ai_summary
 
+Ringkasan otomatis dokumen yang dihasilkan AI dan bersifat opsional.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # milestone_process_status
 
+View POST untuk memperbarui `status` sebuah `MilestoneProcess` dan merender ulang respons tab Milestones.
+
 ## Definition
 
 - **Type:** Function

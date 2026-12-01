@@ -1,5 +1,7 @@
 # AssignVendorRouteView
 
+View endpoint untuk menetapkan rute vendor terpilih pada sebuah `SCMProjectRequirement`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class AssignVendorRouteView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Mencari `VendorCandidateMatrix` berdasarkan requirement dan vendor lalu menyimpannya sebagai `selected_vendor_route`. |

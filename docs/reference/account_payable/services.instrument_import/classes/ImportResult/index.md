@@ -1,5 +1,7 @@
 # ImportResult
 
+Dataclass turunan `TableResult` yang mencatat jumlah AP baru, diperbarui, dan tidak berubah dari impor LC/SKBDN.
+
 ## Definition
 
 - **Type:** Class
@@ -14,6 +16,6 @@ class ImportResult(errors: list[tuple[int | None, str]] = list(), created: int =
 
 | Attribute | Description |
 | :--- | :--- |
-| [created](attributes/created.md) | - |
-| [unchanged](attributes/unchanged.md) | - |
-| [updated](attributes/updated.md) | - |
+| [created](attributes/created.md) | Jumlah `APEntry` baru yang dibuat saat impor LC/SKBDN. |
+| [unchanged](attributes/unchanged.md) | Jumlah baris impor yang datanya tidak berubah sehingga tidak ditulis ulang. |
+| [updated](attributes/updated.md) | Jumlah `APEntry` yang diperbarui atau diadopsi dari sync ERP selama impor. |

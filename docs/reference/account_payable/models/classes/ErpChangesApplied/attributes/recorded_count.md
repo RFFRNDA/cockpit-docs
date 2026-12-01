@@ -1,5 +1,7 @@
 # recorded_count
 
+Jumlah baris draft yang sudah dibayar di ERP dan dipindahkan ke batch tercatat.
+
 ## Definition
 
 - **Type:** Attribute

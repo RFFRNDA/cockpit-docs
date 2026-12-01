@@ -1,5 +1,7 @@
 # gaps
 
+Daftar label kesenjangan data WBS (`wbs_gaps`) yang menghalangi evaluasi baris ini.
+
 ## Definition
 
 - **Type:** Attribute

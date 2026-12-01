@@ -28,13 +28,13 @@ biasa, dan alasan tabel penanda ini ada terpisah dari kolomnya sendiri.
 
 | Attribute | Description |
 | :--- | :--- |
-| [objects](attributes/objects.md) | - |
-| [source_id](attributes/source_id.md) | - |
-| [source_table](attributes/source_table.md) | - |
-| [synced_at](attributes/synced_at.md) | - |
+| [objects](attributes/objects.md) | Manager model berbasis GuardedQuerySet untuk membatasi akses baca baris hasil Sync ERP. |
+| [source_id](attributes/source_id.md) | Primary key baris pada tabel sumber ERP bertipe BigIntegerField. |
+| [source_table](attributes/source_table.md) | Nama tabel sumber pada ERP sepanjang maksimal 100 karakter tempat asal baris berasal. |
+| [synced_at](attributes/synced_at.md) | Waktu Sync penanda asal baris ERP yang diperbarui otomatis setiap kali disimpan. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Menandai ERPSourceBase sebagai model abstract Django agar tidak membuat tabel tersendiri. |

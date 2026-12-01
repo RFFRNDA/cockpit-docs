@@ -23,10 +23,10 @@ written as one facility per currency; nothing here adds amounts of different cur
 
 | Attribute | Description |
 | :--- | :--- |
-| [currency](attributes/currency.md) | - |
-| [is_idr](attributes/is_idr.md) | - |
+| [currency](attributes/currency.md) | ForeignKey (`PROTECT`) ke `Currency` untuk mata uang fasilitas kredit. |
+| [is_idr](attributes/is_idr.md) | Property boolean yang bernilai `True` jika mata uang fasilitas ini adalah IDR. |
 | [label](attributes/label.md) | The facility as every list and message names it, since two may share a name: `BTN IDR`. |
-| [name](attributes/name.md) | - |
+| [name](attributes/name.md) | CharField nama fasilitas kredit sebagaimana dicatat Treasury. |
 
 ## Methods
 
@@ -40,4 +40,4 @@ written as one facility per currency; nothing here adds amounts of different cur
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint case-insensitive pada kombinasi `Lower('name')` dan `currency`. |

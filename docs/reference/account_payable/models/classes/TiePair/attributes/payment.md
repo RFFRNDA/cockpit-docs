@@ -1,5 +1,7 @@
 # payment
 
+Instance `ErpPayment` yang disarankan untuk ditautkan ke `installment`.
+
 ## Definition
 
 - **Type:** Attribute

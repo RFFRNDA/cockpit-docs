@@ -1,5 +1,7 @@
 # form_valid
 
+Mengisi `status` permintaan BoD baru dengan `BodRequest.NOT_SUBMITTED` sebelum menyimpan form.
+
 ## Definition
 
 - **Type:** Method

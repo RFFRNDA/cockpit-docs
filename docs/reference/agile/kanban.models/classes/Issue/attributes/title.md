@@ -1,5 +1,7 @@
 # title
 
+Judul ringkas card Kanban.
+
 ## Definition
 
 - **Type:** Attribute

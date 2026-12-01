@@ -16,8 +16,8 @@ class CreditFacility
 
 | Attribute | Description |
 | :--- | :--- |
-| [bank_name](attributes/bank_name.md) | - |
-| [interest_rate](attributes/interest_rate.md) | - |
-| [limit_amount](attributes/limit_amount.md) | - |
-| [used_amount](attributes/used_amount.md) | - |
-| [vendor_name](attributes/vendor_name.md) | - |
+| [bank_name](attributes/bank_name.md) | Nama bank penyedia fasilitas kredit bagi vendor. |
+| [interest_rate](attributes/interest_rate.md) | Persentase suku bunga tahunan yang berlaku pada fasilitas kredit. |
+| [limit_amount](attributes/limit_amount.md) | Batas maksimal plafon kredit yang tersedia pada fasilitas ini. |
+| [used_amount](attributes/used_amount.md) | Properti yang menjumlahkan approved_amount dari pembiayaan PO dan invoice berstatus DRAWING_STATUSES pada fasilitas ini. |
+| [vendor_name](attributes/vendor_name.md) | Nama vendor pemilik fasilitas kredit. |

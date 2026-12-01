@@ -1,5 +1,7 @@
 # records
 
+Menggabungkan daftar WorkRecord dari sumber Scrum, Kanban, atau keduanya sesuai parameter source.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # department
 
+Nama departemen tempat karyawan bertugas.
+
 ## Definition
 
 - **Type:** Attribute

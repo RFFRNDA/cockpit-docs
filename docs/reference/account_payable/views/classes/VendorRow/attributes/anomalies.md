@@ -1,5 +1,7 @@
 # anomalies
 
+Jumlah anomali terbuka yang dimiliki vendor pada baris ini.
+
 ## Definition
 
 - **Type:** Attribute

@@ -23,12 +23,12 @@ from a proposal nobody had a column in: `_reviewer_before_participants`).
 
 | Attribute | Description |
 | :--- | :--- |
-| [approves_too](attributes/approves_too.md) | - |
-| [batch](attributes/batch.md) | - |
-| [user](attributes/user.md) | - |
+| [approves_too](attributes/approves_too.md) | Penanda boolean apakah peserta review memegang hak `FINALIZE` saat pengajuan sehingga sel matriksnya merupakan sel tahap approval. |
+| [batch](attributes/batch.md) | Relasi foreign key ke `PaymentBatch` tempat pengguna berpartisipasi pada review Treasury. |
+| [user](attributes/user.md) | Relasi foreign key ke pengguna yang memiliki kolom pada tahap review saat proposal diajukan. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `ReviewParticipant` dengan constraint unik pada pasangan `batch` dan `user`. |

@@ -1,5 +1,7 @@
 # api_upload_doc
 
+Endpoint POST untuk memvalidasi unggahan berkas, membuat `Document` berstatus `'Checking'`, dan mengirim `NotificationAlert`.
+
 ## Definition
 
 - **Type:** Function

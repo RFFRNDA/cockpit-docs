@@ -23,12 +23,12 @@ is even and computed on read, never stored.
 
 | Attribute | Description |
 | :--- | :--- |
-| [entry](attributes/entry.md) | - |
-| [objects](attributes/objects.md) | - |
-| [project](attributes/project.md) | - |
+| [entry](attributes/entry.md) | Relasi foreign key ke `APEntry` yang dibebankan ke proyek terkait. |
+| [objects](attributes/objects.md) | Manager bawaan `APEntryProject` yang menggunakan `GuardedQuerySet`. |
+| [project](attributes/project.md) | Relasi foreign key ke `Project` tujuan pembebanan `APEntry`. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `APEntryProject` yang menjamin keunikan pasangan `entry` dan `project`. |

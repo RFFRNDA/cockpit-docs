@@ -1,5 +1,7 @@
 # resize
 
+Kode status hasil penyesuaian ukuran installment sisa (`RESIZED`, `REMAINDER`, atau salah satu `RESIZE_*`).
+
 ## Definition
 
 - **Type:** Attribute

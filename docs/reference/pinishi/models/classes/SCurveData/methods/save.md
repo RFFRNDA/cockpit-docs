@@ -1,5 +1,7 @@
 # save
 
+Menormalkan tanggal `period` ke hari ke-1 di bulan yang sama sebelum menyimpan baris.
+
 ## Definition
 
 - **Type:** Method

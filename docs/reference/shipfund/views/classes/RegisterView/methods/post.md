@@ -1,5 +1,7 @@
 # post
 
+Memvalidasi RegistrasiInvestorForm, menyimpan akun dan/atau profil investor, mengirim notifikasi pendaftaran, lalu mengarahkan ke katalog campaign.
+
 ## Definition
 
 - **Type:** Method

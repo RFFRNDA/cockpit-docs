@@ -1,5 +1,7 @@
 # RISK_LEVELS
 
+Daftar pilihan tingkat risiko campaign (`LOW`, `MEDIUM`, `HIGH`).
+
 ## Definition
 
 - **Type:** Attribute

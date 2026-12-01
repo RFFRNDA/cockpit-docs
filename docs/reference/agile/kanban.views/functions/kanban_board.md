@@ -1,5 +1,7 @@
 # kanban_board
 
+View GET untuk merender papan Kanban beserta kolom, status batas WIP, filter aktif, dan daftar card.
+
 ## Definition
 
 - **Type:** Function

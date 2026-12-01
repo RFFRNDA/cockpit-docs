@@ -1,5 +1,7 @@
 # actual_finish
 
+DateField opsional tanggal selesainya tugas node secara aktual.
+
 ## Definition
 
 - **Type:** Attribute

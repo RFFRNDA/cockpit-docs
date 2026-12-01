@@ -1,5 +1,7 @@
 # reporter
 
+Relasi ke pengguna yang melaporkan atau membuat card.
+
 ## Definition
 
 - **Type:** Attribute

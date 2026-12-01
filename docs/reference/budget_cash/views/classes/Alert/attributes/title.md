@@ -1,5 +1,7 @@
 # title
 
+Teks judul ringkas peringatan yang ditampilkan pada pill portfolio.
+
 ## Definition
 
 - **Type:** Attribute

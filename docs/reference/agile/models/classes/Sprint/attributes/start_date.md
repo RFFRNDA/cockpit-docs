@@ -1,5 +1,7 @@
 # start_date
 
+Tanggal dimulainya sprint.
+
 ## Definition
 
 - **Type:** Attribute

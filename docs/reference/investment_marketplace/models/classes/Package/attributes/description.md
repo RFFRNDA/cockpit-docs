@@ -1,5 +1,7 @@
 # description
 
+Penjelasan teks opsional mengenai rincian package biaya.
+
 ## Definition
 
 - **Type:** Attribute

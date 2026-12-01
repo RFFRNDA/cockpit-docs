@@ -1,5 +1,7 @@
 # title
 
+Judul pengumuman untuk investor.
+
 ## Definition
 
 - **Type:** Attribute

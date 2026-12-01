@@ -30,10 +30,10 @@ says which `APEntry` field each choice means, and no other code names the two fi
 
 | Attribute | Description |
 | :--- | :--- |
-| [column](attributes/column.md) | - |
-| [COLUMN_FIELDS](attributes/COLUMN_FIELDS.md) | - |
-| [DEFAULT_FIELD](attributes/DEFAULT_FIELD.md) | - |
-| [starts_on](attributes/starts_on.md) | - |
+| [column](attributes/column.md) | Field pilihan kolom acuan umur AP (`received` atau `voucher`) yang berlaku sejak tanggal `starts_on`. |
+| [COLUMN_FIELDS](attributes/COLUMN_FIELDS.md) | Pemetaan pilihan `AgingRule.Column` ke nama field tanggal pada `APEntry` (`treasury_received_date` atau `voucher_date`). |
+| [DEFAULT_FIELD](attributes/DEFAULT_FIELD.md) | Nama field tanggal bawaan (`'treasury_received_date'`) ketika tidak ada `AgingRule` yang mencakup tanggal penerimaan AP. |
+| [starts_on](attributes/starts_on.md) | Tanggal unik mulai berlakunya aturan penentuan kolom awal perhitungan umur AP pada baris ini. |
 
 ## Methods
 
@@ -46,4 +46,4 @@ says which `APEntry` field each choice means, and no other code names the two fi
 
 | Class | Description |
 | :--- | :--- |
-| `Column` | - |
+| `Column` | Enum `TextChoices` yang mendefinisikan pilihan kolom awal perhitungan umur AP (`RECEIVED` dan `VOUCHER`). |

@@ -22,11 +22,11 @@ made to the history.
 
 | Attribute | Description |
 | :--- | :--- |
-| [component](attributes/component.md) | - |
-| [lead_time_days](attributes/lead_time_days.md) | - |
-| [moq](attributes/moq.md) | - |
-| [notes](attributes/notes.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [component](attributes/component.md) | Relasi ForeignKey ke komponen `MaterialCatalog` yang dipetakan ke vendor. |
+| [lead_time_days](attributes/lead_time_days.md) | Estimasi waktu manufaktur dan pengiriman hingga gerbang galangan dalam hari. |
+| [moq](attributes/moq.md) | Minimum Order Quantity yang dipersyaratkan oleh vendor pada rute ini. |
+| [notes](attributes/notes.md) | Catatan ketentuan khusus atau masa berlaku penawaran pada rute kandidat. |
+| [vendor](attributes/vendor.md) | Relasi ForeignKey ke `Vendor` kandidat pemasok komponen terkait. |
 
 ## Methods
 

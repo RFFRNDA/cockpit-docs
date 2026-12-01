@@ -2,6 +2,6 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [BULAN](BULAN.md) | - | - |
-| [HARI](HARI.md) | - | - |
-| [MINGGU](MINGGU.md) | - | - |
+| [BULAN](BULAN.md) | - | Pilihan satuan lead time dalam bulan. |
+| [HARI](HARI.md) | - | Pilihan satuan lead time dalam hari. |
+| [MINGGU](MINGGU.md) | - | Pilihan satuan lead time dalam minggu. |

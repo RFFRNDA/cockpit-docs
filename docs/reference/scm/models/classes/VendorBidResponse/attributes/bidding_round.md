@@ -1,5 +1,7 @@
 # bidding_round
 
+Relasi ForeignKey ke `ProcurementBiddingRound` tempat penawaran diajukan.
+
 ## Definition
 
 - **Type:** Attribute

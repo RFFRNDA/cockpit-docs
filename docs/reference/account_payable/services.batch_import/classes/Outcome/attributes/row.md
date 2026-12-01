@@ -1,5 +1,7 @@
 # row
 
+Nomor baris 1-based posisi nomor ini dalam daftar masukan.
+
 ## Definition
 
 - **Type:** Attribute

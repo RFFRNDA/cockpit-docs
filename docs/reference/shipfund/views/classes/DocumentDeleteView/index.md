@@ -23,4 +23,4 @@ layar.
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memeriksa hak pengelolaan melalui bukti_yang_boleh_dibereskan, menghapus baris Document serta berkas fisiknya dari storage, lalu mengarahkan ke halaman progres atau next. |

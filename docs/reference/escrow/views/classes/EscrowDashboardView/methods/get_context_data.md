@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan `accounts` dengan anotasi `ledger_balance`, `milestones`, `transactions`, serta `total_held` ke context template dashboard Escrow.
+
 ## Definition
 
 - **Type:** Method

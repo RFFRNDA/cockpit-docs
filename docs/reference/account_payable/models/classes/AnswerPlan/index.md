@@ -24,13 +24,13 @@ line holds now, the remark it holds included: posted back, it makes the click wr
 
 | Attribute | Description |
 | :--- | :--- |
-| [changed](attributes/changed.md) | - |
+| [changed](attributes/changed.md) | Jumlah baris dalam cakupan yang sebelumnya memegang jawaban berlawanan dan akan diubah ke jawaban baru. |
 | [covered](attributes/covered.md) | The lines that hold this answer when it is done: all but the ones skipped. |
-| [fresh](attributes/fresh.md) | - |
-| [reworded](attributes/reworded.md) | - |
-| [same](attributes/same.md) | - |
-| [skipped](attributes/skipped.md) | - |
-| [token](attributes/token.md) | - |
-| [total](attributes/total.md) | - |
-| [write](attributes/write.md) | - |
-| [writes](attributes/writes.md) | - |
+| [fresh](attributes/fresh.md) | Jumlah baris dalam cakupan yang belum memiliki jawaban sama sekali. |
+| [reworded](attributes/reworded.md) | Jumlah baris dengan jawaban sama yang catatan (`remark`) miliknya berubah karena catatan baru diberikan. |
+| [same](attributes/same.md) | Jumlah baris yang sudah memegang jawaban serta catatan yang sama dan dibiarkan tidak berubah. |
+| [skipped](attributes/skipped.md) | Jumlah baris yang dilewati karena pembayarannya sudah dibayar atau dibatalkan di ERP. |
+| [token](attributes/token.md) | Digest SHA-256 atas daftar baris, statusnya, dan jawaban saat ini untuk memvalidasi konsistensi sebelum penulisan massal. |
+| [total](attributes/total.md) | Jumlah seluruh baris proposal yang tercakup dalam rencana jawaban massal. |
+| [write](attributes/write.md) | Tuple berisi ID baris yang akan ditulis atau diperbarui keputusannya. |
+| [writes](attributes/writes.md) | Properti yang mengembalikan jumlah baris yang mengalami perubahan keputusan atau catatan (`fresh + changed + reworded`). |

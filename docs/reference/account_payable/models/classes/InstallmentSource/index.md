@@ -24,10 +24,10 @@ One with it follows its payment's amount and goes when the payment dies before a
 
 | Attribute | Description |
 | :--- | :--- |
-| [installment](attributes/installment.md) | - |
+| [installment](attributes/installment.md) | Relasi one-to-one ke `Installment` yang dibuat sebagai cerminan pembayaran ERP. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `InstallmentSource` yang menjaga keunikan pasangan `source_table` dan `source_id`. |

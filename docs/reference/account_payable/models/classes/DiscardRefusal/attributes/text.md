@@ -1,5 +1,7 @@
 # text
 
+Kalimat penjelasan alasan mengapa pengguna tidak dapat membuang proposal.
+
 ## Definition
 
 - **Type:** Attribute

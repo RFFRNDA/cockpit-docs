@@ -1,5 +1,7 @@
 # done_at
 
+Waktu item selesai berdasarkan auditlog atau CardEvent, atau fallback updated_at.
+
 ## Definition
 
 - **Type:** Attribute

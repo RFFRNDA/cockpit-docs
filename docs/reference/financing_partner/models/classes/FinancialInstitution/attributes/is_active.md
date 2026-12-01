@@ -1,5 +1,7 @@
 # is_active
 
+Penanda status aktif lembaga keuangan dengan nilai bawaan True.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # action
 
+CharField deskripsi aksi perpindahan node workflow yang dicatat.
+
 ## Definition
 
 - **Type:** Attribute

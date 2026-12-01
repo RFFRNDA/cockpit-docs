@@ -1,5 +1,7 @@
 # description
 
+Deskripsi teks opsional mengenai kriteria penilaian.
+
 ## Definition
 
 - **Type:** Attribute

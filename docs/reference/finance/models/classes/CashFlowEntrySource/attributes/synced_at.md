@@ -1,5 +1,7 @@
 # synced_at
 
+DateTimeField (`auto_now=True`) waktu sinkronisasi terakhir penanda sumber.
+
 ## Definition
 
 - **Type:** Attribute

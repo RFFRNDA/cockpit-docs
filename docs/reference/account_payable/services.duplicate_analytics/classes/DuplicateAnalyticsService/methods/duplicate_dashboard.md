@@ -1,5 +1,7 @@
 # duplicate_dashboard
 
+Mengembalikan total pasangan duplikat dan detail maksimal 50 pasangan pertama beserta aturan, skor keyakinan, dan alasannya.
+
 ## Definition
 
 - **Type:** Method

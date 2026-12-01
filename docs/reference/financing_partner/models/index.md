@@ -1,5 +1,7 @@
 # financing_partner.models
 
+Model Django untuk mitra lembaga keuangan, fasilitas kredit proyek, dan tranche Supply Chain Financing.
+
 ## Definition
 
 - **Type:** Module

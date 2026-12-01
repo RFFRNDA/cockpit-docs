@@ -1,5 +1,7 @@
 # get_form_kwargs
 
+Menyuntikkan argumen `project` dari `project_form()` ke kwargs form isu.
+
 ## Definition
 
 - **Type:** Method

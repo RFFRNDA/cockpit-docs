@@ -1,5 +1,7 @@
 # ACTION_PENDING
 
+Pilihan status `'action_pending'` saat kasus menunggu tindakan lanjutan.
+
 ## Definition
 
 - **Type:** Attribute

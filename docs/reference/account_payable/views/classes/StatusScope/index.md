@@ -16,4 +16,4 @@ class StatusScope(param, *, choices, default, aliases=None, none_found='', **kwa
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `APEntry` berdasarkan `payment_status` yang dipetakan oleh pilihan `STATUS_PICKS`. |

@@ -16,4 +16,4 @@ class CurrencyChoice(param, *, choices=None, related_model=None, max_options=Non
 
 | Method | Description |
 | :--- | :--- |
-| [read](methods/read.md) | - |
+| [read](methods/read.md) | Membaca pilihan simbol mata uang dari parameter query lalu menormalkannya menjadi huruf kapital unik berurutan. |

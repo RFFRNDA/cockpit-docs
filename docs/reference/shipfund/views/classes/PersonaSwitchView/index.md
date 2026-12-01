@@ -26,5 +26,5 @@ docstring `persona.py`.
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memeriksa izin persona.diizinkan dan keabsahan pilihan persona, memperbarui atau menghapus kunci sesi persona, lalu mengarahkan ke URL dari method tujuan. |
 | [tujuan](methods/tujuan.md) | Halaman tempat mendarat sesudah persona-nya berganti. |

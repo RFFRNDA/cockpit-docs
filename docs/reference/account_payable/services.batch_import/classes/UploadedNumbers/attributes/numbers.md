@@ -1,5 +1,7 @@
 # numbers
 
+Daftar pasangan `(row, number)` yang berhasil dibaca dari berkas `.xlsx` tanpa langsung diimpor.
+
 ## Definition
 
 - **Type:** Attribute

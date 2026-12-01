@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan `delete_note` pada konteks template bila milestone memiliki proses atau cash-in yang ikut terhapus CASCADE.
+
 ## Definition
 
 - **Type:** Method

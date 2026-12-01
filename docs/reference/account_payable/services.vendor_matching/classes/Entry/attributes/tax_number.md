@@ -1,5 +1,7 @@
 # tax_number
 
+Nilai NPWP mentah milik partner ERP yang dibawa ke pencocokan vendor.
+
 ## Definition
 
 - **Type:** Attribute

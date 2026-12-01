@@ -1,5 +1,7 @@
 # state
 
+Kode status kesehatan tile (`GOOD`, `WARN`, `BAD`, `INFO`, atau `EMPTY`).
+
 ## Definition
 
 - **Type:** Attribute

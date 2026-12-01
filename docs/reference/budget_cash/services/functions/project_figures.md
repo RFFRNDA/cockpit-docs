@@ -1,5 +1,7 @@
 # project_figures
 
+Menyusun `ProjectFigures` lengkap satu proyek dari data `ControlAccount`, `ControlAccountMonth`, `MaterialNeed`, dan lead time WBS.
+
 ## Definition
 
 - **Type:** Function

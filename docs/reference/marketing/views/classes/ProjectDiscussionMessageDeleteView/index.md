@@ -1,5 +1,7 @@
 # ProjectDiscussionMessageDeleteView
 
+View berbasis DeleteView dan DiskusiPenulisSaja untuk menghapus pesan diskusi proyek milik penulis sendiri.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class ProjectDiscussionMessageDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [template_name](attributes/template_name.md) | - |
+| [template_name](attributes/template_name.md) | Menentukan template konfirmasi penghapusan 'marketing/generic_confirm_delete.html'. |

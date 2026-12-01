@@ -1,5 +1,7 @@
 # investor
 
+Relasi ForeignKey opsional ke `Investor` yang mengajukan pertanyaan dengan perilaku `SET_NULL` saat profil dihapus.
+
 ## Definition
 
 - **Type:** Attribute

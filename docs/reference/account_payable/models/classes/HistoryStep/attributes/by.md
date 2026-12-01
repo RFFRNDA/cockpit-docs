@@ -1,5 +1,7 @@
 # by
 
+Pengguna yang melakukan tindakan atau menjawab baris pada langkah riwayat.
+
 ## Definition
 
 - **Type:** Attribute

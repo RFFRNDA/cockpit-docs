@@ -23,11 +23,11 @@ membaca portofolio seluruh investor lain.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.ISSUER yang menjaga halaman Issuer Desk. |
+| [template_name](attributes/template_name.md) | Path template HTML 'shipfund/issuer.html' untuk halaman Issuer Desk. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [get_context_data](methods/get_context_data.md) | - |
+| [get_context_data](methods/get_context_data.md) | Menyusun konteks Issuer Desk mencakup campaign, izin aksi, pencairan, jadwal jatuh tempo, kebutuhan pendanaan escrow dari _pendanaan, mutasi tertunda, order tertunda, dan simulasi_escrow. |

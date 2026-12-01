@@ -16,8 +16,8 @@ class VendorCertification
 
 | Attribute | Description |
 | :--- | :--- |
-| [society](attributes/society.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [society](attributes/society.md) | Relasi ForeignKey ke `ClassSociety` yang dimiliki sertifikatnya oleh vendor. |
+| [vendor](attributes/vendor.md) | Relasi ForeignKey ke `Vendor` pemegang sertifikat klasifikasi. |
 
 ## Nested Classes
 

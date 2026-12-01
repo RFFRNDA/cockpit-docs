@@ -1,5 +1,7 @@
 # component_name
 
+Nama inisiatif atau arah strategis.
+
 ## Definition
 
 - **Type:** Attribute

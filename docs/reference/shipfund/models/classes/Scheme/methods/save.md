@@ -1,5 +1,7 @@
 # save
 
+Mengisi kolom tipe dari HITUNG.TIPE apabila HITUNG terdefinisi sebelum menyimpan baris skema ke database.
+
 ## Definition
 
 - **Type:** Method

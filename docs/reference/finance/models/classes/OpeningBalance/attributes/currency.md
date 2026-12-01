@@ -1,5 +1,7 @@
 # currency
 
+ForeignKey (`PROTECT`) ke `Currency` untuk mata uang saldo pembuka.
+
 ## Definition
 
 - **Type:** Attribute

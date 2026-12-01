@@ -1,5 +1,7 @@
 # sequence
 
+PositiveIntegerField nomor urut tahapan node di dalam template.
+
 ## Definition
 
 - **Type:** Attribute

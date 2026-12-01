@@ -1,5 +1,7 @@
 # code
 
+Kode unik proyek, misalnya kode lambung atau kontrak.
+
 ## Definition
 
 - **Type:** Attribute

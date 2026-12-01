@@ -27,5 +27,5 @@ No Check No of a live payment of 2026 says "cair", "pencairan" or "SCF", so no d
 
 | Attribute | Description |
 | :--- | :--- |
-| [ANY_DATE](attributes/ANY_DATE.md) | - |
-| [DUE_LABEL](attributes/DUE_LABEL.md) | - |
+| [ANY_DATE](attributes/ANY_DATE.md) | Pola regex untuk mendeteksi seluruh tanggal berformat `D/M/YY(YY)` pada teks Check No agar teks bertanggal ganda ditolak. |
+| [DUE_LABEL](attributes/DUE_LABEL.md) | Pola regex untuk mengekstrak tanggal yang didahului label `Jatuh Tempo` atau `JT Tempo` dari teks Check No. |

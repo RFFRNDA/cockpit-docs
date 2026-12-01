@@ -1,5 +1,7 @@
 # time
 
+Waktu kejadian notifikasi dalam format string `'HH:MM'`.
+
 ## Definition
 
 - **Type:** Attribute

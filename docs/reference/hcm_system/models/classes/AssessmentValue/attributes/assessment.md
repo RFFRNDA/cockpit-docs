@@ -1,5 +1,7 @@
 # assessment
 
+Relasi ForeignKey ke Assessment induk.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # model
 
+Menentukan model PurchasingPlan untuk view pembuatan.
+
 ## Definition
 
 - **Type:** Attribute

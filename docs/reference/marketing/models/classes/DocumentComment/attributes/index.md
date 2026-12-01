@@ -2,6 +2,6 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [comment](comment.md) | - | - |
-| [created_at](created_at.md) | - | - |
-| [document](document.md) | - | - |
+| [comment](comment.md) | - | Isi teks komentar pada dokumen terkait. |
+| [created_at](created_at.md) | - | Waktu pembuatan komentar dokumen secara otomatis. |
+| [document](document.md) | - | Relasi ForeignKey ke RelatedDocument yang dikomentari. |

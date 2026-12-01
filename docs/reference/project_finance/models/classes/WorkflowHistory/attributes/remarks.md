@@ -1,5 +1,7 @@
 # remarks
 
+TextField opsional keterangan tambahan riwayat perpindahan.
+
 ## Definition
 
 - **Type:** Attribute

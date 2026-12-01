@@ -1,5 +1,7 @@
 # get_milestone_for_progress
 
+Mengembalikan `WorkflowNode` terjauh yang bobot kumulatifnya tidak melebihi nilai `progress_pct`.
+
 ## Definition
 
 - **Type:** Method

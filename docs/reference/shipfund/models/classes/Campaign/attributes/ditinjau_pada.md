@@ -1,5 +1,7 @@
 # ditinjau_pada
 
+Waktu terakhir campaign ditinjau atau dibatalkan oleh admin.
+
 ## Definition
 
 - **Type:** Attribute

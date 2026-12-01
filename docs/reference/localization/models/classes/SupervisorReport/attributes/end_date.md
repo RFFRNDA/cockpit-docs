@@ -1,5 +1,7 @@
 # end_date
 
+Tanggal akhir cakupan periode analisis laporan.
+
 ## Definition
 
 - **Type:** Attribute

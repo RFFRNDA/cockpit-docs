@@ -1,5 +1,7 @@
 # title
 
+Judul halaman yang ditampilkan untuk daftar generik ini.
+
 ## Definition
 
 - **Type:** Attribute

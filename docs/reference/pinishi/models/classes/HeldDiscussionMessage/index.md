@@ -22,15 +22,15 @@ sender writes again and is told it was not sent. A file goes with its row (`sign
 
 | Attribute | Description |
 | :--- | :--- |
-| [author](attributes/author.md) | - |
-| [chat_id](attributes/chat_id.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [file](attributes/file.md) | - |
-| [message](attributes/message.md) | - |
-| [wa_message_id](attributes/wa_message_id.md) | - |
+| [author](attributes/author.md) | FK ke akun pengguna pengirim pesan WhatsApp. |
+| [chat_id](attributes/chat_id.md) | ID ruang obrolan WhatsApp sesuai penamaan `secretary.ChatSession.chat_id`. |
+| [created_at](attributes/created_at.md) | Waktu diterimanya pesan yang diindeks dan diisi otomatis saat baris dibuat. |
+| [file](attributes/file.md) | Lampiran berkas opsional dari pesan WhatsApp yang disimpan di folder `pinishi_discussion/`. |
+| [message](attributes/message.md) | Isi teks pesan WhatsApp yang ditahan. |
+| [wa_message_id](attributes/wa_message_id.md) | ID unik pesan WhatsApp untuk mencegah penyimpanan ganda. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang menambahkan indeks database pada kolom `author` dan `chat_id`. |

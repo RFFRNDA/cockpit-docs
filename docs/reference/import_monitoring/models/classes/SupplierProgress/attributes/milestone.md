@@ -1,5 +1,7 @@
 # milestone
 
+Nama milestone fabrikasi dengan bawaan `'Confirmation'`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -18,7 +18,7 @@ being None for a problem with the file as a whole.
 
 | Class | Description |
 | :--- | :--- |
-| [TableResult](classes/TableResult/index.md) | - |
+| [TableResult](classes/TableResult/index.md) | Dataclass dasar hasil pembacaan atau impor tabel yang menampung daftar pasangan `(baris, pesan error)`. |
 
 ## Functions
 
@@ -26,10 +26,10 @@ being None for a problem with the file as a whole.
 | :--- | :--- |
 | [all_or_nothing](functions/all_or_nothing.md) | A transaction that is rolled back when `result.errors` holds anything by the time the block ends. |
 | [read_rows](functions/read_rows.md) | `[(Excel row, {column: cell})]` of the non-blank rows below the header; None when the file cannot be used. |
-| [text](functions/text.md) | - |
+| [text](functions/text.md) | Mengubah nilai sel menjadi string yang dipangkas spasi ujungnya, atau string kosong jika bernilai `None`. |
 
 ## Attributes
 
 | Attribute | Description |
 | :--- | :--- |
-| [logger](attributes/logger.md) | - |
+| [logger](attributes/logger.md) | Instance logger modul `account_payable.services.table_import` untuk mencatat pengecualian saat workbook tidak dapat dibaca. |

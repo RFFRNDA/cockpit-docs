@@ -1,5 +1,7 @@
 # kind
 
+Jenis item pekerjaan yaitu story, task, atau bug.
+
 ## Definition
 
 - **Type:** Attribute

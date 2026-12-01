@@ -1,5 +1,7 @@
 # currency
 
+Simbol mata uang untuk `amount`, atau string kosong jika tidak memiliki nominal.
+
 ## Definition
 
 - **Type:** Attribute

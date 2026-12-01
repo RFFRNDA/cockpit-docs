@@ -1,5 +1,7 @@
 # inspection_type
 
+Jenis atau protokol inspeksi yang berlaku pada supplier.
+
 ## Definition
 
 - **Type:** Attribute

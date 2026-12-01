@@ -1,5 +1,7 @@
 # status
 
+Status proyek dalam bentuk teks secara opsional.
+
 ## Definition
 
 - **Type:** Attribute

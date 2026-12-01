@@ -1,5 +1,7 @@
 # po
 
+Relasi ForeignKey ke `PurchaseOrder` pemilik deklarasi kepabeanan.
+
 ## Definition
 
 - **Type:** Attribute

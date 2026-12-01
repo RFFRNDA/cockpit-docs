@@ -21,5 +21,5 @@ deleting a facility would leave the documents drawn on it with no way of paying.
 
 | Attribute | Description |
 | :--- | :--- |
-| [facility](attributes/facility.md) | - |
-| [method](attributes/method.md) | - |
+| [facility](attributes/facility.md) | Relasi foreign key ke `finance.Facility` yang digunakan oleh metode pembayaran ini. |
+| [method](attributes/method.md) | Relasi one-to-one ke `PaymentMethod` yang memilih penarikan fasilitas. |

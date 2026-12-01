@@ -1,5 +1,7 @@
 # delete_document
 
+View POST untuk menghapus `RelatedDocument` pada halaman MoM dan menampilkan pesan konfirmasi.
+
 ## Definition
 
 - **Type:** Function

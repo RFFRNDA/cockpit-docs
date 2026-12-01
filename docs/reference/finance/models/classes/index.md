@@ -3,7 +3,7 @@
 | Class | Description |
 | :--- | :--- |
 | [CaseInsensitiveName](CaseInsensitiveName/index.md) | The lookup of a model whose `name` Treasury types and that name is its identity: any case and any spacing is the same row. The model declares `name` and a unique constraint on its lower-cased name; this is the part that reads it. A name is kept with one space between words whoever saves it, the admin included, so what `find` looks for is what is stored. |
-| [CashFlowEntry](CashFlowEntry/index.md) | - |
+| [CashFlowEntry](CashFlowEntry/index.md) | Model satu entri arus kas aktual maupun rencana beserta pasangan center, proyek, mata uang, dan konversinya ke IDR. |
 | [CashFlowEntryOverride](CashFlowEntryOverride/index.md) | Keputusan manusia yang menimpa satu kolom hasil ETL, ditempel ulang tiap run. |
 | [CashFlowEntrySource](CashFlowEntrySource/index.md) | Asal satu `CashFlowEntry` di sistem luar, untuk ETL yang dijalankan berulang. |
 | [CashFlowImportRow](CashFlowImportRow/index.md) | The import file row a `CashFlowEntry` was made from: the identity `import_cashflow` matches on. |

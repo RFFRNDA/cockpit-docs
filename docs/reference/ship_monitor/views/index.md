@@ -1,5 +1,7 @@
 # ship_monitor.views
 
+View halaman depan, login/logout, endpoint navigasi landing (mindmap dan intent bar), penghapusan jejak kunjungan Quick Access, serta handler halaman error 500.
+
 ## Definition
 
 - **Type:** Module
@@ -27,4 +29,4 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| [logger](attributes/logger.md) | - |
+| [logger](attributes/logger.md) | Instance logger modul ship_monitor.views yang digunakan untuk mencatat error seperti kegagalan pada nav_remark. |

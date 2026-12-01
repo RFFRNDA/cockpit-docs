@@ -27,10 +27,10 @@ tanpa pernah selesai, dan kesan yang tertinggal adalah alurnya rusak.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.SIMULATOR yang membatasi akses simulator kustodian. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memastikan backend escrow adalah mode simulasi lalu memicu catat_setoran, catat_eksekusi, atau catat_penolakan sesuai peristiwa pada permintaan POST. |

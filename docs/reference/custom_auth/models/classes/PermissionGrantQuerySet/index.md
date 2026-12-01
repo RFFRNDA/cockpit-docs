@@ -1,5 +1,7 @@
 # PermissionGrantQuerySet
 
+QuerySet kustom untuk PermissionGrant yang menyediakan filter grant aktif (live) serta sinkronisasi ulang flag admin saat penghapusan massal.
+
 ## Definition
 
 - **Type:** Class

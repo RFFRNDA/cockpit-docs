@@ -1,5 +1,7 @@
 # vendor_matches
 
+Penanda boolean apakah ada pembayaran pembawa BTD yang berasal dari vendor yang sama dengan baris Obligo.
+
 ## Definition
 
 - **Type:** Attribute

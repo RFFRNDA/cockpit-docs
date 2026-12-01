@@ -1,5 +1,7 @@
 # get_success_url
 
+Mengembalikan tujuan redirect dari posted_next atau URL dashboard proyek tujuan via url_project.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # synced_at
 
+DateTimeField waktu sinkronisasi terakhir baris akun dari ERP.
+
 ## Definition
 
 - **Type:** Attribute

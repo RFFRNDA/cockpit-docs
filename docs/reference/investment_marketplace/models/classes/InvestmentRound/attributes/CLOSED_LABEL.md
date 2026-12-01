@@ -1,5 +1,7 @@
 # CLOSED_LABEL
 
+Label tampilan terjemahan untuk status `'CLOSED'` yaitu `'Closed'`.
+
 ## Definition
 
 - **Type:** Attribute

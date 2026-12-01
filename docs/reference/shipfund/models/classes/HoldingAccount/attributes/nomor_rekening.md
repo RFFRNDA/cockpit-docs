@@ -1,5 +1,7 @@
 # nomor_rekening
 
+Nomor rekening escrow di bank kustodian.
+
 ## Definition
 
 - **Type:** Attribute

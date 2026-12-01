@@ -1,5 +1,7 @@
 # user
 
+Relasi ForeignKey opsional ke akun pengguna yang melakukan aktivitas audit.
+
 ## Definition
 
 - **Type:** Attribute

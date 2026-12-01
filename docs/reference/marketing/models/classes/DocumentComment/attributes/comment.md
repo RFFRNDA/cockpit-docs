@@ -1,5 +1,7 @@
 # comment
 
+Isi teks komentar pada dokumen terkait.
+
 ## Definition
 
 - **Type:** Attribute

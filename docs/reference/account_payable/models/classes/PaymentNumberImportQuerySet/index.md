@@ -1,5 +1,7 @@
 # PaymentNumberImportQuerySet
 
+QuerySet kustom untuk `PaymentNumberImport` yang memfilter jenis akun impor, menghitung ringkasan hasil baris, dan mengurutkan dari yang terbaru.
+
 ## Definition
 
 - **Type:** Class

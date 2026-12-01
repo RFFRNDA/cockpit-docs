@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `APEntryProject` yang menggunakan `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

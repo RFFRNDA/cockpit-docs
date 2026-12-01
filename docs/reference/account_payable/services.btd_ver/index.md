@@ -25,5 +25,5 @@ order), so the number is read out of it and nothing is stored: a stored copy cou
 
 | Attribute | Description |
 | :--- | :--- |
-| [BTD_VER](attributes/BTD_VER.md) | - |
-| [MONTH](attributes/MONTH.md) | - |
+| [BTD_VER](attributes/BTD_VER.md) | Pola regex terkompilasi untuk mencocokkan nomor BTD/VER berformat `N/VER/MM/YY` dalam teks Check No. |
+| [MONTH](attributes/MONTH.md) | Sub-pola regex untuk bagian bulan pada nomor BTD/VER berupa dua digit angka atau angka Romawi `I` hingga `XII`. |

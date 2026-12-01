@@ -16,4 +16,4 @@ class InvoiceAge(param, *, choices=None, related_model=None, max_options=None, n
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `Invoice` berdasarkan kelompok rentang hari keterlambatan dari termin yang masih terbuka. |

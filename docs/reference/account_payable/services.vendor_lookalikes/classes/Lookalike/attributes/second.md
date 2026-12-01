@@ -1,5 +1,7 @@
 # second
 
+UUID vendor kedua (ID lebih besar) pada pasangan nama mirip.
+
 ## Definition
 
 - **Type:** Attribute

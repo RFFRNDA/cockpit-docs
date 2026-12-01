@@ -1,5 +1,7 @@
 # MAJOR
 
+Nilai pilihan `LeadClass` untuk propulsi dan senjata.
+
 ## Definition
 
 - **Type:** Attribute

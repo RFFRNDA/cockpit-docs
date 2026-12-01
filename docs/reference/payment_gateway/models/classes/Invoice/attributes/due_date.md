@@ -1,5 +1,7 @@
 # due_date
 
+Tanggal jatuh tempo pembayaran invoice.
+
 ## Definition
 
 - **Type:** Attribute

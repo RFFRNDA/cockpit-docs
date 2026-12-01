@@ -2,4 +2,4 @@
 
 | Method | Description |
 | :--- | :--- |
-| [apply](apply.md) | - |
+| [apply](apply.md) | Menyaring queryset `Invoice` berdasarkan tahap tindak lanjut terakhir atau dokumen yang belum memiliki tahap. |

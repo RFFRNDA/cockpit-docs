@@ -1,5 +1,7 @@
 # target_date
 
+Tanggal acuan (`datetime.date`) evaluasi perbandingan milestone.
+
 ## Definition
 
 - **Type:** Attribute

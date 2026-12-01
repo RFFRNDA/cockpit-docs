@@ -1,5 +1,7 @@
 # rejected
 
+Jumlah baris yang ditolak dalam langkah jawaban pada riwayat.
+
 ## Definition
 
 - **Type:** Attribute

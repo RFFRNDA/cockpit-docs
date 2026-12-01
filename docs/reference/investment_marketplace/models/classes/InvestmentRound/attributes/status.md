@@ -1,5 +1,7 @@
 # status
 
+Status round yang tersimpan berdasarkan `STATUS_CHOICES` dengan nilai bawaan 'UPCOMING'.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # ceo_comment_delete
 
+View untuk menghapus satu CeoComment dan mengarahkan kembali ke dashboard.
+
 ## Definition
 
 - **Type:** Function

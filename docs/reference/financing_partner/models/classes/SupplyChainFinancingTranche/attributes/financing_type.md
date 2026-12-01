@@ -1,5 +1,7 @@
 # financing_type
 
+Jenis pembiayaan tranche berdasarkan `FINANCE_TYPE_CHOICES` dengan nilai bawaan 'FACTORING'.
+
 ## Definition
 
 - **Type:** Attribute

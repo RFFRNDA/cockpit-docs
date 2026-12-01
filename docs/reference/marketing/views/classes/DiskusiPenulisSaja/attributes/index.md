@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [model](model.md) | - | - |
+| [model](model.md) | - | Menentukan model ProjectDiscussionMessage yang dibatasi akses ubah/hapusnya hanya untuk penulis. |

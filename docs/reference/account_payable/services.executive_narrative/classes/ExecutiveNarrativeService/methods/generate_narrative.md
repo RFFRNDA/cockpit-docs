@@ -1,5 +1,7 @@
 # generate_narrative
 
+Menghitung total kewajiban AP open dan jumlah vendor unik lalu menghasilkan ringkasan narasi beserta dua rekomendasi statis.
+
 ## Definition
 
 - **Type:** Method

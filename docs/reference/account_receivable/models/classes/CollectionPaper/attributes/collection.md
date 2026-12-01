@@ -1,5 +1,7 @@
 # collection
 
+ForeignKey (`CASCADE`) ke `Collection` pemilik catatan kelengkapan berkas penagihan.
+
 ## Definition
 
 - **Type:** Attribute

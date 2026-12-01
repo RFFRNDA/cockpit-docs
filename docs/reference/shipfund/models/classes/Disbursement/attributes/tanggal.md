@@ -1,5 +1,7 @@
 # tanggal
 
+Tanggal rencana pencairan dana yang diajukan.
+
 ## Definition
 
 - **Type:** Attribute

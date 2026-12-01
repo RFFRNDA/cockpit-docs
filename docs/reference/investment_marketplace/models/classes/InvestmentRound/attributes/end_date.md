@@ -1,5 +1,7 @@
 # end_date
 
+Tanggal berakhirnya round pendanaan.
+
 ## Definition
 
 - **Type:** Attribute

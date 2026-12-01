@@ -1,5 +1,7 @@
 # post
 
+Menyimpan `PurchaseOrderIssueForm` dan memicu `generate_po_pdf` jika status PO adalah `'ISSUED'` atau `'ACKNOWLEDGED'`.
+
 ## Definition
 
 - **Type:** Method

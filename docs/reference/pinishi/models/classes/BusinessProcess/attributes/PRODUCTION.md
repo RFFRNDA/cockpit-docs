@@ -1,5 +1,7 @@
 # PRODUCTION
 
+Tahap produksi atau manufaktur material oleh pemasok.
+
 ## Definition
 
 - **Type:** Attribute

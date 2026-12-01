@@ -1,5 +1,7 @@
 # rows
 
+Daftar seluruh `AccountRow` milik proyek termasuk wadah unallocated.
+
 ## Definition
 
 - **Type:** Attribute

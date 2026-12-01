@@ -45,16 +45,16 @@ finished and covered what it claimed to.
 
 | Attribute | Description |
 | :--- | :--- |
-| [components_written](attributes/components_written.md) | - |
-| [finished_at](attributes/finished_at.md) | - |
-| [lines_read](attributes/lines_read.md) | - |
-| [observations_written](attributes/observations_written.md) | - |
-| [queries](attributes/queries.md) | - |
-| [read_since](attributes/read_since.md) | - |
-| [started_at](attributes/started_at.md) | - |
-| [triggered_by](attributes/triggered_by.md) | - |
-| [watermark](attributes/watermark.md) | - |
-| [WATERMARK_MARGIN](attributes/WATERMARK_MARGIN.md) | - |
+| [components_written](attributes/components_written.md) | Jumlah baris `Component` yang ditulis selama proses sinkronisasi. |
+| [finished_at](attributes/finished_at.md) | Timestamp waktu selesainya proses sinkronisasi dari ERP. |
+| [lines_read](attributes/lines_read.md) | Jumlah baris pembelian yang dibaca dari sumber ERP selama sinkronisasi. |
+| [observations_written](attributes/observations_written.md) | Jumlah baris `PurchaseObservation` yang ditulis selama sinkronisasi. |
+| [queries](attributes/queries.md) | Jumlah kueri yang dieksekusi selama satu proses sinkronisasi. |
+| [read_since](attributes/read_since.md) | Batas waktu awal pembacaan data ERP pada proses sync, atau null untuk penarikan penuh. |
+| [started_at](attributes/started_at.md) | Timestamp waktu dimulainya proses sinkronisasi. |
+| [triggered_by](attributes/triggered_by.md) | Identitas pemicu eksekusi proses sinkronisasi. |
+| [watermark](attributes/watermark.md) | Batas waktu acuan bagi proses sync inkremental berikutnya, atau null jika sync tidak selesai penuh. |
+| [WATERMARK_MARGIN](attributes/WATERMARK_MARGIN.md) | Rentang mundur 1 jam dari waktu mulai proses sync untuk menentukan batas watermark berikutnya. |
 
 ## Methods
 

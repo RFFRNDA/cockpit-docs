@@ -1,5 +1,7 @@
 # one_date
 
+Penanda boolean khusus jadwal rencana jika seluruh node memiliki satu tanggal mulai yang sama.
+
 ## Definition
 
 - **Type:** Attribute

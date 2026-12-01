@@ -1,5 +1,7 @@
 # provider
 
+Nama penyedia layanan LLM yang menghasilkan laporan.
+
 ## Definition
 
 - **Type:** Attribute

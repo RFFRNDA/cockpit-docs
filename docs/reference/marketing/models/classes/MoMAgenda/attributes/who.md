@@ -1,5 +1,7 @@
 # who
 
+Penanggung jawab (PIC) butir agenda rapat.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # jenis
 
+Kategori jenis status atau penyebab gangguan dari konstanta vmllm untuk penyaringan mesin.
+
 ## Definition
 
 - **Type:** Attribute

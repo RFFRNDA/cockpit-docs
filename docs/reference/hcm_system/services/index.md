@@ -1,5 +1,7 @@
 # hcm_system.services
 
+Menyediakan fungsi layanan HCM untuk menghitung distribusi kuota grade penilaian karyawan.
+
 ## Definition
 
 - **Type:** Module

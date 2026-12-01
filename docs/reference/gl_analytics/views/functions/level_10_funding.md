@@ -1,5 +1,7 @@
 # level_10_funding
 
+View analitik GL Level 10 untuk menganalisis total debit dan kredit per `fund_code` dengan filter pencarian dan paginasi.
+
 ## Definition
 
 - **Type:** Function

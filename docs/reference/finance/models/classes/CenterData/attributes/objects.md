@@ -1,5 +1,7 @@
 # objects
 
+Manager default `CenterData` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

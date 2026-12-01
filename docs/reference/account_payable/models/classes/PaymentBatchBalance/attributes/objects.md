@@ -1,5 +1,7 @@
 # objects
 
+Manager kustom `PaymentBatchBalanceManager`.
+
 ## Definition
 
 - **Type:** Attribute

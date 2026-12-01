@@ -1,5 +1,7 @@
 # is_cancelled
 
+Properti boolean yang bernilai benar ketika status AP ini adalah `'cancelled'`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -24,6 +24,6 @@ md_files/design/13-tujuan-sesudah-simpan.md §3.
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
-| [tab_tujuan](attributes/tab_tujuan.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [model](attributes/model.md) | Menentukan model BodComment yang akan dihapus oleh view ini. |
+| [tab_tujuan](attributes/tab_tujuan.md) | Menetapkan tab tujuan redirect sesudah hapus ke 'approvals'. |
+| [template_name](attributes/template_name.md) | Menentukan template konfirmasi penghapusan 'marketing/generic_confirm_delete.html'. |

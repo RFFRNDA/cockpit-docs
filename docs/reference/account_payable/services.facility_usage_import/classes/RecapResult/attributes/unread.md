@@ -1,5 +1,7 @@
 # unread
 
+Kamus `{heading: jumlah sel terisi}` untuk kolom hitungan bank (`COUNTED`) yang tidak dibaca nilainya.
+
 ## Definition
 
 - **Type:** Attribute

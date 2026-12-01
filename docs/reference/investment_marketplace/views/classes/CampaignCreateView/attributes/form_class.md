@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form Django yang digunakan untuk pembuatan campaign, yaitu `InvestmentProjectForm`.
+
 ## Definition
 
 - **Type:** Attribute

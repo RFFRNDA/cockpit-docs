@@ -1,5 +1,7 @@
 # facility_expiry_date
 
+Tanggal berakhirnya masa berlaku fasilitas kredit proyek.
+
 ## Definition
 
 - **Type:** Attribute

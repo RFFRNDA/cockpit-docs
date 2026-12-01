@@ -1,5 +1,7 @@
 # amount
 
+Nominal dana yang dialokasikan untuk pembayaran milestone.
+
 ## Definition
 
 - **Type:** Attribute

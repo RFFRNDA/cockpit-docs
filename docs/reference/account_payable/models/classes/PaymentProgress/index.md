@@ -16,6 +16,6 @@ class PaymentProgress
 
 | Attribute | Description |
 | :--- | :--- |
-| [in_batch](attributes/in_batch.md) | - |
-| [paid](attributes/paid.md) | - |
-| [remaining](attributes/remaining.md) | - |
+| [in_batch](attributes/in_batch.md) | Persentase bulat nilai AP yang berada di proposal pembayaran terbuka atau disetujui namun belum dibayar. |
+| [paid](attributes/paid.md) | Persentase bulat nilai AP yang sudah dibayar. |
+| [remaining](attributes/remaining.md) | Persentase bulat sisa nilai AP yang belum dibayar maupun berada di dalam proposal. |

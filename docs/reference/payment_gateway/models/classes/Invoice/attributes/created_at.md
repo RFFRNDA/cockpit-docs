@@ -1,5 +1,7 @@
 # created_at
 
+Waktu pembuatan catatan invoice secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

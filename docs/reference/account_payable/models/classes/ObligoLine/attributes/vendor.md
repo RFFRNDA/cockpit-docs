@@ -1,5 +1,7 @@
 # vendor
 
+Relasi opsional ke `Vendor` yang tercatat pada baris Obligo.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # MESSAGES
 
+Pemetaan kode masalah impor nomor pembayaran ke pesan penjelas bagi Treasury.
+
 ## Definition
 
 - **Type:** Attribute

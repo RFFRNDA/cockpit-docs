@@ -1,5 +1,7 @@
 # projects
 
+Relasi many-to-many ke `Project` melalui model perantara `APEntryProject`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # project_id_tujuan
 
+Mengembalikan atribut project_id dari self.object sebagai ID proyek tujuan.
+
 ## Definition
 
 - **Type:** Method

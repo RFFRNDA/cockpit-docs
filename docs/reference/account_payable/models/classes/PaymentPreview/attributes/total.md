@@ -1,5 +1,7 @@
 # total
 
+Jumlah total `ErpPayment` yang dimiliki AP terkait.
+
 ## Definition
 
 - **Type:** Attribute

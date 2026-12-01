@@ -1,5 +1,7 @@
 # out_plan
 
+Total rencana arus kas keluar pada bulan ini dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

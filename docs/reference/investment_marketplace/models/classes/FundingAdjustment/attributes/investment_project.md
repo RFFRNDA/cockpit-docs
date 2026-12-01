@@ -1,5 +1,7 @@
 # investment_project
 
+Relasi ForeignKey ke `InvestmentProject` yang menerima penyesuaian dana dengan proteksi PROTECT.
+
 ## Definition
 
 - **Type:** Attribute

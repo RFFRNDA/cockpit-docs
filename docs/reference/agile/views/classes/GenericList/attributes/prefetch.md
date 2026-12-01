@@ -1,5 +1,7 @@
 # prefetch
 
+Tuple nama relasi balik untuk prefetch_related saat memuat queryset.
+
 ## Definition
 
 - **Type:** Attribute

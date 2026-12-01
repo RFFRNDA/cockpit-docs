@@ -1,5 +1,7 @@
 # entered_at
 
+DateTimeField (`auto_now_add=True`) waktu pencatatan saldo pembuka.
+
 ## Definition
 
 - **Type:** Attribute

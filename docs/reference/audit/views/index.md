@@ -44,6 +44,6 @@ orang lain.
 
 | Attribute | Description |
 | :--- | :--- |
-| [ACTION_SLUG](attributes/ACTION_SLUG.md) | - |
-| [NOTE_LABELS](attributes/NOTE_LABELS.md) | - |
-| [RECENT_LIMIT](attributes/RECENT_LIMIT.md) | - |
+| [ACTION_SLUG](attributes/ACTION_SLUG.md) | Pemetaan konstanta LogEntry.Action ke nama slug kelas CSS badge (create, update, delete, access). |
+| [NOTE_LABELS](attributes/NOTE_LABELS.md) | Pemetaan kunci pada LogEntry.additional_data ke label tampilan catatan tambahan di samping baris log. |
+| [RECENT_LIMIT](attributes/RECENT_LIMIT.md) | Batas bawaan jumlah baris terbaru (25) yang dikembalikan oleh fungsi recent_rows. |

@@ -1,5 +1,7 @@
 # form_valid
 
+Mengisi status awal objek dengan PurchasingPlan.STARTING_STATUS sebelum menyimpan form.
+
 ## Definition
 
 - **Type:** Method

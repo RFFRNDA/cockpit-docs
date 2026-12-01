@@ -1,5 +1,7 @@
 # obligo_id
 
+ID `ObligoLine` terkait untuk baris perhatian yang berasal dari daftar Obligo.
+
 ## Definition
 
 - **Type:** Attribute

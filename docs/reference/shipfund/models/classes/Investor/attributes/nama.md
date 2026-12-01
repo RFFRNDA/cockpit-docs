@@ -1,5 +1,7 @@
 # nama
 
+Nama lengkap atau nama entitas profil investor.
+
 ## Definition
 
 - **Type:** Attribute

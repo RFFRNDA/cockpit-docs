@@ -1,5 +1,7 @@
 # ExecutiveNarrativeService
 
+Layanan penyusun teks narasi ringkas eksekutif mengenai kondisi kewajiban AP berstatus open.
+
 ## Definition
 
 - **Type:** Class
@@ -13,4 +15,4 @@ class ExecutiveNarrativeService
 
 | Method | Description |
 | :--- | :--- |
-| [generate_narrative](methods/generate_narrative.md) | - |
+| [generate_narrative](methods/generate_narrative.md) | Menghitung total kewajiban AP open dan jumlah vendor unik lalu menghasilkan ringkasan narasi beserta dua rekomendasi statis. |

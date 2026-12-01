@@ -22,12 +22,12 @@ min, max, average, freshness.
 
 | Attribute | Description |
 | :--- | :--- |
-| [column](attributes/column.md) | - |
-| [refreshed_at](attributes/refreshed_at.md) | - |
-| [stats](attributes/stats.md) | - |
+| [column](attributes/column.md) | Relasi OneToOneField ke model ClickHouseColumn pemilik profil statistik dengan penghapusan cascade. |
+| [refreshed_at](attributes/refreshed_at.md) | Waktu pembaruan terakhir profil kolom yang diperbarui otomatis setiap kali disimpan. |
+| [stats](attributes/stats.md) | Field JSON dengan default dict untuk menyimpan statistik profiling per kolom ClickHouse. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Menetapkan label verbose tunggal dan jamak untuk model ClickHouseColumnProfile. |

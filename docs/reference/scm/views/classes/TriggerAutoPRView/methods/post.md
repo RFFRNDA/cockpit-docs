@@ -1,5 +1,7 @@
 # post
 
+Mengubah status `SCMProjectRequirement` menjadi `'PR_GENERATED'` berdasarkan `requirement_id` pada JSON.
+
 ## Definition
 
 - **Type:** Method

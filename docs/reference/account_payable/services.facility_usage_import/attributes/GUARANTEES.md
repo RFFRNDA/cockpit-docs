@@ -1,5 +1,7 @@
 # GUARANTEES
 
+Frozenset nama produk kanonik garansi bank (`'BANK GARANSI'`, `'BG'`) yang tidak dibuatkan `Vendor` saat impor.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # ElementCreateView
 
+View berbasis kelas untuk membuat data `ShipElement` baru.
+
 ## Definition
 
 - **Type:** Class
@@ -14,7 +16,7 @@ class ElementCreateView
 
 | Attribute | Description |
 | :--- | :--- |
-| [form_class](attributes/form_class.md) | - |
-| [model](attributes/model.md) | - |
-| [success_url](attributes/success_url.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [form_class](attributes/form_class.md) | Kelas form pendaftaran elemen (`ShipElementCreateForm`). |
+| [model](attributes/model.md) | Model target yang dibuat, yaitu `ShipElement`. |
+| [success_url](attributes/success_url.md) | URL tujuan setelah penyimpanan, yaitu `monitoring:dashboard`. |
+| [template_name](attributes/template_name.md) | Template form elemen ('monitoring/element_form.html'). |

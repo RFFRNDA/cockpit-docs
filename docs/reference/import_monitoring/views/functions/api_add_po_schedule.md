@@ -1,5 +1,7 @@
 # api_add_po_schedule
 
+Endpoint POST untuk membuat atau memperbarui `PurchaseOrderSchedule` pada pasangan PO dan `stage_index` tertentu.
+
 ## Definition
 
 - **Type:** Function

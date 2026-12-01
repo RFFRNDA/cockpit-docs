@@ -1,5 +1,7 @@
 # planned_step
 
+Node workflow rencana pada tanggal target, atau `None`.
+
 ## Definition
 
 - **Type:** Attribute

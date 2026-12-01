@@ -1,5 +1,7 @@
 # NEW
 
+Pilihan status `'new'` untuk alert baru sebelum ada keputusan peninjau.
+
 ## Definition
 
 - **Type:** Attribute

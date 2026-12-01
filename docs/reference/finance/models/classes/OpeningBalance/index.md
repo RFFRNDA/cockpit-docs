@@ -34,18 +34,18 @@ facilities and the bank's lists (`account_payable.services.facility_usage`).
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [currency](attributes/currency.md) | - |
-| [date](attributes/date.md) | - |
-| [entered_at](attributes/entered_at.md) | - |
-| [entered_by](attributes/entered_by.md) | - |
-| [EXPIRY_BEFORE_DAY](attributes/EXPIRY_BEFORE_DAY.md) | - |
-| [expiry_date](attributes/expiry_date.md) | - |
-| [is_idr](attributes/is_idr.md) | - |
+| [amount](attributes/amount.md) | DecimalField saldo kas awal pada `date` dengan nilai tidak negatif (`>= 0`). |
+| [currency](attributes/currency.md) | ForeignKey (`PROTECT`) ke `Currency` untuk mata uang saldo pembuka. |
+| [date](attributes/date.md) | DateField tanggal mulai berlakunya saldo pembuka ini. |
+| [entered_at](attributes/entered_at.md) | DateTimeField (`auto_now_add=True`) waktu pencatatan saldo pembuka. |
+| [entered_by](attributes/entered_by.md) | ForeignKey opsional (`SET_NULL`, non-editable) ke model user pencatat saldo pembuka. |
+| [EXPIRY_BEFORE_DAY](attributes/EXPIRY_BEFORE_DAY.md) | Konstanta pesan validasi ketika `expiry_date` lebih awal daripada `date`. |
+| [expiry_date](attributes/expiry_date.md) | DateField opsional hari terakhir berlakunya baris saldo ini. |
+| [is_idr](attributes/is_idr.md) | Property boolean yang bernilai `True` jika mata uang saldo ini adalah IDR. |
 | [label](attributes/label.md) | The amount as a reader writes it: `Rp 1.000.000`, `USD 2.500,50`. |
 | [order_key](attributes/order_key.md) | Where the position sits in a list: rupiah first, then by symbol, then the cash nobody named, then by source. |
-| [position](attributes/position.md) | - |
-| [source](attributes/source.md) | - |
+| [position](attributes/position.md) | Property yang mengembalikan tuple `(source_id, currency_id)` sebagai kunci posisi saldo via `position_of`. |
+| [source](attributes/source.md) | ForeignKey opsional (`PROTECT`) ke `FundSource` pemilik kas atau `None` jika tanpa sumber. |
 | [title](attributes/title.md) | What the screens call this position when they name one: `Kas BNI USD`, or `USD` for the cash nobody named. |
 | [writer](attributes/writer.md) | Who wrote it, as a name; empty once that account is gone. |
 
@@ -55,7 +55,7 @@ facilities and the bank's lists (`account_payable.services.facility_usage`).
 | :--- | :--- |
 | [audit_text](methods/audit_text.md) | `rows` as the audit log keeps them: source, amount, day and id of each, so the row can be found again. |
 | [by_day](methods/by_day.md) | `{date: [rows, newest first]}` for the dates from `first` to `last`, both included. |
-| [clean](methods/clean.md) | - |
+| [clean](methods/clean.md) | Memvalidasi bahwa `expiry_date` tidak mendahului `date` dan melempar `ValidationError` jika melanggar. |
 | [idr_on](methods/idr_on.md) | This amount in IDR at the rate of `day`; None when its currency has no rate at all. |
 | [on](methods/on.md) | The balances written for `day`: the newest row of each position, or an empty list. |
 | [position_of](methods/position_of.md) | What a later row replaces: the same source in the same currency. No source is a position of its own. |
@@ -74,4 +74,4 @@ facilities and the bank's lists (`account_payable.services.facility_usage`).
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi urutan terbaru dulu (`-date`, `-id`), index `(date, id)`, serta check constraint untuk `amount >= 0` dan `expiry_date >= date`. |

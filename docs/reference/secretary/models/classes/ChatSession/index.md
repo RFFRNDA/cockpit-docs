@@ -21,18 +21,18 @@ deleted with its exchanges `sessions.RETENTION_DAYS` after its last question (`s
 
 | Attribute | Description |
 | :--- | :--- |
-| [channel](attributes/channel.md) | - |
-| [CHANNELS](attributes/CHANNELS.md) | - |
-| [chat_id](attributes/chat_id.md) | - |
-| [chat_name](attributes/chat_name.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [ended_at](attributes/ended_at.md) | - |
-| [guest](attributes/guest.md) | - |
-| [module](attributes/module.md) | - |
-| [user](attributes/user.md) | - |
+| [channel](attributes/channel.md) | Kanal asal percakapan berupa portal modul, WhatsApp grup, atau WhatsApp pribadi. |
+| [CHANNELS](attributes/CHANNELS.md) | Daftar pilihan kanal komunikasi yang tersedia untuk field channel. |
+| [chat_id](attributes/chat_id.md) | Identitas JID chat WhatsApp (grup atau pribadi) milik sesi percakapan, atau string kosong untuk portal. |
+| [chat_name](attributes/chat_name.md) | Nama subjek grup WhatsApp saat pertanyaan diterima. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan sesi percakapan secara otomatis. |
+| [ended_at](attributes/ended_at.md) | Waktu saat pengguna mengakhiri sesi dengan memulai obrolan baru. |
+| [guest](attributes/guest.md) | Identitas penanya di grup WhatsApp yang belum memiliki akun Cockpit. |
+| [module](attributes/module.md) | Nama modul tempat percakapan berlangsung. |
+| [user](attributes/user.md) | Pengguna Cockpit yang memiliki sesi percakapan ini, atau null untuk tamu WhatsApp. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata ChatSession dengan urutan terbaru lebih dulu serta index pada (user, module, -created_at). |

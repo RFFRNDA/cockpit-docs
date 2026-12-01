@@ -1,5 +1,7 @@
 # code
 
+Kode vendor ERP (`receiver_id`) yang menyertai baris masukan, jika ada.
+
 ## Definition
 
 - **Type:** Attribute

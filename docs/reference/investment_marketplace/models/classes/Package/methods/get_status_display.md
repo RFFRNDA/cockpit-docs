@@ -1,5 +1,7 @@
 # get_status_display
 
+Mengembalikan label tampilan terjemahan dari `STATUS_LABELS` sesuai properti `status` package.
+
 ## Definition
 
 - **Type:** Method

@@ -45,4 +45,4 @@ notifikasinya, bukan dari judulnya.
 
 | Attribute | Description |
 | :--- | :--- |
-| [BADGE_BATAS](attributes/BADGE_BATAS.md) | - |
+| [BADGE_BATAS](attributes/BADGE_BATAS.md) | Angka maksimum pada badge notifikasi belum dibaca sebelum tampilan memotongnya menjadi 99+. |

@@ -1,5 +1,7 @@
 # get_success_url
 
+Mengembalikan URL halaman detail elemen induk setelah laporan berhasil disimpan.
+
 ## Definition
 
 - **Type:** Method

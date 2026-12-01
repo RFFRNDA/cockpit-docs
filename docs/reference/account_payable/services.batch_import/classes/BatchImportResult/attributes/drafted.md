@@ -1,5 +1,7 @@
 # drafted
 
+Jumlah baris installment yang berhasil ditambahkan ke proposal `draft`.
+
 ## Definition
 
 - **Type:** Attribute

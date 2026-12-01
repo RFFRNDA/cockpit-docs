@@ -1,5 +1,7 @@
 # user
 
+Relasi ForeignKey ke pengguna yang melakukan kunjungan halaman.
+
 ## Definition
 
 - **Type:** Attribute

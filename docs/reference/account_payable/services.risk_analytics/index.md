@@ -17,10 +17,10 @@ The score rests on the AP's age, which grows every day, so a stored score is sta
 | Class | Description |
 | :--- | :--- |
 | [Risk](classes/Risk/index.md) | The score of one AP and the parts it is made of, each from 0 to 1. |
-| [RiskAnalyticsService](classes/RiskAnalyticsService/index.md) | - |
+| [RiskAnalyticsService](classes/RiskAnalyticsService/index.md) | Layanan untuk menghitung skor risiko dan mengelompokkan tingkat risiko setiap `APEntry` yang memiliki nominal. |
 
 ## Attributes
 
 | Attribute | Description |
 | :--- | :--- |
-| [LEVELS](attributes/LEVELS.md) | - |
+| [LEVELS](attributes/LEVELS.md) | Tuple empat tingkat kategori risiko (`'LOW'`, `'MEDIUM'`, `'HIGH'`, `'CRITICAL'`) dari rendah ke kritis. |

@@ -1,5 +1,7 @@
 # delete_mom_api
 
+Endpoint API berbasis POST untuk menghapus satu entri MoM beserta agenda terkait dan mengembalikan JSON status.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # provider
 
+Nama penyedia layanan LLM yang menjalankan agent.
+
 ## Definition
 
 - **Type:** Attribute

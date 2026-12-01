@@ -1,5 +1,7 @@
 # is_active
 
+BooleanField penanda apakah jalur transisi ini aktif (default `True`).
+
 ## Definition
 
 - **Type:** Attribute

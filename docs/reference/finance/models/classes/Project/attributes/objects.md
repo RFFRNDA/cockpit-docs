@@ -1,5 +1,7 @@
 # objects
 
+Manager default `Project` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # VerifyMilestoneView
 
+View POST untuk memverifikasi milestone pembayaran yang berstatus `'PENDING'` menjadi `'VERIFIED'`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class VerifyMilestoneView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Mengubah status `MilestonePayment` dari `'PENDING'` menjadi `'VERIFIED'` jika memenuhi syarat, menampilkan pesan status, lalu mengalihkan ke dashboard Escrow. |

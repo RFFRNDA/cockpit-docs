@@ -1,5 +1,7 @@
 # MapLegacyPlanView
 
+View endpoint untuk memetakan baris `PurchasingPlan` lama menjadi `SCMProjectRequirement`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class MapLegacyPlanView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Menautkan `PurchasingPlan` ke `MaterialCatalog` serta `TaskRegister` yang sesuai dan membuat `SCMProjectRequirement` baru. |

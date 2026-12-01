@@ -1,5 +1,7 @@
 # opened_at
 
+Waktu item pekerjaan pertama kali dibuat.
+
 ## Definition
 
 - **Type:** Attribute

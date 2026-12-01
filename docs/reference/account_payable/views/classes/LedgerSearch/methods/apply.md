@@ -1,5 +1,7 @@
 # apply
 
+Menerapkan filter pencarian teks bebas `q` ke queryset `APEntry` melalui `_filter_entries`.
+
 ## Definition
 
 - **Type:** Method

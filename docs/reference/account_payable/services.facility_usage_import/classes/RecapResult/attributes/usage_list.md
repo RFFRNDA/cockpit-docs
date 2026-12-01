@@ -1,5 +1,7 @@
 # usage_list
 
+Instance `FacilityUsageList` yang tersimpan, atau None apabila impor gagal atau dibatalkan.
+
 ## Definition
 
 - **Type:** Attribute

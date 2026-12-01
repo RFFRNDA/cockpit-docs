@@ -1,5 +1,7 @@
 # rows
 
+Daftar objek `AccountRow` yang termasuk dalam kelompok WBS ini.
+
 ## Definition
 
 - **Type:** Attribute

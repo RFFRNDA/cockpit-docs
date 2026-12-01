@@ -1,5 +1,7 @@
 # approved_at
 
+Timestamp waktu pencatatan persetujuan secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

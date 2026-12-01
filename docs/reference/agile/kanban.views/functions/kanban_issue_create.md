@@ -1,5 +1,7 @@
 # kanban_issue_create
 
+View GET/POST untuk membuat satu card Kanban baru baik lewat modal, fetch AJAX, maupun halaman form biasa.
+
 ## Definition
 
 - **Type:** Function

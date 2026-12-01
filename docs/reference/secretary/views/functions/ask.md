@@ -1,5 +1,7 @@
 # ask
 
+Menerima payload JSON pertanyaan dari portal modul maupun Executive, memvalidasi inputnya, meneruskannya ke pipeline.answer, dan mengembalikan balasan JSON.
+
 ## Definition
 
 - **Type:** Function

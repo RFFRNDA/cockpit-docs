@@ -1,5 +1,7 @@
 # CLOSED
 
+Konstanta string `'CLOSED'` yang menandakan target penggalangan dana round telah terpenuhi.
+
 ## Definition
 
 - **Type:** Attribute

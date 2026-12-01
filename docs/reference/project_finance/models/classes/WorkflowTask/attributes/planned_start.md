@@ -1,5 +1,7 @@
 # planned_start
 
+DateField opsional tanggal mulai rencana tugas node.
+
 ## Definition
 
 - **Type:** Attribute

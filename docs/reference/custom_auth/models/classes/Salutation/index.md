@@ -1,5 +1,7 @@
 # Salutation
 
+Pilihan gelar sapaan (TextChoices) pada CustomUser.salutation yang terdiri atas Mr dan Ms.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class Salutation
 
 | Attribute | Description |
 | :--- | :--- |
-| [MR](attributes/MR.md) | - |
-| [MS](attributes/MS.md) | - |
+| [MR](attributes/MR.md) | Pilihan enum sapaan 'Mr' pada Salutation. |
+| [MS](attributes/MS.md) | Pilihan enum sapaan 'Ms' pada Salutation. |

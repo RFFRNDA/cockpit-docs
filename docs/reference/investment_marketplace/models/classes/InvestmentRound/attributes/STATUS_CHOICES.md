@@ -1,5 +1,7 @@
 # STATUS_CHOICES
 
+Daftar pilihan status tersimpan untuk round pendanaan (`UPCOMING`, `ACTIVE`).
+
 ## Definition
 
 - **Type:** Attribute

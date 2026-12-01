@@ -1,5 +1,7 @@
 # get
 
+Merender halaman formulir unggah ekspor General Ledger (`gl_analytics/import.html`).
+
 ## Definition
 
 - **Type:** Method

@@ -22,12 +22,12 @@ says nothing, so it neither stands nor replaces an older one.
 
 | Attribute | Description |
 | :--- | :--- |
-| [as_of](attributes/as_of.md) | - |
-| [entered_at](attributes/entered_at.md) | - |
-| [entered_by](attributes/entered_by.md) | - |
-| [facility](attributes/facility.md) | - |
+| [as_of](attributes/as_of.md) | Tanggal posisi berlakunya data laporan bank pada snapshot ini. |
+| [entered_at](attributes/entered_at.md) | Timestamp saat baris snapshot bank ini dicatat ke sistem. |
+| [entered_by](attributes/entered_by.md) | Relasi opsional ke akun pengguna yang mengunggah atau memasukkan snapshot bank ini. |
+| [facility](attributes/facility.md) | Relasi opsional ke `finance.Facility` pemilik snapshot, atau null jika pengunggah tidak mengisinya. |
 | [facility_label](attributes/facility_label.md) | The facility's label (name and currency), or the words for a list written by someone who did not give one. |
-| [KIND](attributes/KIND.md) | - |
+| [KIND](attributes/KIND.md) | Nama jenis daftar bank yang diisi oleh subclass untuk format tampilan `__str__`. |
 | [writer](attributes/writer.md) | Who wrote it, as a name; empty once that account is gone. |
 
 ## Methods
@@ -40,4 +40,4 @@ says nothing, so it neither stands nor replaces an older one.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model abstrak `BankSnapshot` dengan urutan bawaan terbaru berdasarkan `-as_of` dan `-id`. |

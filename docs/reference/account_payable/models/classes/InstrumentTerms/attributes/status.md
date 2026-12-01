@@ -1,5 +1,7 @@
 # status
 
+Relasi opsional ke `InstrumentStatus` untuk status dokumen yang dibuka bank.
+
 ## Definition
 
 - **Type:** Attribute

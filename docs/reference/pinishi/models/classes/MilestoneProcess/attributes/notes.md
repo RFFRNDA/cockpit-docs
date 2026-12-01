@@ -1,5 +1,7 @@
 # notes
 
+Keterangan tambahan mengenai langkah milestone.
+
 ## Definition
 
 - **Type:** Attribute

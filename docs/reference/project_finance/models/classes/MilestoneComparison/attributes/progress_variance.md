@@ -1,5 +1,7 @@
 # progress_variance
 
+Selisih antara `actual_progress` dan `planned_progress`.
+
 ## Definition
 
 - **Type:** Attribute

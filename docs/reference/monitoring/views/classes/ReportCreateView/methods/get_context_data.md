@@ -1,5 +1,7 @@
 # get_context_data
 
+Menyertakan objek `ShipElement` target sebagai 'element' ke dalam konteks template.
+
 ## Definition
 
 - **Type:** Method

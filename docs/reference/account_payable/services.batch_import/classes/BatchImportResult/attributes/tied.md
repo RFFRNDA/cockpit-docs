@@ -1,5 +1,7 @@
 # tied
 
+Jumlah pembayaran posted yang berhasil ditautkan ke installment AP selama impor.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # country
 
+Negara asal perusahaan supplier.
+
 ## Definition
 
 - **Type:** Attribute

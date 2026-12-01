@@ -1,5 +1,7 @@
 # model
 
+Menentukan model TaskRegister untuk view pembuatan.
+
 ## Definition
 
 - **Type:** Attribute

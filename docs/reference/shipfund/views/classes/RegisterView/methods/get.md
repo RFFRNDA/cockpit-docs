@@ -1,5 +1,7 @@
 # get
 
+Merender formulir pendaftaran RegistrasiInvestorForm sesuai status akun yang sedang login.
+
 ## Definition
 
 - **Type:** Method

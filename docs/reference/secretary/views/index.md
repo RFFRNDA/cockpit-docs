@@ -22,7 +22,7 @@ module's view right.
 
 | Function | Description |
 | :--- | :--- |
-| [ask](functions/ask.md) | - |
+| [ask](functions/ask.md) | Menerima payload JSON pertanyaan dari portal modul maupun Executive, memvalidasi inputnya, meneruskannya ke pipeline.answer, dan mengembalikan balasan JSON. |
 | [history](functions/history.md) | The asker's running session in this module, so the panel picks up where it was left. |
 | [llm_calls](functions/llm_calls.md) | `?after=<exchange id>`: every LLM call of the exchanges after it, oldest first, with real token counts. |
 | [new_chat](functions/new_chat.md) | End the running conversation: the next question starts a session with no earlier turns. |
@@ -36,8 +36,8 @@ module's view right.
 
 | Attribute | Description |
 | :--- | :--- |
-| [FEED_SESSIONS](attributes/FEED_SESSIONS.md) | - |
-| [FEED_VERSION](attributes/FEED_VERSION.md) | - |
-| [LLM_CALLS_PAGE](attributes/LLM_CALLS_PAGE.md) | - |
-| [logger](attributes/logger.md) | - |
-| [PREVIEW](attributes/PREVIEW.md) | - |
+| [FEED_SESSIONS](attributes/FEED_SESSIONS.md) | Jumlah maksimum sesi percakapan terbaru yang dikembalikan oleh endpoint session_list. |
+| [FEED_VERSION](attributes/FEED_VERSION.md) | Versi skema JSON feed Secretary yang dikirimkan ke Agent Monitoring. |
+| [LLM_CALLS_PAGE](attributes/LLM_CALLS_PAGE.md) | Batas jumlah baris Exchange per halaman pada endpoint paginasi llm_calls. |
+| [logger](attributes/logger.md) | Logger modul untuk mencatat kegagalan pemrosesan permintaan Secretary di portal dan WhatsApp. |
+| [PREVIEW](attributes/PREVIEW.md) | Batas panjang karakter pratinjau pertanyaan terakhir pada ringkasan sesi. |

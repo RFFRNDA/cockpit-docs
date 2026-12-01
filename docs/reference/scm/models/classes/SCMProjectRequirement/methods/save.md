@@ -1,5 +1,7 @@
 # save
 
+Mengisi `target_arrival_date` dari `wbs_task` atau `purchasing_plan_track` jika kosong, lalu memanggil `full_clean()` sebelum menyimpan.
+
 ## Definition
 
 - **Type:** Method

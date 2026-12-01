@@ -1,5 +1,7 @@
 # diverifikasi_pada
 
+Waktu pencatatan keputusan verifikasi atau penolakan oleh surveyor.
+
 ## Definition
 
 - **Type:** Attribute

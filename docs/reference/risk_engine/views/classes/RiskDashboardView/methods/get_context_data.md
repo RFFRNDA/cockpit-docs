@@ -1,5 +1,7 @@
 # get_context_data
 
+Menyiapkan konteks template berisi daftar RiskAssessment terbaru per InvestmentProject dan AISuggestion terurut dari yang terbaru.
+
 ## Definition
 
 - **Type:** Method

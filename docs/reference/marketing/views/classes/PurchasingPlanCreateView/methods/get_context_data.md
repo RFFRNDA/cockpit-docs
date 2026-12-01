@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan judul halaman 'Tambah Purchasing Plan' ke context template.
+
 ## Definition
 
 - **Type:** Method

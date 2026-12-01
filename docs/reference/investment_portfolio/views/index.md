@@ -1,5 +1,7 @@
 # investment_portfolio.views
 
+View dan helper perhitungan imbal hasil untuk dashboard Portfolio investor serta penambahan dana wallet.
+
 ## Definition
 
 - **Type:** Module
@@ -10,8 +12,8 @@
 
 | Class | Description |
 | :--- | :--- |
-| [AddWalletFundsView](classes/AddWalletFundsView/index.md) | - |
-| [PortfolioDashboardView](classes/PortfolioDashboardView/index.md) | - |
+| [AddWalletFundsView](classes/AddWalletFundsView/index.md) | View POST untuk menambahkan dana deposit ke wallet investor saat ini. |
+| [PortfolioDashboardView](classes/PortfolioDashboardView/index.md) | TemplateView yang menampilkan dashboard Portfolio investor mencakup ringkasan investasi, dividen, riwayat imbal hasil, dan rata-rata estimasi ROI. |
 
 ## Functions
 

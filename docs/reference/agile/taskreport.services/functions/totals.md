@@ -1,5 +1,7 @@
 # totals
 
+Menghitung total item selesai dalam periode, item masih terbuka, dan bug terbuka dari daftar WorkRecord.
+
 ## Definition
 
 - **Type:** Function

@@ -24,7 +24,7 @@ paid out of cash by definition. It is the plan, not the drawing: the bank opens 
 
 | Attribute | Description |
 | :--- | :--- |
-| [ap_entry](attributes/ap_entry.md) | - |
+| [ap_entry](attributes/ap_entry.md) | Relasi one-to-one ke `APEntry` dokumen LC atau SKBDN yang metode pembayarannya dipilih. |
 | [facility](attributes/facility.md) | The facility drawn on; None for cash. |
 
 ## Methods

@@ -16,8 +16,8 @@ class MaterialClassRequirement
 
 | Attribute | Description |
 | :--- | :--- |
-| [component](attributes/component.md) | - |
-| [society](attributes/society.md) | - |
+| [component](attributes/component.md) | Relasi ForeignKey ke `MaterialCatalog` yang mensyaratkan sertifikasi kelas. |
+| [society](attributes/society.md) | Relasi ForeignKey ke `ClassSociety` yang disyaratkan bagi komponen. |
 
 ## Nested Classes
 

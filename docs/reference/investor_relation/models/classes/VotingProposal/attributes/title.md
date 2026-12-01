@@ -1,5 +1,7 @@
 # title
 
+Judul proposal pemungutan suara.
+
 ## Definition
 
 - **Type:** Attribute

@@ -28,13 +28,13 @@ known, which is allowed and is shown as such.
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [date](attributes/date.md) | - |
-| [entered_at](attributes/entered_at.md) | - |
-| [entered_by](attributes/entered_by.md) | - |
-| [facility](attributes/facility.md) | - |
-| [Restoration](attributes/Restoration.md) | - |
-| [restoration](attributes/restoration_2.md) | - |
+| [amount](attributes/amount.md) | DecimalField batas maksimum penarikan fasilitas dalam mata uang fasilitas (`>= 0`). |
+| [date](attributes/date.md) | DateField tanggal mulai berlakunya catatan batas fasilitas ini. |
+| [entered_at](attributes/entered_at.md) | DateTimeField (`auto_now_add=True`) waktu pencatatan batas fasilitas. |
+| [entered_by](attributes/entered_by.md) | ForeignKey opsional (`SET_NULL`, non-editable) ke model user pencatat batas fasilitas. |
+| [facility](attributes/facility.md) | ForeignKey (`PROTECT`) ke `Facility` pemilik batas kredit ini. |
+| [Restoration](attributes/Restoration.md) | Referensi kelas pilihan `Restoration` pada `FacilityLimit` untuk aturan pemulihan limit. |
+| [restoration](attributes/restoration_2.md) | CharField opsional pilihan `Restoration` yang menentukan kapan limit terpakai kembali tersedia. |
 | [writer](attributes/writer.md) | Who wrote it, as a name; empty once that account is gone. |
 
 ## Methods
@@ -48,4 +48,4 @@ known, which is allowed and is shown as such.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi urutan terbaru dulu (`-date`, `-id`) serta check constraint pada `restoration` dan `amount >= 0`. |

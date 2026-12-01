@@ -19,4 +19,4 @@ Whole numbers read from request text (a page number, an id), shared by the pages
 
 | Attribute | Description |
 | :--- | :--- |
-| [MAX_NUMBER_DIGITS](attributes/MAX_NUMBER_DIGITS.md) | - |
+| [MAX_NUMBER_DIGITS](attributes/MAX_NUMBER_DIGITS.md) | Batas maksimum panjang digit ASCII (`18`) yang diterima oleh `whole_number` saat mem-parsing angka bulat dari request. |

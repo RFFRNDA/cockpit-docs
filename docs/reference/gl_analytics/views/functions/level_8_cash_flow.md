@@ -1,5 +1,7 @@
 # level_8_cash_flow
 
+View analitik GL Level 8 untuk menganalisis aliran debit, kredit, dan arus bersih bulanan pada akun `Cash` atau `Bank`.
+
 ## Definition
 
 - **Type:** Function

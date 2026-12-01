@@ -1,5 +1,7 @@
 # ceo_comment
 
+Relasi ke CeoComment yang dibalas.
+
 ## Definition
 
 - **Type:** Attribute

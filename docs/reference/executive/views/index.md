@@ -33,11 +33,11 @@ row and the agent readings it comes from. The checker's objections are left out,
 
 | Attribute | Description |
 | :--- | :--- |
-| [AVATAR](attributes/AVATAR.md) | - |
-| [BOD](attributes/BOD.md) | - |
-| [KIND_ICON](attributes/KIND_ICON.md) | - |
-| [ROLES](attributes/ROLES.md) | - |
-| [STALE](attributes/STALE.md) | - |
-| [STALE_DAYS](attributes/STALE_DAYS.md) | - |
-| [UNDATED](attributes/UNDATED.md) | - |
-| [WORST_FIRST](attributes/WORST_FIRST.md) | - |
+| [AVATAR](attributes/AVATAR.md) | Pemetaan path gambar avatar untuk Director Agent dan General Manager Agent pada halaman Executive. |
+| [BOD](attributes/BOD.md) | Label jenis baris untuk permintaan keputusan BoD yang diambil dari JENIS_LABEL. |
+| [KIND_ICON](attributes/KIND_ICON.md) | Pemetaan jenis baris eskalasi ke nama ikon tampilan pada halaman Executive. |
+| [ROLES](attributes/ROLES.md) | Deskripsi peran satu baris untuk Director Agent dan General Manager Agent yang ditampilkan di bawah nama masing-masing. |
+| [STALE](attributes/STALE.md) | Teks label peringatan apabila laporan terakhir Manajer melebihi batas STALE_DAYS hari. |
+| [STALE_DAYS](attributes/STALE_DAYS.md) | Batas jumlah hari maksimal sebelum laporan terakhir Manajer ditandai kedaluwarsa. |
+| [UNDATED](attributes/UNDATED.md) | Teks fallback yang ditampilkan ketika baris masalah tidak memiliki impact_date. |
+| [WORST_FIRST](attributes/WORST_FIRST.md) | Pemetaan urutan prioritas status kesehatan laporan Manajer dari yang terburuk lebih dulu. |

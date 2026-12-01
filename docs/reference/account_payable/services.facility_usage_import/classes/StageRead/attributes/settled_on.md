@@ -1,5 +1,7 @@
 # settled_on
 
+Tanggal pelunasan tahap UPAS dari kolom `Tanggal Pelunasan`, jika ada.
+
 ## Definition
 
 - **Type:** Attribute

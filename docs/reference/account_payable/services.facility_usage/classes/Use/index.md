@@ -21,6 +21,6 @@ class Use
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [since](attributes/since.md) | - |
-| [until](attributes/until.md) | - |
+| [amount](attributes/amount.md) | Nominal penggunaan fasilitas dari dokumen atau BTD ini, atau None jika tidak tercantum di daftar bank. |
+| [since](attributes/since.md) | Tanggal terbit dokumen atau pencairan BTD, atau None jika dianggap berlaku sejak awal. |
+| [until](attributes/until.md) | Tanggal pelunasan dokumen atau tanggal penggantian daftar yang menghilangkannya, atau None jika belum dilunasi. |

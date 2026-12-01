@@ -1,5 +1,7 @@
 # FAQ
 
+Model pasangan pertanyaan yang sering diajukan (FAQ) dan jawabannya bagi investor.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class FAQ
 
 | Attribute | Description |
 | :--- | :--- |
-| [answer](attributes/answer.md) | - |
-| [question](attributes/question.md) | - |
+| [answer](attributes/answer.md) | Teks jawaban atas pertanyaan FAQ. |
+| [question](attributes/question.md) | Teks pertanyaan yang sering diajukan investor. |

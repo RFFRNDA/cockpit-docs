@@ -1,5 +1,7 @@
 # dashboard
 
+Merender halaman ringkasan monitoring impor pada template `import_monitoring/overview.html`.
+
 ## Definition
 
 - **Type:** Function

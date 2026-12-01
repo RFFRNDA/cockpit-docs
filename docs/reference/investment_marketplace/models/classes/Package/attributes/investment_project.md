@@ -1,5 +1,7 @@
 # investment_project
 
+Relasi ForeignKey ke `InvestmentProject` pemilik package.
+
 ## Definition
 
 - **Type:** Attribute

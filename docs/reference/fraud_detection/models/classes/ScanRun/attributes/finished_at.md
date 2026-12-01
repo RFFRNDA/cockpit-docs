@@ -1,5 +1,7 @@
 # finished_at
 
+DateTimeField opsional waktu selesainya pemindaian.
+
 ## Definition
 
 - **Type:** Attribute

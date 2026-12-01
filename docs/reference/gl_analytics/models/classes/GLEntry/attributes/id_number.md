@@ -1,5 +1,7 @@
 # id_number
 
+CharField opsional nomor identitas pada baris ekspor GL.
+
 ## Definition
 
 - **Type:** Attribute

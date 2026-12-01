@@ -20,7 +20,7 @@ class DecidersProgress
 
 | Attribute | Description |
 | :--- | :--- |
-| [answered](attributes/answered.md) | - |
-| [done](attributes/done.md) | - |
-| [people](attributes/people.md) | - |
-| [total](attributes/total.md) | - |
+| [answered](attributes/answered.md) | Jumlah penilai sebelum kolom finalizer yang sudah memberikan jawaban pada seluruh baris proposal. |
+| [done](attributes/done.md) | Properti boolean yang bernilai benar ketika seluruh penilai pada `people` sudah selesai menjawab semua baris. |
+| [people](attributes/people.md) | Daftar pengguna yang menempati kolom penilaian sebelum kolom finalizer. |
+| [total](attributes/total.md) | Properti yang mengembalikan jumlah keseluruhan penilai di dalam `people`. |

@@ -1,5 +1,7 @@
 # obligo_list
 
+Relasi foreign key ke `ObligoList` yang memuat baris ini.
+
 ## Definition
 
 - **Type:** Attribute

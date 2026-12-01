@@ -1,5 +1,7 @@
 # SKBDN
 
+Pilihan instrumen pembayaran SKBDN.
+
 ## Definition
 
 - **Type:** Attribute

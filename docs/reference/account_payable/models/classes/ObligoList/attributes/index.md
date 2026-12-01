@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [KIND](KIND.md) | - | - |
+| [KIND](KIND.md) | - | Konstanta label jenis daftar (`'Obligo'`) untuk tampilan `__str__` pada `ObligoList`. |

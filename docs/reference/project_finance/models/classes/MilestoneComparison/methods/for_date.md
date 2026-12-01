@@ -1,5 +1,7 @@
 # for_date
 
+Method kelas yang membangun `MilestoneComparison` untuk satu `CostItem` pada `target_date` dari `EVMSnapshot` atau status terkini.
+
 ## Definition
 
 - **Type:** Method

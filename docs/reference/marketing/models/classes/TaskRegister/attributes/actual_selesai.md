@@ -1,5 +1,7 @@
 # actual_selesai
 
+Tanggal aktual diselesaikannya tugas.
+
 ## Definition
 
 - **Type:** Attribute

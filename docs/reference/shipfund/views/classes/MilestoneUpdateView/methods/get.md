@@ -1,5 +1,7 @@
 # get
 
+Memeriksa status rencana melalui _tertutup sebelum menampilkan formulir penyuntingan milestone.
+
 ## Definition
 
 - **Type:** Method

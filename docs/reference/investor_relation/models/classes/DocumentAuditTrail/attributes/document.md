@@ -1,5 +1,7 @@
 # document
 
+Relasi ForeignKey ke InvestmentDocument yang dikenai aktivitas audit.
+
 ## Definition
 
 - **Type:** Attribute

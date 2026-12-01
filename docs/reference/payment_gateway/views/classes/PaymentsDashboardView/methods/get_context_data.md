@@ -1,5 +1,7 @@
 # get_context_data
 
+Menyiapkan konteks template berisi daftar PaymentTransaction, Invoice, CreditFacility, PurchaseOrderFinance, InvoiceFinance, dan Project.
+
 ## Definition
 
 - **Type:** Method

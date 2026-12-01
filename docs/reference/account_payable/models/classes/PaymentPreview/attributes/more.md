@@ -1,5 +1,7 @@
 # more
 
+Properti yang menghitung jumlah pembayaran tambahan yang tidak termuat pada `shown` (`total - len(shown)`).
+
 ## Definition
 
 - **Type:** Attribute

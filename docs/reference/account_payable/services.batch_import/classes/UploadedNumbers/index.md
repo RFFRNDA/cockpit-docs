@@ -16,4 +16,4 @@ class UploadedNumbers(errors: list[tuple[int | None, str]] = list(), numbers: li
 
 | Attribute | Description |
 | :--- | :--- |
-| [numbers](attributes/numbers.md) | - |
+| [numbers](attributes/numbers.md) | Daftar pasangan `(row, number)` yang berhasil dibaca dari berkas `.xlsx` tanpa langsung diimpor. |

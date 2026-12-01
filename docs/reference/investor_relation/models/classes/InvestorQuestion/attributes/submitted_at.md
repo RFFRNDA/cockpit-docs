@@ -1,5 +1,7 @@
 # submitted_at
 
+Waktu pengiriman pertanyaan yang dicatat otomatis.
+
 ## Definition
 
 - **Type:** Attribute

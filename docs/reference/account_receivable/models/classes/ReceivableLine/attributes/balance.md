@@ -1,5 +1,7 @@
 # balance
 
+DecimalField nilai saldo baris piutang dalam IDR (negatif untuk credit note).
+
 ## Definition
 
 - **Type:** Attribute

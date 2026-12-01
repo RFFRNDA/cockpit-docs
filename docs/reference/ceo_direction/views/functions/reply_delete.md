@@ -1,5 +1,7 @@
 # reply_delete
 
+View untuk menghapus satu CommentReply dan mengarahkan kembali ke dashboard.
+
 ## Definition
 
 - **Type:** Function

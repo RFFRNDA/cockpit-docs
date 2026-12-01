@@ -1,5 +1,7 @@
 # batch
 
+Relasi foreign key ke `PaymentBatch` tempat baris ini diajukan.
+
 ## Definition
 
 - **Type:** Attribute

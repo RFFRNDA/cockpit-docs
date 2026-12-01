@@ -1,5 +1,7 @@
 # actual_cost
 
+Nominal realisasi biaya UPAS dari kolom `Realisasi Biaya UPAS`.
+
 ## Definition
 
 - **Type:** Attribute

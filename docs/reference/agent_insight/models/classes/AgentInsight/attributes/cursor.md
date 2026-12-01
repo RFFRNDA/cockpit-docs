@@ -1,5 +1,7 @@
 # cursor
 
+Nilai kursor unik dari feed handoff yang sekaligus menjadi identitas baris insight.
+
 ## Definition
 
 - **Type:** Attribute

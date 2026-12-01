@@ -1,5 +1,7 @@
 # dispatch
 
+Memuat Milestone terkait beserta campaign dan surveyor pemverifikasinya sebelum menjalankan alur CreateView.
+
 ## Definition
 
 - **Type:** Method

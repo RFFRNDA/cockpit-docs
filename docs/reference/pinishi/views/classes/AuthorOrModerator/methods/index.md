@@ -2,4 +2,4 @@
 
 | Method | Description |
 | :--- | :--- |
-| [moderates](moderates.md) | - |
+| [moderates](moderates.md) | Mengembalikan kebenaran apakah `user` memiliki izin hapus pada scope rute komentar yang sedang diakses. |

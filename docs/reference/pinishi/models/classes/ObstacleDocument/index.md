@@ -21,15 +21,15 @@ for an issue belongs to the issue, not to whichever batch it mentions.
 
 | Attribute | Description |
 | :--- | :--- |
-| [created_at](attributes/created_at.md) | - |
-| [file](attributes/file.md) | - |
-| [obstacle](attributes/obstacle.md) | - |
-| [summary](attributes/summary.md) | - |
-| [uploaded_by](attributes/uploaded_by.md) | - |
-| [wa_message_id](attributes/wa_message_id.md) | - |
+| [created_at](attributes/created_at.md) | Waktu unggah dokumen yang diisi otomatis saat baris dibuat. |
+| [file](attributes/file.md) | Berkas dokumen pendukung isu yang diunggah ke folder `pinishi_obstacle_documents/`. |
+| [obstacle](attributes/obstacle.md) | FK ke `Obstacle` yang memiliki dokumen pendukung ini. |
+| [summary](attributes/summary.md) | Keterangan atau ringkasan dokumen pendukung isu. |
+| [uploaded_by](attributes/uploaded_by.md) | FK opsional ke akun pengguna pengunggah dokumen. |
+| [wa_message_id](attributes/wa_message_id.md) | ID unik pesan WhatsApp asal dokumen, atau NULL jika diunggah langsung di Cockpit. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang mengurutkan dokumen kendala dari yang paling baru dibuat. |

@@ -1,5 +1,7 @@
 # number
 
+Teks nomor pembayaran dari baris daftar masukan.
+
 ## Definition
 
 - **Type:** Attribute

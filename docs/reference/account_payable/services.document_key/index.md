@@ -18,4 +18,4 @@ but letters and digits is dropped.
 
 | Function | Description |
 | :--- | :--- |
-| [document_key](functions/document_key.md) | - |
+| [document_key](functions/document_key.md) | Menormalisasi nomor dokumen atau nama menjadi huruf kecil dan angka saja dengan menghapus seluruh karakter non-alfanumerik. |

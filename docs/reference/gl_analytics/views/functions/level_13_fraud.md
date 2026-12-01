@@ -1,5 +1,7 @@
 # level_13_fraud
 
+View analitik GL Level 13 untuk mendeteksi transaksi duplikat, bernilai di atas 1 miliar, akhir pekan, dan kelipatan jutaan.
+
 ## Definition
 
 - **Type:** Function

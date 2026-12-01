@@ -1,5 +1,7 @@
 # PurchasingPlanDeleteView
 
+View berbasis kelas untuk menghapus `PurchasingPlan`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class PurchasingPlanDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [model](attributes/model.md) | Model target yang dihapus, yaitu `PurchasingPlan`. |
+| [template_name](attributes/template_name.md) | Template konfirmasi hapus generik ('localization/generic_confirm_delete.html'). |

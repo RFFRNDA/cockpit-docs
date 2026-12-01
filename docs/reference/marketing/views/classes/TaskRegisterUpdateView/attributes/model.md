@@ -1,5 +1,7 @@
 # model
 
+Menentukan model TaskRegister untuk view pembaruan.
+
 ## Definition
 
 - **Type:** Attribute

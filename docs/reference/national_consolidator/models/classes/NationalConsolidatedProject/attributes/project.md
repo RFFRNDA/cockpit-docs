@@ -1,5 +1,7 @@
 # project
 
+Relasi one-to-one ke model Project pada modul pinishi.
+
 ## Definition
 
 - **Type:** Attribute

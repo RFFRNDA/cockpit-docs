@@ -1,5 +1,7 @@
 # ON_SITE
 
+Pilihan tahap pengadaan `'On-Site'`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # account
 
+Instance `ControlAccount` baris IPP pada tab WBS.
+
 ## Definition
 
 - **Type:** Attribute

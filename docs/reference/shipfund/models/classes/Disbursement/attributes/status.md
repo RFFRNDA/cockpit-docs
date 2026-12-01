@@ -1,5 +1,7 @@
 # status
 
+Status proses pengajuan dan eksekusi pencairan sesuai pilihan pada STATUS_CHOICES.
+
 ## Definition
 
 - **Type:** Attribute

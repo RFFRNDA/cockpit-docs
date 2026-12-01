@@ -1,5 +1,7 @@
 # kanban_column_create
 
+View GET/POST untuk menambahkan kolom baru pada papan Kanban yang sedang aktif.
+
 ## Definition
 
 - **Type:** Function

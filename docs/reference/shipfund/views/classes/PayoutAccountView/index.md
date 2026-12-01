@@ -22,4 +22,4 @@ satu pun jalur di repo ini yang membaca saldo rekening siapa pun.
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi RekeningTujuanForm milik investor aktif, menyimpan rekening tujuan bila valid, lalu mengarahkan kembali ke halaman portofolio dengan pesan status. |

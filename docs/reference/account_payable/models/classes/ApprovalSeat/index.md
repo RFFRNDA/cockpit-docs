@@ -23,11 +23,11 @@ their positions says.
 
 | Attribute | Description |
 | :--- | :--- |
-| [position](attributes/position.md) | - |
-| [role](attributes/role.md) | - |
+| [position](attributes/position.md) | Angka urutan kolom dari kiri ke kanan di dalam approval matrix sebelum kolom finalizer. |
+| [role](attributes/role.md) | Relasi one-to-one ke `custom_auth.Role` yang posisi kolomnya ditentukan oleh baris ini. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `ApprovalSeat` yang mengurutkan posisi kolom berdasarkan `position` lalu nama `role`. |

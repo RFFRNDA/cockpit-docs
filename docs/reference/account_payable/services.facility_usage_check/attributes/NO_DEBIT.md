@@ -1,5 +1,7 @@
 # NO_DEBIT
 
+Kode temuan (`'no_debit'`) saat bank mencatat tahap UPAS sudah lunas tetapi ERP belum memiliki debit bernomor dokumen terkait.
+
 ## Definition
 
 - **Type:** Attribute

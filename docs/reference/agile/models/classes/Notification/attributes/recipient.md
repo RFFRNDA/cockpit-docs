@@ -1,5 +1,7 @@
 # recipient
 
+Relasi ke pengguna penerima notifikasi.
+
 ## Definition
 
 - **Type:** Attribute

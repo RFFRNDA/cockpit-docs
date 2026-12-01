@@ -1,5 +1,7 @@
 # started_at
 
+DateTimeField (`auto_now_add=True`) waktu dimulainya instance workflow.
+
 ## Definition
 
 - **Type:** Attribute

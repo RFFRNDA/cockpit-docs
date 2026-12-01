@@ -1,5 +1,7 @@
 # is_unallocated
 
+Property boolean yang bernilai `True` bila akun kontrol bukan baris IPP resmi (`kind != KIND_IPP_LINE`).
+
 ## Definition
 
 - **Type:** Attribute

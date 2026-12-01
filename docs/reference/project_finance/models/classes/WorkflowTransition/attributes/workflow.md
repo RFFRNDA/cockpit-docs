@@ -1,5 +1,7 @@
 # workflow
 
+ForeignKey (`CASCADE`) ke `WorkflowTemplate` pemilik aturan transisi ini.
+
 ## Definition
 
 - **Type:** Attribute

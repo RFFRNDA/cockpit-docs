@@ -1,5 +1,7 @@
 # post
 
+Memvalidasi keunikan komponen-vendor lalu membuat `VendorCandidateMatrix` beserta riwayat harga awalnya secara atomik.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # materials
 
+Objek `MaterialPicture` milik akun kontrol ini bila memiliki data MTO, atau `None`.
+
 ## Definition
 
 - **Type:** Attribute

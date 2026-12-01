@@ -1,5 +1,7 @@
 # project_id_tujuan
 
+Mengembalikan `self.object.project_id` dari objek yang sedang disimpan atau dihapus.
+
 ## Definition
 
 - **Type:** Method

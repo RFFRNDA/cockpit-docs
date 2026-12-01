@@ -1,5 +1,7 @@
 # state_label
 
+Property yang menerjemahkan `state` menjadi label bahasa Indonesia melalui `STATE_LABELS`.
+
 ## Definition
 
 - **Type:** Attribute

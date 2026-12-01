@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form TaskCreateForm yang mengecualikan field is_completed saat pembuatan.
+
 ## Definition
 
 - **Type:** Attribute

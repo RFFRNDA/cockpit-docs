@@ -1,5 +1,7 @@
 # audit.models
 
+Model penghubung baris LogEntry milik auditlog ke objek induknya (LogEntryInduk) menggunakan ContentType dan object_pk.
+
 ## Definition
 
 - **Type:** Module

@@ -1,5 +1,7 @@
 # doc_return
 
+Mengembalikan respons in-place atau redirect ke alamat tujuan sesudah aksi dokumen melalui posted_next atau doc_return_url.
+
 ## Definition
 
 - **Type:** Function

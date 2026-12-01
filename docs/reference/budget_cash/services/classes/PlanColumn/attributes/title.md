@@ -1,5 +1,7 @@
 # title
 
+Teks keterangan tooltip mengenai isi dan sumber angka kolom rencana ini.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # read
 
+Membaca nilai teks pencarian dari parameter query request dengan memangkas spasi ujungnya.
+
 ## Definition
 
 - **Type:** Method

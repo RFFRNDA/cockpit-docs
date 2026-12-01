@@ -1,5 +1,7 @@
 # template_name
 
+Path template HTML yang dirender untuk dashboard Portfolio.
+
 ## Definition
 
 - **Type:** Attribute

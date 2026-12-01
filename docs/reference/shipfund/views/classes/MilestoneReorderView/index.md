@@ -22,10 +22,10 @@ orangnya toh cuma satu langkah naik atau turun.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.CAMPAIGNS yang membatasi pengubahan urutan milestone. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memeriksa hak perencana dan status rencana_boleh_diubah pada milestone serta tetangganya, lalu menukar nilai urutan keduanya secara atomik melalui nilai parkir sementara. |

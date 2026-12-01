@@ -1,5 +1,7 @@
 # code
 
+Kode identifikasi alasan penolakan pembuangan proposal.
+
 ## Definition
 
 - **Type:** Attribute

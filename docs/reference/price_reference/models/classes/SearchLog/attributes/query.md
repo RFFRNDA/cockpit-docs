@@ -1,5 +1,7 @@
 # query
 
+Teks kueri pencarian komponen yang dimasukkan oleh pengguna.
+
 ## Definition
 
 - **Type:** Attribute

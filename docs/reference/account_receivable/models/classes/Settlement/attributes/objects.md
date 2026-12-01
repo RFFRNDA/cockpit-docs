@@ -1,5 +1,7 @@
 # objects
 
+Manager default `Settlement` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

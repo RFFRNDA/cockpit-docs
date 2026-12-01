@@ -16,7 +16,7 @@ class Total
 
 | Attribute | Description |
 | :--- | :--- |
-| [counted](attributes/counted.md) | - |
-| [facilities](attributes/facilities.md) | - |
-| [remaining](attributes/remaining.md) | - |
-| [used](attributes/used.md) | - |
+| [counted](attributes/counted.md) | Jumlah fasilitas dalam mata uang terkait yang penggunaan limitnya berhasil dihitung. |
+| [facilities](attributes/facilities.md) | Jumlah total fasilitas yang termasuk dalam agregasi mata uang terkait. |
+| [remaining](attributes/remaining.md) | Total sisa batas limit gabungan dari seluruh fasilitas yang berhasil dihitung, atau None bila tidak ada yang terhitung. |
+| [used](attributes/used.md) | Total penggunaan limit gabungan dari seluruh fasilitas yang berhasil dihitung, atau None bila tidak ada yang terhitung. |

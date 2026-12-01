@@ -1,5 +1,7 @@
 # investment_project
 
+Relasi ForeignKey ke InvestmentProject yang dinilai risikonya.
+
 ## Definition
 
 - **Type:** Attribute

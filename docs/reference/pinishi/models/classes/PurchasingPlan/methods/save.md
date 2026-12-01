@@ -1,5 +1,7 @@
 # save
 
+Menyimpan rencana pengadaan lalu menyelaraskan `project` pada seluruh isu tertaut yang proyeknya berbeda.
+
 ## Definition
 
 - **Type:** Method

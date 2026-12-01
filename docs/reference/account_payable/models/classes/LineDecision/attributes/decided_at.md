@@ -1,5 +1,7 @@
 # decided_at
 
+Timestamp pembaruan terakhir atas jawaban pada sel ini.
+
 ## Definition
 
 - **Type:** Attribute

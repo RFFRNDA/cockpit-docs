@@ -16,11 +16,11 @@ class RuleRun
 
 | Attribute | Description |
 | :--- | :--- |
-| [rule_key](attributes/rule_key.md) | - |
-| [scan](attributes/scan.md) | - |
+| [rule_key](attributes/rule_key.md) | CharField kunci aturan deteksi yang berjalan tuntas dalam satu `ScanRun`. |
+| [scan](attributes/scan.md) | ForeignKey (`CASCADE`) ke `ScanRun` induk pelaksanaan aturan ini. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint pada pasangan `scan` dan `rule_key`. |

@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan ringkasan total target, total dana terkumpul, jumlah campaign aktif/terdanai penuh, serta daftar investor simulasi ke context template.
+
 ## Definition
 
 - **Type:** Method

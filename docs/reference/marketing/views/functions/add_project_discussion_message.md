@@ -1,5 +1,7 @@
 # add_project_discussion_message
 
+Menyimpan pesan diskusi baru pada ProjectDiscussionMessage via POST jika tidak kosong dan mengarahkan kembali ke bagian diskusi proyek.
+
 ## Definition
 
 - **Type:** Function

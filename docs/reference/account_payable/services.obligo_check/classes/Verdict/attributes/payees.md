@@ -1,5 +1,7 @@
 # payees
 
+Tuple terurut nama vendor atau partner dari pembayaran ERP yang memuat nomor BTD tersebut.
+
 ## Definition
 
 - **Type:** Attribute

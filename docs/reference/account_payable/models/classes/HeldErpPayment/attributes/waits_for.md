@@ -1,5 +1,7 @@
 # waits_for
 
+Nomor pembayaran remainder induk yang ditunggu penyelesaiannya pada penahanan bertipe `HOLD_REMAINDER`.
+
 ## Definition
 
 - **Type:** Attribute

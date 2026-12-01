@@ -1,5 +1,7 @@
 # form_class
 
+Kelas formulir DisbursementForm yang dipakai untuk menyunting pengajuan pencairan.
+
 ## Definition
 
 - **Type:** Attribute

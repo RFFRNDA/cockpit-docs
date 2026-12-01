@@ -1,5 +1,7 @@
 # dashboard
 
+View dashboard utama Project Finance yang merender daftar `CostItem`, progresnya, serta data grafik kumulatif `EVMSnapshot`.
+
 ## Definition
 
 - **Type:** Function

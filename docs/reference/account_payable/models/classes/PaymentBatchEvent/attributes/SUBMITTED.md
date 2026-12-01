@@ -1,5 +1,7 @@
 # SUBMITTED
 
+Konstanta kode peristiwa `'submitted'` saat proposal diajukan ke tahap persetujuan.
+
 ## Definition
 
 - **Type:** Attribute

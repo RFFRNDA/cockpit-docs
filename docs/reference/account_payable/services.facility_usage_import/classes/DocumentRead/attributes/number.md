@@ -1,5 +1,7 @@
 # number
 
+Nomor dokumen SKBDN atau garansi bank dari kolom `No SKBDN / BG`.
+
 ## Definition
 
 - **Type:** Attribute

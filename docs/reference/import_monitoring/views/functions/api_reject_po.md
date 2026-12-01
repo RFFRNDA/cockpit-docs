@@ -1,5 +1,7 @@
 # api_reject_po
 
+Endpoint POST untuk mencatat peringatan NCR ke `NotificationAlert` pada antrean WhatsApp atas PO terkait.
+
 ## Definition
 
 - **Type:** Function

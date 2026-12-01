@@ -1,5 +1,7 @@
 # izin
 
+Tuple scope izin kemampuan.ISSUER yang menjaga halaman Issuer Desk.
+
 ## Definition
 
 - **Type:** Attribute

@@ -21,18 +21,18 @@ wrongly is fixed with a row here, not by editing the account.
 
 | Attribute | Description |
 | :--- | :--- |
-| [before_name](attributes/before_name.md) | - |
-| [word](attributes/word.md) | - |
-| [written](attributes/written.md) | - |
+| [before_name](attributes/before_name.md) | Penanda apakah kata jabatan atau unit di awal username ini dihilangkan saat diikuti kata nama orang. |
+| [word](attributes/word.md) | Kata token unik berhuruf kecil sebagaimana muncul di dalam username untuk dikenali clean_username. |
+| [written](attributes/written.md) | Bentuk penulisan baku kata tersebut saat ditampilkan di layar oleh clean_username. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [save](methods/save.md) | - |
+| [save](methods/save.md) | Menormalisasi word dengan memangkas spasi dan mengubahnya ke huruf kecil sebelum menyimpan baris UsernameWord. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model UsernameWord untuk mengurutkan kata berdasarkan word. |

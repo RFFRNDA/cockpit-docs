@@ -1,5 +1,7 @@
 # clean_source
 
+Menormalisasi parameter source agar tetap valid dalam SOURCES dengan bawaan KANBAN.
+
 ## Definition
 
 - **Type:** Function

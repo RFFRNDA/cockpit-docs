@@ -1,5 +1,7 @@
 # MAN
 
+Pilihan pilar biaya `'MAN'` dengan label `'Manpower'`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # planned
 
+DecimalField total anggaran rencana (`quantity * cost_per_unit`) yang dihitung ulang saat `save()`.
+
 ## Definition
 
 - **Type:** Attribute

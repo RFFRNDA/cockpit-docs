@@ -1,5 +1,7 @@
 # get_context_data
 
+Menginisialisasi tahapan proses jika belum ada lalu menyertakan stages dan daftar reports terurut terbaru ke konteks.
+
 ## Definition
 
 - **Type:** Method

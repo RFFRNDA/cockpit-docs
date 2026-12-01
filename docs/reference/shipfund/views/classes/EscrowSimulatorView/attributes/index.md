@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [izin](izin.md) | - | - |
+| [izin](izin.md) | - | Tuple scope izin kemampuan.SIMULATOR yang membatasi akses simulator kustodian. |

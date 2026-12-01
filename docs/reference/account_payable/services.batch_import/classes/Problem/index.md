@@ -19,8 +19,8 @@ class Problem(row: int | None, number: str, code: str, entry: int | None = None,
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
-| [entry](attributes/entry.md) | - |
-| [number](attributes/number.md) | - |
-| [reason](attributes/reason.md) | - |
-| [row](attributes/row.md) | - |
+| [code](attributes/code.md) | Kode string alasan gagalnya penambahan nomor pembayaran atau keseluruhan daftar. |
+| [entry](attributes/entry.md) | ID `APEntry` pemilik pembayaran terkait apabila nomor ditemukan pada sebuah AP. |
+| [number](attributes/number.md) | Nomor pembayaran yang mengalami kendala (kosong untuk error keseluruhan daftar). |
+| [reason](attributes/reason.md) | Kode alasan penahanan `HeldErpPayment.reason` apabila `code` bernilai `'held'`. |
+| [row](attributes/row.md) | Nomor baris 1-based asal masalah, atau None jika kendala berlaku untuk seluruh daftar. |

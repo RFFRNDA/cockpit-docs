@@ -1,5 +1,7 @@
 # resized_to
 
+Nominal baru installment sisa yang disesuaikan atau dibuat, atau None jika ukuran tidak diubah.
+
 ## Definition
 
 - **Type:** Attribute

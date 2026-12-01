@@ -1,5 +1,7 @@
 # total
 
+Jumlah seluruh baris proposal yang tercakup dalam rencana jawaban massal.
+
 ## Definition
 
 - **Type:** Attribute

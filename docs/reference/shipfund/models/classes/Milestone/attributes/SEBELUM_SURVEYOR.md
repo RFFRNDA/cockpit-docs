@@ -1,5 +1,7 @@
 # SEBELUM_SURVEYOR
 
+Tuple status milestone ('RENCANA', 'BERJALAN') yang menandakan tahap belum pernah diajukan ke surveyor.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # group
 
+CharField opsional kelompok akun ERP (`ACCOUNT_GROUPS`).
+
 ## Definition
 
 - **Type:** Attribute

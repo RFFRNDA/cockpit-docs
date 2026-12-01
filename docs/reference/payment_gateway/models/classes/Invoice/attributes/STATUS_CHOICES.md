@@ -1,5 +1,7 @@
 # STATUS_CHOICES
 
+Daftar pilihan status invoice mulai dari DRAFT, SUBMITTED, APPROVED, PAID, hingga OVERDUE.
+
 ## Definition
 
 - **Type:** Attribute

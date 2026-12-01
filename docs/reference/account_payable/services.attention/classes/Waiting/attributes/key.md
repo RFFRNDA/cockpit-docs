@@ -1,5 +1,7 @@
 # key
 
+Kunci string unik pengidentifikasi setiap baris di tabel Needs attention.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # kanban_issue_delete
 
+Endpoint POST untuk menghapus satu card Kanban lalu mengarahkan kembali ke papan aktif.
+
 ## Definition
 
 - **Type:** Function

@@ -2,4 +2,4 @@
 
 | Method | Description |
 | :--- | :--- |
-| [post](post.md) | - |
+| [post](post.md) | Membaca payload JSON proyek, komponen, dan kuantitas lalu membuat baris `SCMProjectRequirement` baru. |

@@ -1,5 +1,7 @@
 # choice
 
+Pilihan suara yang diberikan sesuai daftar pada CHOICES.
+
 ## Definition
 
 - **Type:** Attribute

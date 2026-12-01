@@ -1,5 +1,7 @@
 # delete_mom_api
 
+Endpoint API POST untuk menghapus data `MoM` berdasarkan `mom_id` dan mengembalikan respons JSON.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # row
 
+Instance `finance.FacilityLimit` yang sedang berlaku pada tanggal acuan.
+
 ## Definition
 
 - **Type:** Attribute

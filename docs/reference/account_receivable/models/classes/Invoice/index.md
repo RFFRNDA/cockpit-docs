@@ -16,15 +16,15 @@ class Invoice
 
 | Attribute | Description |
 | :--- | :--- |
-| [currency](attributes/currency.md) | - |
-| [customer](attributes/customer.md) | - |
-| [date](attributes/date.md) | - |
-| [invoice_date](attributes/invoice_date.md) | - |
-| [kind](attributes/kind.md) | - |
-| [move_id](attributes/move_id.md) | - |
-| [number](attributes/number.md) | - |
-| [objects](attributes/objects.md) | - |
-| [project](attributes/project.md) | - |
+| [currency](attributes/currency.md) | ForeignKey (`PROTECT`) ke `Currency` untuk mata uang dokumen piutang. |
+| [customer](attributes/customer.md) | ForeignKey opsional (`PROTECT`) ke `Customer` pemilik dokumen piutang. |
+| [date](attributes/date.md) | DateField tanggal akuntansi dokumen di ERP sebagai acuan filter as-of date. |
+| [invoice_date](attributes/invoice_date.md) | DateField opsional tanggal terbit invoice pada dokumen ERP. |
+| [kind](attributes/kind.md) | CharField pilihan `Invoice.Kind` untuk jenis dokumen (`invoice`, `credit_note`, atau `entry`). |
+| [move_id](attributes/move_id.md) | IntegerField unik ID dokumen `account_move` pada ERP. |
+| [number](attributes/number.md) | CharField nomor dokumen piutang dari ERP. |
+| [objects](attributes/objects.md) | Manager default `Invoice` berbasis `InvoiceQuerySet`. |
+| [project](attributes/project.md) | ForeignKey opsional (`SET_NULL`) ke `Project` tempat baris piutang dibukukan. |
 | [stage_label](attributes/stage_label.md) | What collecting it last reached, from the `stage` that `followups.latest_stage` annotates. A blank here read as missing data on the list, where the heatmap names the same state stage 0. |
 | [stage_number](attributes/stage_number.md) | The number the heatmap draws for `stage_label`: 0 before any follow-up. |
 
@@ -32,5 +32,5 @@ class Invoice
 
 | Class | Description |
 | :--- | :--- |
-| `Kind` | - |
-| `Meta` | - |
+| `Kind` | Kelas `TextChoices` jenis dokumen piutang ERP (`INVOICE`, `CREDIT_NOTE`, `ENTRY`). |
+| `Meta` | Konfigurasi urutan default terbaru dulu berdasarkan `-date` dan `-move_id`. |

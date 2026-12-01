@@ -1,5 +1,7 @@
 # ai_core.models
 
+Mendefinisikan model dasar laporan AI lintas aplikasi (AiReportBase), indeks aktivitas AI (AiReportIndex), dan riwayat pemeriksaan kesehatan VM-LLM (LlmProbe).
+
 ## Definition
 
 - **Type:** Module

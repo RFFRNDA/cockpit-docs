@@ -1,5 +1,7 @@
 # generate_recommendations
 
+Menghitung AP berkonversi IDR di atas 1 miliar serta AP berstatus open untuk menyusun daftar rekomendasi kepatuhan dan tindakan.
+
 ## Definition
 
 - **Type:** Method

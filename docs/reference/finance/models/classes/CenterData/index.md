@@ -59,14 +59,14 @@ berbentuk begitu: ``code`` unique, ``name`` keterangan yang boleh apa saja.
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
-| [description](attributes/description.md) | - |
+| [code](attributes/code.md) | CharField kode unik center dalam bentuk kanonik huruf kecil. |
+| [description](attributes/description.md) | TextField opsional keterangan tambahan untuk center. |
 | [display_code](attributes/display_code.md) | Lihat :func:`displayed_code`. |
 | [display_description](attributes/display_description.md) | Keterangan apa adanya. |
 | [display_name](attributes/display_name.md) | Lihat :func:`_named`. |
-| [is_main_project](attributes/is_main_project.md) | - |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
+| [is_main_project](attributes/is_main_project.md) | BooleanField penanda legacy proyek utama pada `CenterData` (default `False`). |
+| [name](attributes/name.md) | CharField opsional nama tampilan center. |
+| [objects](attributes/objects.md) | Manager default `CenterData` berbasis `GuardedQuerySet`. |
 
 ## Methods
 

@@ -1,5 +1,7 @@
 # get_success_url
 
+Mengarahkan kembali ke halaman detail elemen terkait (`monitoring:element_detail`).
+
 ## Definition
 
 - **Type:** Method

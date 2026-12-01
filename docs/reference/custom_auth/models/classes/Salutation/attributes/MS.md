@@ -1,5 +1,7 @@
 # MS
 
+Pilihan enum sapaan 'Ms' pada Salutation.
+
 ## Definition
 
 - **Type:** Attribute

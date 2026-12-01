@@ -16,5 +16,5 @@ class GLImportView
 
 | Method | Description |
 | :--- | :--- |
-| [get](methods/get.md) | - |
-| [post](methods/post.md) | - |
+| [get](methods/get.md) | Merender halaman formulir unggah ekspor General Ledger (`gl_analytics/import.html`). |
+| [post](methods/post.md) | Membaca file `.xlsx` atau `.csv` secara streaming, mengganti seluruh baris `GLEntry` dalam transaksi atomik, dan menyisipkan entri baru secara batch. |

@@ -23,10 +23,10 @@ ini dan bukan form tiap tahap; alasan lengkapnya di`Campaign.rencana_belum_utuh`
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.CAMPAIGNS yang membatasi pengajuan campaign kepada penyusun campaign. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memeriksa kelayakan pengajuan campaign, hak perencana, dan kelengkapan rencana melalui rencana_belum_utuh sebelum mengubah status ke REVIEW dan mengirim notifikasi. |

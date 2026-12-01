@@ -20,12 +20,12 @@ Per user so one person opening the tab does not clear the badge for others.
 
 | Attribute | Description |
 | :--- | :--- |
-| [project](attributes/project.md) | - |
-| [seen_at](attributes/seen_at.md) | - |
-| [user](attributes/user.md) | - |
+| [project](attributes/project.md) | FK ke `Project` yang tab Obstacles-nya dibuka. |
+| [seen_at](attributes/seen_at.md) | Waktu terakhir pengguna membuka tab Obstacles pada proyek terkait. |
+| [user](attributes/user.md) | FK ke akun pengguna yang membuka tab Obstacles. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` dengan constraint keunikan untuk setiap pasangan `user` dan `project`. |

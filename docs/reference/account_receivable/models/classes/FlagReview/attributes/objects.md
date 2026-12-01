@@ -1,5 +1,7 @@
 # objects
 
+Manager default `FlagReview` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

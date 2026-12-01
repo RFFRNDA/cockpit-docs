@@ -2,5 +2,5 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [answer](answer.md) | - | - |
-| [question](question.md) | - | - |
+| [answer](answer.md) | - | Teks jawaban atas pertanyaan FAQ. |
+| [question](question.md) | - | Teks pertanyaan yang sering diajukan investor. |

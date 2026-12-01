@@ -1,5 +1,7 @@
 # document_update_summary
 
+View untuk memperbarui `summary` milik sebuah `RelatedDocument` pada permintaan POST.
+
 ## Definition
 
 - **Type:** Function

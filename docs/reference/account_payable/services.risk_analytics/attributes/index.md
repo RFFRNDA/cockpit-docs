@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [LEVELS](LEVELS.md) | - | - |
+| [LEVELS](LEVELS.md) | - | Tuple empat tingkat kategori risiko (`'LOW'`, `'MEDIUM'`, `'HIGH'`, `'CRITICAL'`) dari rendah ke kritis. |

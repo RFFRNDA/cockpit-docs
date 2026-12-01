@@ -1,5 +1,7 @@
 # INVESTIGATING
 
+Pilihan status `'investigating'` saat temuan sedang diperiksa oleh peninjau.
+
 ## Definition
 
 - **Type:** Attribute

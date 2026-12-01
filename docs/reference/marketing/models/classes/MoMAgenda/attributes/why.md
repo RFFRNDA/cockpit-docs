@@ -1,5 +1,7 @@
 # why
 
+Alasan atau latar belakang butir agenda rapat.
+
 ## Definition
 
 - **Type:** Attribute

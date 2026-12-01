@@ -16,22 +16,22 @@ class SettingChange
 
 | Attribute | Description |
 | :--- | :--- |
-| [actor](attributes/actor.md) | - |
-| [after](attributes/after.md) | - |
-| [before](attributes/before.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [note](attributes/note.md) | - |
-| [rule_key](attributes/rule_key.md) | - |
-| [subject](attributes/subject.md) | - |
+| [actor](attributes/actor.md) | ForeignKey (`PROTECT`) ke model user yang mengubah pengaturan aturan atau daftar akun sensitif. |
+| [after](attributes/after.md) | CharField opsional nilai pengaturan atau status sensitivitas sesudah perubahan. |
+| [before](attributes/before.md) | CharField opsional nilai pengaturan atau status sensitivitas sebelum perubahan. |
+| [created_at](attributes/created_at.md) | DateTimeField (`auto_now_add=True`) waktu pencatatan perubahan pengaturan. |
+| [note](attributes/note.md) | TextField opsional catatan alasan perubahan pengaturan. |
+| [rule_key](attributes/rule_key.md) | CharField terindeks kunci aturan deteksi yang pengaturannya diubah. |
+| [subject](attributes/subject.md) | CharField nama parameter aturan atau akun yang mengalami perubahan. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [save](methods/save.md) | - |
+| [save](methods/save.md) | Menolak penyimpanan ulang baris `SettingChange` yang sudah ada (`ValidationError`) agar riwayat bersifat append-only. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi urutan terbaru dulu berdasarkan `-created_at` dan `-pk`. |

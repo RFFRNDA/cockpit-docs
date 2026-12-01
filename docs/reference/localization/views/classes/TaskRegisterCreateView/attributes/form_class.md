@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form pembuatan task register (`TaskRegisterCreateForm`).
+
 ## Definition
 
 - **Type:** Attribute

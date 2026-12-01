@@ -1,5 +1,7 @@
 # incoterm
 
+Kode incoterm pengiriman kargo internasional sesuai `INCOTERM_CHOICES`.
+
 ## Definition
 
 - **Type:** Attribute

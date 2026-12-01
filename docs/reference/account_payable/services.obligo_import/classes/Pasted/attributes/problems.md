@@ -1,5 +1,7 @@
 # problems
 
+Daftar tuple `(nomor baris sheet, pesan masalah)` untuk baris yang gagal diparse.
+
 ## Definition
 
 - **Type:** Attribute

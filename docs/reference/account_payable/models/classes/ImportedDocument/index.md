@@ -24,13 +24,13 @@ row here was not imported: ERP made it, or someone typed it in the admin.
 
 | Attribute | Description |
 | :--- | :--- |
-| [document_key](attributes/document_key.md) | - |
-| [entry](attributes/entry.md) | - |
-| [instrument](attributes/instrument.md) | - |
-| [origin](attributes/origin.md) | - |
+| [document_key](attributes/document_key.md) | Kunci nomor dokumen hasil `document_key` untuk mendeteksi dokumen sama saat unggah ulang. |
+| [entry](attributes/entry.md) | Relasi one-to-one ke `APEntry` yang ditautkan ke baris impor dokumen ini. |
+| [instrument](attributes/instrument.md) | Relasi opsional ke `PaymentInstrument` yang menjadi bagian kunci keunikan impor LC/SKBDN. |
+| [origin](attributes/origin.md) | Asal jalur impor dokumen (`IMPORT_CSV` atau `IMPORT_INSTRUMENT`). |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `ImportedDocument` yang menjaga keunikan kunci dokumen per origin dan kelengkapan field instrumen. |

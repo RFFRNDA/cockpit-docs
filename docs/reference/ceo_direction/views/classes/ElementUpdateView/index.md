@@ -1,5 +1,7 @@
 # ElementUpdateView
 
+UpdateView untuk mengubah data StrategicDirection menggunakan StrategicDirectionForm.
+
 ## Definition
 
 - **Type:** Class
@@ -14,7 +16,7 @@ class ElementUpdateView
 
 | Attribute | Description |
 | :--- | :--- |
-| [form_class](attributes/form_class.md) | - |
-| [model](attributes/model.md) | - |
-| [success_url](attributes/success_url.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [form_class](attributes/form_class.md) | Kelas form StrategicDirectionForm yang digunakan untuk pembaruan data elemen. |
+| [model](attributes/model.md) | Model StrategicDirection yang diperbarui oleh view ini. |
+| [success_url](attributes/success_url.md) | URL tujuan pengalihan ke halaman dashboard setelah pembaruan berhasil. |
+| [template_name](attributes/template_name.md) | Path template HTML ceo_direction/element_form.html untuk form pembaruan elemen. |

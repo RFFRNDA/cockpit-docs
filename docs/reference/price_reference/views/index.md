@@ -54,21 +54,21 @@ judged rather than copied.
 | [import_prices](functions/import_prices.md) | Upload a sheet of quoted prices. |
 | [import_template](functions/import_template.md) | An empty sheet with the columns the upload expects. |
 | [manual_rows](functions/manual_rows.md) | The hand-entered table on its own, fetched a page at a time. |
-| [observation_delete](functions/observation_delete.md) | - |
+| [observation_delete](functions/observation_delete.md) | Endpoint POST yang memeriksa izin tulis, menghapus `PurchaseObservation` bertanda manual, dan menyegarkan `manual_count` komponen. |
 | [observation_edit](functions/observation_edit.md) | Correct a price somebody typed. Purchase history is not reachable here. |
 | [observation_new](functions/observation_new.md) | Add one quoted price to a component, whatever the component's origin. |
 | [search](functions/search.md) | The component list, with the filter panel that searches it. |
 | [search_rows](functions/search_rows.md) | The component table on its own, fetched a page at a time. |
 | [sync](functions/sync.md) | The page that starts a pull and shows how the last one went. |
 | [sync_start](functions/sync_start.md) | Light one run, then answer without waiting for it to finish. |
-| [sync_status](functions/sync_status.md) | - |
+| [sync_status](functions/sync_status.md) | Endpoint GET JSON yang membaca status proses sinkronisasi ERP melalui `integration.erp_run.status_view`. |
 
 ## Attributes
 
 | Attribute | Description |
 | :--- | :--- |
-| [APP_SLUG](attributes/APP_SLUG.md) | - |
-| [component_table_spec](attributes/component_table_spec.md) | - |
-| [manual_table_spec](attributes/manual_table_spec.md) | - |
-| [observation_table_spec](attributes/observation_table_spec.md) | - |
-| [SEARCH_PARAMS](attributes/SEARCH_PARAMS.md) | - |
+| [APP_SLUG](attributes/APP_SLUG.md) | Slug modul `'price_reference'` yang dipakai pada pemeriksaan hak akses tulis. |
+| [component_table_spec](attributes/component_table_spec.md) | Deklarasi `TableSpec` untuk daftar komponen pada halaman pencarian Price Reference. |
+| [manual_table_spec](attributes/manual_table_spec.md) | Deklarasi `TableSpec` untuk tabel observasi harga manual pada halaman detail komponen. |
+| [observation_table_spec](attributes/observation_table_spec.md) | Deklarasi `TableSpec` untuk tabel observasi harga pembelian ERP pada halaman detail komponen. |
+| [SEARCH_PARAMS](attributes/SEARCH_PARAMS.md) | Tuple nama parameter query string (`'name'`, `'code'`) yang menandakan pencarian komponen untuk dicatat ke `SearchLog`. |

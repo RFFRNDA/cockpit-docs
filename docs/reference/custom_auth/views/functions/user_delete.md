@@ -1,5 +1,7 @@
 # user_delete
 
+View terautentikasi untuk mengonfirmasi dan menghapus CustomUser dengan penjagaan terhadap penghapusan akun sendiri, AccessLockout, dan relasi terproteksi.
+
 ## Definition
 
 - **Type:** Function

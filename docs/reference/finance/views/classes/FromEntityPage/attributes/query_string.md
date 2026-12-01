@@ -1,5 +1,7 @@
 # query_string
 
+Penanda agar query string pada tautan lama tetap diteruskan saat redirect (`True`).
+
 ## Definition
 
 - **Type:** Attribute

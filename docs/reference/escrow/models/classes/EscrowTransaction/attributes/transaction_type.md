@@ -1,5 +1,7 @@
 # transaction_type
 
+Jenis transaksi Escrow berdasarkan `TYPE_CHOICES`.
+
 ## Definition
 
 - **Type:** Attribute

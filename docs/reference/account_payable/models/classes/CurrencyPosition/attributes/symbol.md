@@ -1,5 +1,7 @@
 # symbol
 
+Kode simbol mata uang dari posisi kas proposal tersebut.
+
 ## Definition
 
 - **Type:** Attribute

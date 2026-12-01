@@ -1,5 +1,7 @@
 # facilities
 
+Jumlah total fasilitas yang termasuk dalam agregasi mata uang terkait.
+
 ## Definition
 
 - **Type:** Attribute

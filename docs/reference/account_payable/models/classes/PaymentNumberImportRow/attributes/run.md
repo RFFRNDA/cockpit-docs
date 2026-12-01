@@ -1,5 +1,7 @@
 # run
 
+Relasi foreign key ke `PaymentNumberImport` induk dari baris log ini.
+
 ## Definition
 
 - **Type:** Attribute

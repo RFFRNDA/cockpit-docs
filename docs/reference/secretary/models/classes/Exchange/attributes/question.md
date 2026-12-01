@@ -1,5 +1,7 @@
 # question
 
+Teks pertanyaan yang diajukan kepada Secretary.
+
 ## Definition
 
 - **Type:** Attribute

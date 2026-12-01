@@ -1,5 +1,7 @@
 # DEFAULT_WALLET_CURRENCY
 
+Konstanta kode mata uang bawaan `'USD'` untuk inisialisasi `wallet_currency` investor baru.
+
 ## Definition
 
 - **Type:** Attribute

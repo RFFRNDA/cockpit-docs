@@ -1,5 +1,7 @@
 # DocumentComment
 
+Model komentar pada dokumen terkait (RelatedDocument) proyek Marketing.
+
 ## Definition
 
 - **Type:** Class
@@ -14,6 +16,6 @@ class DocumentComment
 
 | Attribute | Description |
 | :--- | :--- |
-| [comment](attributes/comment.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [document](attributes/document.md) | - |
+| [comment](attributes/comment.md) | Isi teks komentar pada dokumen terkait. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan komentar dokumen secara otomatis. |
+| [document](attributes/document.md) | Relasi ForeignKey ke RelatedDocument yang dikomentari. |

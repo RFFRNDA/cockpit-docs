@@ -1,5 +1,7 @@
 # observations_written
 
+Jumlah baris `PurchaseObservation` yang ditulis selama sinkronisasi.
+
 ## Definition
 
 - **Type:** Attribute

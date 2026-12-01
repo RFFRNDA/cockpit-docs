@@ -1,5 +1,7 @@
 # number_payment
 
+Nomor pembayaran ERP yang sedang ditahan.
+
 ## Definition
 
 - **Type:** Attribute

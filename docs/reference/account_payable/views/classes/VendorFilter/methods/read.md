@@ -1,5 +1,7 @@
 # read
 
+Membaca nilai string ID vendor dari parameter query request dengan memangkas spasi ujungnya.
+
 ## Definition
 
 - **Type:** Method

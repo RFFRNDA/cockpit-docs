@@ -1,5 +1,7 @@
 # due_date
 
+Tanggal jatuh tempo yang diwarisi dari baris BTD sama pada daftar Obligo sebelumnya.
+
 ## Definition
 
 - **Type:** Attribute

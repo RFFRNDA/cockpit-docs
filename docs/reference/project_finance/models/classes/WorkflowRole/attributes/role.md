@@ -1,5 +1,7 @@
 # role
 
+CharField nama atau kode peran yang terkait pada node workflow.
+
 ## Definition
 
 - **Type:** Attribute

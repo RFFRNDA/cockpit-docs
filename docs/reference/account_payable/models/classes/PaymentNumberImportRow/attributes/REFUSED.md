@@ -1,5 +1,7 @@
 # REFUSED
 
+Konstanta kode hasil `'refused'` ketika seluruh daftar impor ditolak.
+
 ## Definition
 
 - **Type:** Attribute

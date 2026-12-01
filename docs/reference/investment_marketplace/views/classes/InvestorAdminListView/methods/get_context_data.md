@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan `mock_investor` ke context template daftar admin investor.
+
 ## Definition
 
 - **Type:** Method

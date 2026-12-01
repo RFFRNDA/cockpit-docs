@@ -22,4 +22,4 @@ with the stages of its UPAS; whether a document matches an AP is read when the p
 
 | Attribute | Description |
 | :--- | :--- |
-| [KIND](attributes/KIND.md) | - |
+| [KIND](attributes/KIND.md) | Konstanta label jenis daftar (`'Facility usage'`) untuk representasi teks `FacilityUsageList`. |

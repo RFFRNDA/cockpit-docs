@@ -1,5 +1,7 @@
 # row
 
+Instance `finance.OpeningBalance` sumber saldo kas yang dinilai.
+
 ## Definition
 
 - **Type:** Attribute

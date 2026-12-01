@@ -1,5 +1,7 @@
 # EQUIPMENT
 
+Nilai pilihan `LeadClass` untuk material kategori peralatan.
+
 ## Definition
 
 - **Type:** Attribute

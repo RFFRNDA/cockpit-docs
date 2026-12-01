@@ -30,14 +30,14 @@ of redefining these fields.
 
 | Attribute | Description |
 | :--- | :--- |
-| [created_at](attributes/created_at.md) | - |
-| [model_name](attributes/model_name.md) | - |
-| [payload](attributes/payload.md) | - |
-| [provider](attributes/provider.md) | - |
-| [status_summary](attributes/status_summary.md) | - |
+| [created_at](attributes/created_at.md) | Timestamp otomatis saat baris laporan AI dibuat. |
+| [model_name](attributes/model_name.md) | Nama model LLM yang digunakan untuk menghasilkan laporan AI. |
+| [payload](attributes/payload.md) | Data JSON lengkap respons terstruktur dari LLM untuk laporan ini. |
+| [provider](attributes/provider.md) | Nama penyedia layanan LLM yang memproses laporan AI. |
+| [status_summary](attributes/status_summary.md) | Ringkasan teks status singkat dari hasil laporan AI. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model abstrak AiReportBase dengan urutan bawaan terbaru lebih dulu berdasarkan created_at. |

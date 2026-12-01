@@ -1,5 +1,7 @@
 # logger
 
+Logger modul untuk mencatat kegagalan pemanggilan Telegram Bot API.
+
 ## Definition
 
 - **Type:** Attribute

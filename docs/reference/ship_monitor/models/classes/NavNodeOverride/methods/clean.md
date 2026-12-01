@@ -1,5 +1,7 @@
 # clean
 
+Memvalidasi agar field desc dikosongkan apabila key merujuk pada sebuah NavGroup.
+
 ## Definition
 
 - **Type:** Method

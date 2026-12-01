@@ -1,5 +1,7 @@
 # RecommendationEngineService
 
+Layanan pembuat daftar rekomendasi operasional berdasarkan jumlah AP bernilai di atas Rp 1 miliar dan AP berstatus open.
+
 ## Definition
 
 - **Type:** Class
@@ -13,4 +15,4 @@ class RecommendationEngineService
 
 | Method | Description |
 | :--- | :--- |
-| [generate_recommendations](methods/generate_recommendations.md) | - |
+| [generate_recommendations](methods/generate_recommendations.md) | Menghitung AP berkonversi IDR di atas 1 miliar serta AP berstatus open untuk menyusun daftar rekomendasi kepatuhan dan tindakan. |

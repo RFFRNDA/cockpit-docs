@@ -1,5 +1,7 @@
 # project_id_tujuan
 
+Mengembalikan `project_id` melalui `self.object.milestone`.
+
 ## Definition
 
 - **Type:** Method

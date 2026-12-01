@@ -1,5 +1,7 @@
 # clean
 
+Memvalidasi agar tanggal selesai rencana maupun aktual tidak mendahului tanggal mulainya masing-masing.
+
 ## Definition
 
 - **Type:** Method

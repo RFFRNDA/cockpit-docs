@@ -1,5 +1,7 @@
 # PR
 
+Tahap awal Purchase Request (PR) dalam rantai pengadaan.
+
 ## Definition
 
 - **Type:** Attribute

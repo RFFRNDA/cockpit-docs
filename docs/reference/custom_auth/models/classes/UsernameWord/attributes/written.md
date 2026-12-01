@@ -1,5 +1,7 @@
 # written
 
+Bentuk penulisan baku kata tersebut saat ditampilkan di layar oleh clean_username.
+
 ## Definition
 
 - **Type:** Attribute

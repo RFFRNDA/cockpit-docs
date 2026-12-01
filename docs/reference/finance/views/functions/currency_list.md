@@ -1,5 +1,7 @@
 # currency_list
 
+View untuk menampilkan daftar `Currency` beserta kurs terbarunya dengan fitur pencarian, filter simbol, dan paginasi.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # created_at
 
+Waktu pembuatan pos bukti kerja yang diisi otomatis.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form pembaruan rencana pengadaan (`PurchasingPlanForm`).
+
 ## Definition
 
 - **Type:** Attribute

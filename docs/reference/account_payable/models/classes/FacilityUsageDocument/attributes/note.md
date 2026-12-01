@@ -1,5 +1,7 @@
 # note
 
+Keterangan tambahan dokumen dari file rekap bank.
+
 ## Definition
 
 - **Type:** Attribute

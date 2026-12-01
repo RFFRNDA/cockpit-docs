@@ -1,5 +1,7 @@
 # actual_start
 
+Tanggal dimulainya proses pengadaan secara aktual.
+
 ## Definition
 
 - **Type:** Attribute

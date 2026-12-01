@@ -1,5 +1,7 @@
 # status
 
+Status verifikasi dokumen sesuai `STATUS_CHOICES` dengan bawaan `'Checking'`.
+
 ## Definition
 
 - **Type:** Attribute

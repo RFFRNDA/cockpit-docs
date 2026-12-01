@@ -1,5 +1,7 @@
 # line
 
+ForeignKey (`CASCADE`) ke `ReceivableLine` yang terkena rekonsiliasi ini.
+
 ## Definition
 
 - **Type:** Attribute

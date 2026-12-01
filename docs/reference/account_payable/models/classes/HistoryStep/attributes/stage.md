@@ -1,5 +1,7 @@
 # stage
 
+Tahap keputusan tempat jawaban diberikan, atau string kosong untuk langkah non-jawaban.
+
 ## Definition
 
 - **Type:** Attribute

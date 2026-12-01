@@ -1,5 +1,7 @@
 # LOGISTICS
 
+Pilihan tahap pengadaan `'Logistics'`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -21,11 +21,11 @@ sender declared; a row whose kind no sender declares any more is ignored, and no
 
 | Attribute | Description |
 | :--- | :--- |
-| [kind](attributes/kind.md) | - |
-| [user](attributes/user.md) | - |
+| [kind](attributes/kind.md) | Kunci jenis notifikasi sepanjang maksimal 100 karakter yang dimatikan pengiriman WhatsApp-nya oleh pengguna. |
+| [user](attributes/user.md) | Relasi ForeignKey ke user yang menonaktifkan pengiriman WhatsApp untuk jenis notifikasi tersebut. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Menetapkan UniqueConstraint pada pasangan user dan kind dengan nama inbox_whatsapp_optout_once. |

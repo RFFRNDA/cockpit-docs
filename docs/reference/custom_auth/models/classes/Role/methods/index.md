@@ -25,6 +25,6 @@
 | [rantai](rantai.md) | This role, then its parent, then that one's parent, and so on: most specific first. |
 | [resync_holders](resync_holders.md) | Re-derive `is_staff`/`is_superuser` of everyone this role's rows reach. |
 | [rewriting](rewriting.md) | Rewrite several cells of this role and re-derive its holders' columns once, at the end. |
-| [save](save.md) | - |
+| [save](save.md) | Menjalankan validasi anti-siklus clean() bila parent berubah sebelum menyimpan instance Role ke database. |
 | [set_level](set_level.md) | Rewrite this role's rows for `app_name` as the fewest that resolve to `level`. |
 | [with_descendants](with_descendants.md) | The primary key of each role in `pks` that exists, and of every role below them, at any depth. |

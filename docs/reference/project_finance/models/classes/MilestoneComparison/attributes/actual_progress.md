@@ -1,5 +1,7 @@
 # actual_progress
 
+Persentase progres aktual pada tanggal target (`float`).
+
 ## Definition
 
 - **Type:** Attribute

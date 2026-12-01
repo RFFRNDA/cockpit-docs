@@ -37,9 +37,9 @@ read would hide them from whoever reads the facility; one unreadable line theref
 
 | Attribute | Description |
 | :--- | :--- |
-| [HEADING](attributes/HEADING.md) | - |
-| [LABELS](attributes/LABELS.md) | - |
-| [LONGEST](attributes/LONGEST.md) | - |
-| [NO_VENDOR](attributes/NO_VENDOR.md) | - |
-| [POSITIONAL](attributes/POSITIONAL.md) | - |
-| [SHEET_TITLES](attributes/SHEET_TITLES.md) | - |
+| [HEADING](attributes/HEADING.md) | Pola regex batas kata untuk mengenali kata `btd` secara case-insensitive pada baris header tempelan Obligo. |
+| [LABELS](attributes/LABELS.md) | Pemetaan kunci judul kolom sheet Obligo ke peran field internal, `unread`, atau `skip`. |
+| [LONGEST](attributes/LONGEST.md) | Batas maksimum karakter input yang diambil dari panjang terpendek antara `Vendor.name` dan `Btd.number`. |
+| [NO_VENDOR](attributes/NO_VENDOR.md) | Pesan error ketika teks nama penerima pada baris Obligo tidak dapat dibuatkan `Vendor`. |
+| [POSITIONAL](attributes/POSITIONAL.md) | Tuple urutan tiga peran kolom default (`'name'`, `'btd'`, `'due_date'`) untuk teks tempelan tanpa baris header. |
+| [SHEET_TITLES](attributes/SHEET_TITLES.md) | Frozenset judul sub-bagian sheet (`'belum jalan'`, `'pengajuan baru'`) yang dilewati sebagai baris non-data. |

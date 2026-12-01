@@ -1,5 +1,7 @@
 # add_project_discussion_message
 
+View POST untuk mengirim pesan baru ke kartu Diskusi proyek dan mengembalikan respons melalui `discussion_done`.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # kanban_issue_bulk_create
 
+View GET/POST untuk membuat banyak card Kanban sekaligus pada papan aktif menggunakan BulkCardForm.
+
 ## Definition
 
 - **Type:** Function

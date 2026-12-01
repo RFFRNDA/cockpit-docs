@@ -1,5 +1,7 @@
 # ap_skipped_no_rate
 
+Jumlah dokumen AP yang dilewati dari proyeksi karena mata uangnya belum memiliki kurs.
+
 ## Definition
 
 - **Type:** Attribute

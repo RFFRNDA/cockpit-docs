@@ -1,5 +1,7 @@
 # po_number
 
+Nomor Purchase Order yang dibiayai.
+
 ## Definition
 
 - **Type:** Attribute

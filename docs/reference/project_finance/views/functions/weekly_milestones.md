@@ -1,5 +1,7 @@
 # weekly_milestones
 
+View yang menyusun jadwal milestone mingguan seluruh `CostItem` proyek beserta status `planned`, `completed`, atau `delayed`.
+
 ## Definition
 
 - **Type:** Function

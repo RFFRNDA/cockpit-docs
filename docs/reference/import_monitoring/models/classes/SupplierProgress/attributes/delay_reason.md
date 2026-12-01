@@ -1,5 +1,7 @@
 # delay_reason
 
+Alasan keterlambatan progres fabrikasi apabila terjadi delay.
+
 ## Definition
 
 - **Type:** Attribute

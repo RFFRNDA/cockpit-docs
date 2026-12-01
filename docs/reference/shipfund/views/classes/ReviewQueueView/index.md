@@ -39,11 +39,11 @@ diklik.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [izin](attributes/izin.md) | Tuple tiga scope izin (REVIEW, DISBURSEMENT_APPROVE, VERIFICATION) yang membuka akses antrean peninjauan. |
+| [template_name](attributes/template_name.md) | Path template HTML 'shipfund/review.html' untuk halaman antrean keputusan. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [get_context_data](methods/get_context_data.md) | - |
+| [get_context_data](methods/get_context_data.md) | Menyusun antrean milestone menunggu verifikasi, campaign menunggu review, investor menunggu KYC, serta pengajuan pencairan diajukan dan disetujui sesuai kemampuan yang dipegang pelaku. |

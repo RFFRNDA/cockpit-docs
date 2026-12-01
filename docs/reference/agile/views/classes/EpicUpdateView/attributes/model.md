@@ -1,5 +1,7 @@
 # model
 
+Model Epic yang diperbarui oleh view ini.
+
 ## Definition
 
 - **Type:** Attribute

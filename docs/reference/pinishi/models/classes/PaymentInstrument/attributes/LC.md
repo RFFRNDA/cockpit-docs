@@ -1,5 +1,7 @@
 # LC
 
+Pilihan instrumen pembayaran Letter of Credit (LC).
+
 ## Definition
 
 - **Type:** Attribute

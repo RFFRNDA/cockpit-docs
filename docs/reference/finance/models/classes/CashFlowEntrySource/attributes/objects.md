@@ -1,5 +1,7 @@
 # objects
 
+Manager default `CashFlowEntrySource` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

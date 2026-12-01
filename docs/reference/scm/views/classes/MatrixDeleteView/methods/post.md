@@ -1,5 +1,7 @@
 # post
 
+Mengambil `VendorCandidateMatrix` berdasarkan `pk` lalu menghapusnya dari database.
+
 ## Definition
 
 - **Type:** Method

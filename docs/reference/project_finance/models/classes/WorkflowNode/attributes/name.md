@@ -1,5 +1,7 @@
 # name
 
+CharField nama tahapan node workflow.
+
 ## Definition
 
 - **Type:** Attribute

@@ -20,12 +20,12 @@ An open end reaches every month on that side.
 
 | Attribute | Description |
 | :--- | :--- |
-| [first](attributes/first.md) | - |
-| [label](attributes/label.md) | - |
-| [last](attributes/last.md) | - |
-| [title](attributes/title.md) | - |
-| [total](attributes/total.md) | - |
-| [undated](attributes/undated.md) | - |
+| [first](attributes/first.md) | Tanggal bulan awal yang dicakup kolom rencana ini, atau `None` jika terbuka. |
+| [label](attributes/label.md) | Label teks ringkas kolom (kosong untuk kolom satu bulan biasa). |
+| [last](attributes/last.md) | Tanggal bulan akhir yang dicakup kolom rencana ini, atau `None` jika terbuka. |
+| [title](attributes/title.md) | Teks keterangan tooltip mengenai isi dan sumber angka kolom rencana ini. |
+| [total](attributes/total.md) | Penanda boolean apakah kolom ini berfungsi sebagai kolom total tahunan. |
+| [undated](attributes/undated.md) | Penanda boolean apakah kolom ini menampung material yang belum memiliki tanggal kebutuhan. |
 
 ## Methods
 

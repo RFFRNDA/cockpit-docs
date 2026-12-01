@@ -1,5 +1,7 @@
 # method
 
+Relasi one-to-one ke `PaymentMethod` yang memilih penarikan fasilitas.
+
 ## Definition
 
 - **Type:** Attribute

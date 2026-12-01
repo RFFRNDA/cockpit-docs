@@ -1,5 +1,7 @@
 # min_days
 
+Jumlah hari lead time minimum di antara work group yang tiba pada kelas ini.
+
 ## Definition
 
 - **Type:** Attribute

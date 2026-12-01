@@ -1,5 +1,7 @@
 # save_mom_api
 
+Endpoint API berbasis POST untuk membuat atau memperbarui MoM beserta daftar agenda MoMAgenda terkait dalam format JSON.
+
 ## Definition
 
 - **Type:** Function

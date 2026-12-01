@@ -1,5 +1,7 @@
 # pillar
 
+CharField pilihan `PillarType` untuk kategori pilar biaya item.
+
 ## Definition
 
 - **Type:** Attribute

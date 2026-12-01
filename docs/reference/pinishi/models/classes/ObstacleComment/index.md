@@ -21,16 +21,16 @@ feed merged anyway; 0052 moved the BoD ones here under `channel`.
 
 | Attribute | Description |
 | :--- | :--- |
-| [author](attributes/author.md) | - |
-| [channel](attributes/channel.md) | - |
-| [comment](attributes/comment.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [obstacle](attributes/obstacle.md) | - |
-| [project_id](attributes/project_id.md) | - |
-| [updated_at](attributes/updated_at.md) | - |
+| [author](attributes/author.md) | FK opsional ke akun pengguna penulis komentar. |
+| [channel](attributes/channel.md) | Kanal komentar (`TEAM` atau `BOD`) berdasarkan `ObstacleComment.Channel`. |
+| [comment](attributes/comment.md) | Isi teks komentar pada isu. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan komentar yang diisi otomatis saat baris dibuat. |
+| [obstacle](attributes/obstacle.md) | FK ke `Obstacle` yang dikomentari. |
+| [project_id](attributes/project_id.md) | Properti yang mengembalikan `project_id` dari `obstacle` induknya. |
+| [updated_at](attributes/updated_at.md) | Waktu pembaruan terakhir komentar yang diisi otomatis saat disimpan. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Channel` | - |
+| `Channel` | Pilihan `TextChoices` untuk kanal utas komentar isu (`Tim` atau `BoD`). |

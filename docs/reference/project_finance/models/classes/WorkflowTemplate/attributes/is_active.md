@@ -1,5 +1,7 @@
 # is_active
 
+BooleanField penanda apakah template workflow aktif dipakai (default `True`).
+
 ## Definition
 
 - **Type:** Attribute

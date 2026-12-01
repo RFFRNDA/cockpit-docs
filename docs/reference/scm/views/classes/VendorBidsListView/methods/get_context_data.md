@@ -1,5 +1,7 @@
 # get_context_data
 
+Menyiapkan JSON proyek, komponen, vendor, matriks kandidat, dan seluruh daftar bid untuk halaman daftar bid.
+
 ## Definition
 
 - **Type:** Method

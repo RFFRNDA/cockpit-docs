@@ -16,4 +16,4 @@ class Pic
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata Pic yang mewarisi NamedLookup.Meta dan menetapkan verbose_name 'PIC'. |

@@ -1,5 +1,7 @@
 # snapshot
 
+JSONField salinan nilai kolom baris sumber sebagaimana diamati saat deteksi.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # url_link
 
+Tautan URL eksternal opsional jika dokumen tidak berupa unggahan berkas.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # Category
 
+Model kategori elemen kapal yang mengelompokkan template tahapan lifecycle.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class Category
 
 | Attribute | Description |
 | :--- | :--- |
-| [description](attributes/description.md) | - |
-| [name](attributes/name.md) | - |
+| [description](attributes/description.md) | Deskripsi teks tambahan mengenai kategori elemen. |
+| [name](attributes/name.md) | Nama unik kategori elemen kapal. |

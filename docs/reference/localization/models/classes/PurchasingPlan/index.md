@@ -1,5 +1,7 @@
 # PurchasingPlan
 
+Model rencana pengadaan material proyek di aplikasi Localization.
+
 ## Definition
 
 - **Type:** Class
@@ -14,12 +16,12 @@ class PurchasingPlan
 
 | Attribute | Description |
 | :--- | :--- |
-| [lead_time](attributes/lead_time.md) | - |
-| [material](attributes/material.md) | - |
-| [procurement_start](attributes/procurement_start.md) | - |
-| [project](attributes/project.md) | - |
-| [seq](attributes/seq.md) | - |
-| [sequence_used_target_date](attributes/sequence_used_target_date.md) | - |
-| [sequence_used_target_event](attributes/sequence_used_target_event.md) | - |
-| [STARTING_STATUS](attributes/STARTING_STATUS.md) | - |
-| [status](attributes/status.md) | - |
+| [lead_time](attributes/lead_time.md) | Teks keterangan lead time pengadaan material. |
+| [material](attributes/material.md) | Nama material yang direncanakan pengadaannya. |
+| [procurement_start](attributes/procurement_start.md) | Tanggal dimulainya proses pengadaan. |
+| [project](attributes/project.md) | FK opsional ke `Project` pemilik rencana pengadaan. |
+| [seq](attributes/seq.md) | Nomor urut rencana pengadaan dalam proyek. |
+| [sequence_used_target_date](attributes/sequence_used_target_date.md) | Tanggal target material dibutuhkan oleh tahapan pekerjaan. |
+| [sequence_used_target_event](attributes/sequence_used_target_event.md) | Nama pekerjaan atau kejadian yang membutuhkan material tersebut. |
+| [STARTING_STATUS](attributes/STARTING_STATUS.md) | Nilai status awal ('Not Started') yang ditetapkan view saat membuat rencana pengadaan baru. |
+| [status](attributes/status.md) | Status teks bebas progres rencana pengadaan, misalnya 'In Progress' atau 'Preparing Tender'. |

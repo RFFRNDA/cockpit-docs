@@ -1,5 +1,7 @@
 # kept
 
+Nama vendor yang dipertahankan setelah pengelompokan.
+
 ## Definition
 
 - **Type:** Attribute

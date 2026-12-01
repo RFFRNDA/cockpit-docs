@@ -1,5 +1,7 @@
 # send_project_report_to_telegram
 
+Endpoint API POST terautentikasi untuk memformat dan mengirim `ProjectAiReport` ke chat Telegram proyek terkait.
+
 ## Definition
 
 - **Type:** Function

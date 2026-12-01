@@ -1,5 +1,7 @@
 # currency
 
+Kode mata uang campaign berdasarkan `CURRENCY_CHOICES` dengan nilai bawaan 'USD'.
+
 ## Definition
 
 - **Type:** Attribute

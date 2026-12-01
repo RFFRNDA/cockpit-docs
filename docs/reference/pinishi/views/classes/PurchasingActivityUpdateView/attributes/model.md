@@ -1,5 +1,7 @@
 # model
 
+Model target yang diubah, yaitu `PurchasingActivity`.
+
 ## Definition
 
 - **Type:** Attribute

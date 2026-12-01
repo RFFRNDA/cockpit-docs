@@ -1,5 +1,7 @@
 # NO_VENDOR
 
+Pesan error ketika teks nama penerima pada baris Obligo tidak dapat dibuatkan `Vendor`.
+
 ## Definition
 
 - **Type:** Attribute

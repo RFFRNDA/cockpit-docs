@@ -1,5 +1,7 @@
 # PriceNegotiationView
 
+View untuk mengelola proses negosiasi harga atas sebuah `VendorBidResponse`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class PriceNegotiationView
 
 | Method | Description |
 | :--- | :--- |
-| [get](methods/get.md) | - |
-| [post](methods/post.md) | - |
+| [get](methods/get.md) | Mengambil atau menginisialisasi `PriceNegotiation` dengan target awal 90% harga penawaran lalu merender `scm/negotiate.html`. |
+| [post](methods/post.md) | Menyimpan `PriceNegotiationForm` dan mengarahkan ke halaman `PriceDeal` bila disepakati atau kembali ke daftar bid. |

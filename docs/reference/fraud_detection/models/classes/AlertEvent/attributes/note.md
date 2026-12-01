@@ -1,5 +1,7 @@
 # note
 
+TextField opsional alasan keputusan (wajib terisi untuk setiap keputusan manusia).
+
 ## Definition
 
 - **Type:** Attribute

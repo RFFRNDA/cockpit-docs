@@ -1,5 +1,7 @@
 # project
 
+Relasi ForeignKey ke Project yang terkait dengan tagihan invoice.
+
 ## Definition
 
 - **Type:** Attribute

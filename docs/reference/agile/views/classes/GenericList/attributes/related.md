@@ -1,5 +1,7 @@
 # related
 
+Tuple nama relasi untuk select_related saat memuat queryset.
+
 ## Definition
 
 - **Type:** Attribute

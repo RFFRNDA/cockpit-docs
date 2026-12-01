@@ -1,5 +1,7 @@
 # currency_symbol
 
+Simbol mata uang pembayaran ERP yang ditahan.
+
 ## Definition
 
 - **Type:** Attribute

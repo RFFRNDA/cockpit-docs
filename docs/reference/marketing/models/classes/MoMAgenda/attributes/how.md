@@ -1,5 +1,7 @@
 # how
 
+Penjelasan cara pelaksanaan butir agenda rapat.
+
 ## Definition
 
 - **Type:** Attribute

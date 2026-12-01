@@ -16,8 +16,8 @@ class NotificationAlert
 
 | Attribute | Description |
 | :--- | :--- |
-| [app](attributes/app.md) | - |
-| [channel](attributes/channel.md) | - |
-| [remarks](attributes/remarks.md) | - |
-| [status](attributes/status.md) | - |
-| [time](attributes/time.md) | - |
+| [app](attributes/app.md) | Nama modul atau sub-fitur sumber pemicu notifikasi. |
+| [channel](attributes/channel.md) | Kanal pengiriman notifikasi seperti Email Queue atau WhatsApp Queue. |
+| [remarks](attributes/remarks.md) | Isi pesan atau keterangan peristiwa pada log notifikasi. |
+| [status](attributes/status.md) | Status antrean pengiriman notifikasi dengan bawaan `'QUEUED'`. |
+| [time](attributes/time.md) | Waktu kejadian notifikasi dalam format string `'HH:MM'`. |

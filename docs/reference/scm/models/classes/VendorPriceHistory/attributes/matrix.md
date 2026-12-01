@@ -1,5 +1,7 @@
 # matrix
 
+Relasi ForeignKey ke `VendorCandidateMatrix` pemilik riwayat harga ini.
+
 ## Definition
 
 - **Type:** Attribute

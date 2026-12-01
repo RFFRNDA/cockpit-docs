@@ -1,5 +1,7 @@
 # created_at
 
+DateTimeField (`auto_now_add=True`) waktu pembuatan entri tindak lanjut.
+
 ## Definition
 
 - **Type:** Attribute

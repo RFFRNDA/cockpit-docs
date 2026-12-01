@@ -1,5 +1,7 @@
 # warehouse.models
 
+Model penyimpanan snapshot hasil pembacaan ERP yang digunakan bersama oleh halaman-halaman modul Warehouse.
+
 ## Definition
 
 - **Type:** Module

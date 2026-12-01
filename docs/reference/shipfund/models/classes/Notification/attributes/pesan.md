@@ -1,5 +1,7 @@
 # pesan
 
+Isi pesan teks detail pemberitahuan.
+
 ## Definition
 
 - **Type:** Attribute

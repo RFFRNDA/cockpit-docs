@@ -1,5 +1,7 @@
 # thumbnail
 
+Gambar thumbnail opsional proyek dengan validasi gambar.
+
 ## Definition
 
 - **Type:** Attribute

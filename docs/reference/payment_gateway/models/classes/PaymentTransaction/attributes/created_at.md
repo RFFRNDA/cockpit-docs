@@ -1,5 +1,7 @@
 # created_at
 
+Waktu pencatatan transaksi pembayaran secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

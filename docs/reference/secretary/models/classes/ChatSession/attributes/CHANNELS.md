@@ -1,5 +1,7 @@
 # CHANNELS
 
+Daftar pilihan kanal komunikasi yang tersedia untuk field channel.
+
 ## Definition
 
 - **Type:** Attribute

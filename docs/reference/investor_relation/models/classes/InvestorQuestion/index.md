@@ -1,5 +1,7 @@
 # InvestorQuestion
 
+Model pertanyaan yang dikirimkan oleh investor ke meja hubungan investor.
+
 ## Definition
 
 - **Type:** Class
@@ -14,6 +16,6 @@ class InvestorQuestion
 
 | Attribute | Description |
 | :--- | :--- |
-| [investor_name](attributes/investor_name.md) | - |
-| [question_text](attributes/question_text.md) | - |
-| [submitted_at](attributes/submitted_at.md) | - |
+| [investor_name](attributes/investor_name.md) | Nama investor pengirim pertanyaan. |
+| [question_text](attributes/question_text.md) | Isi teks pertanyaan yang diajukan investor. |
+| [submitted_at](attributes/submitted_at.md) | Waktu pengiriman pertanyaan yang dicatat otomatis. |

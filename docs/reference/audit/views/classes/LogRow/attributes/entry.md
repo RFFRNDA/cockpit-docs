@@ -1,5 +1,7 @@
 # entry
 
+Objek auditlog.models.LogEntry asli yang menjadi sumber baris log ini.
+
 ## Definition
 
 - **Type:** Attribute

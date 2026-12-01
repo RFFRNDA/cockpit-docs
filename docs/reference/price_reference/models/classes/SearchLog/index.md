@@ -24,9 +24,9 @@ question is about coverage rather than about people.
 
 | Attribute | Description |
 | :--- | :--- |
-| [query](attributes/query.md) | - |
-| [result_count](attributes/result_count.md) | - |
-| [searched_at](attributes/searched_at.md) | - |
+| [query](attributes/query.md) | Teks kueri pencarian komponen yang dimasukkan oleh pengguna. |
+| [result_count](attributes/result_count.md) | Jumlah baris hasil pencarian yang dikembalikan untuk kueri tersebut. |
+| [searched_at](attributes/searched_at.md) | Timestamp waktu dilakukannya pencarian. |
 
 ## Nested Classes
 

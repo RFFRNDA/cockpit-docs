@@ -1,5 +1,7 @@
 # random_date_offset
 
+Menghitung objek tanggal dengan menambahkan selisih hari days_offset terhadap tanggal hari ini.
+
 ## Definition
 
 - **Type:** Function

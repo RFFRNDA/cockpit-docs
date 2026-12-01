@@ -1,5 +1,7 @@
 # weight
 
+FloatField bobot kontribusi progres node (default `0`).
+
 ## Definition
 
 - **Type:** Attribute

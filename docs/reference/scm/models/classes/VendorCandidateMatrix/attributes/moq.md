@@ -1,5 +1,7 @@
 # moq
 
+Minimum Order Quantity yang dipersyaratkan oleh vendor pada rute ini.
+
 ## Definition
 
 - **Type:** Attribute

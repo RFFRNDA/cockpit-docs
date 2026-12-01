@@ -1,5 +1,7 @@
 # linked
 
+Jumlah `ErpPayment` yang berhasil ditautkan ke `Installment` bebas bernominal sama.
+
 ## Definition
 
 - **Type:** Attribute

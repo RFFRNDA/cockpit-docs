@@ -1,5 +1,7 @@
 # get_success_url
 
+Mengembalikan URL tujuan dari `posted_next` jika ada atau fallback ke `super().get_success_url()`.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # question
 
+Teks pertanyaan yang sering diajukan investor.
+
 ## Definition
 
 - **Type:** Attribute

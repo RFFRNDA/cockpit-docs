@@ -1,5 +1,7 @@
 # objects
 
+Manager default `ControlAccount` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # get
 
+Mengembalikan JSON berisi maksimal 100 entri `GLEntry` yang kolom `label`-nya cocok dengan parameter `q`.
+
 ## Definition
 
 - **Type:** Method

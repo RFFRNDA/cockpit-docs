@@ -1,5 +1,7 @@
 # title
 
+Label judul halaman dari kunjungan terakhir untuk keperluan tampilan.
+
 ## Definition
 
 - **Type:** Attribute

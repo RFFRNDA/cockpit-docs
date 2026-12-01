@@ -1,5 +1,7 @@
 # created_at
 
+Waktu pembuatan laporan AI pada model asalnya yang diindeks.
+
 ## Definition
 
 - **Type:** Attribute

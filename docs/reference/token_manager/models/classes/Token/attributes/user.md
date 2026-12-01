@@ -1,5 +1,7 @@
 # user
 
+Relasi ForeignKey ke user pemilik Token dengan penghapusan cascade.
+
 ## Definition
 
 - **Type:** Attribute

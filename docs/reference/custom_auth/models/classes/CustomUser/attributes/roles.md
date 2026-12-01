@@ -1,5 +1,7 @@
 # roles
 
+Relasi ManyToMany ke Role yang menjadi sumber paket izin RBAC bawaan pengguna.
+
 ## Definition
 
 - **Type:** Attribute

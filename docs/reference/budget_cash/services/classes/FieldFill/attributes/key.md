@@ -1,5 +1,7 @@
 # key
 
+Kunci pengenal kolom WBS (misalnya `'plan'` atau `'progress'`).
+
 ## Definition
 
 - **Type:** Attribute

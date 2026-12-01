@@ -1,5 +1,7 @@
 # KIND_CHOICES
 
+Daftar pilihan jenis mutasi wallet (`OPENING`, `DEPOSIT`, `INVESTMENT`, `ADJUSTMENT`).
+
 ## Definition
 
 - **Type:** Attribute

@@ -25,26 +25,26 @@ mengubah angka overrun baris lain, dan itu keputusan Project Control.
 
 | Attribute | Description |
 | :--- | :--- |
-| [addition_idr](attributes/addition_idr.md) | - |
-| [code](attributes/code.md) | - |
-| [description](attributes/description.md) | - |
-| [erp_budget_id](attributes/erp_budget_id.md) | - |
-| [erp_budget_line_id](attributes/erp_budget_line_id.md) | - |
-| [erp_used_idr](attributes/erp_used_idr.md) | - |
-| [erp_wbs_id](attributes/erp_wbs_id.md) | - |
-| [ipp_idr](attributes/ipp_idr.md) | - |
+| [addition_idr](attributes/addition_idr.md) | DecimalField nilai penyesuaian penambahan anggaran baris IPP pada versi aktif dalam IDR. |
+| [code](attributes/code.md) | CharField opsional kode baris IPP dari ERP. |
+| [description](attributes/description.md) | CharField opsional uraian baris IPP dari ERP. |
+| [erp_budget_id](attributes/erp_budget_id.md) | BigIntegerField opsional ID versi budget induk di ERP. |
+| [erp_budget_line_id](attributes/erp_budget_line_id.md) | BigIntegerField opsional ID baris IPP (`budget_lines`) di ERP (kosong untuk wadah unallocated). |
+| [erp_used_idr](attributes/erp_used_idr.md) | DecimalField nilai terpakai versi ERP untuk baris IPP dalam IDR. |
+| [erp_wbs_id](attributes/erp_wbs_id.md) | BigIntegerField opsional ID node WBS (`project_task.id`) di ERP yang tertaut dengan akun kontrol ini. |
+| [ipp_idr](attributes/ipp_idr.md) | DecimalField nilai anggaran awal IPP pada versi aktif dalam IDR. |
 | [is_sample](attributes/is_sample.md) | Sits on a WBS node a seeder made (`seed_budget_cash_demo`): no ERP record behind it to read. |
-| [is_unallocated](attributes/is_unallocated.md) | - |
-| [kind](attributes/kind.md) | - |
-| [KIND_CHOICES](attributes/KIND_CHOICES.md) | - |
-| [KIND_IPP_LINE](attributes/KIND_IPP_LINE.md) | - |
-| [KIND_UNALLOCATED_PROJECT](attributes/KIND_UNALLOCATED_PROJECT.md) | - |
-| [KIND_UNALLOCATED_WBS](attributes/KIND_UNALLOCATED_WBS.md) | - |
-| [label](attributes/label.md) | - |
-| [objects](attributes/objects.md) | - |
-| [project](attributes/project.md) | - |
-| [switched_idr](attributes/switched_idr.md) | - |
-| [synced_at](attributes/synced_at.md) | - |
+| [is_unallocated](attributes/is_unallocated.md) | Property boolean yang bernilai `True` bila akun kontrol bukan baris IPP resmi (`kind != KIND_IPP_LINE`). |
+| [kind](attributes/kind.md) | CharField pilihan jenis akun kontrol (`ipp_line`, `unallocated_wbs`, atau `unallocated_project`). |
+| [KIND_CHOICES](attributes/KIND_CHOICES.md) | Daftar tuple pilihan `(kode, label)` jenis akun kontrol pada `ControlAccount`. |
+| [KIND_IPP_LINE](attributes/KIND_IPP_LINE.md) | Konstanta `'ipp_line'` untuk akun kontrol yang mewakili satu baris IPP resmi. |
+| [KIND_UNALLOCATED_PROJECT](attributes/KIND_UNALLOCATED_PROJECT.md) | Konstanta `'unallocated_project'` untuk wadah dokumen proyek tanpa WBS. |
+| [KIND_UNALLOCATED_WBS](attributes/KIND_UNALLOCATED_WBS.md) | Konstanta `'unallocated_wbs'` untuk wadah dokumen ber-WBS yang belum terpetakan ke satu baris IPP. |
+| [label](attributes/label.md) | Property yang membentuk label tampilan akun kontrol dari keterangan, WBS, atau jenis wadah unallocated-nya. |
+| [objects](attributes/objects.md) | Manager default `ControlAccount` berbasis `GuardedQuerySet`. |
+| [project](attributes/project.md) | ForeignKey (`CASCADE`) ke `pinishi.Project` pemilik akun kontrol ini. |
+| [switched_idr](attributes/switched_idr.md) | DecimalField nilai pergeseran anggaran (`switched`) baris IPP pada versi aktif dalam IDR. |
+| [synced_at](attributes/synced_at.md) | DateTimeField (`auto_now=True`) waktu sinkronisasi terakhir baris `ControlAccount`. |
 
 ## Methods
 
@@ -57,4 +57,4 @@ mengubah angka overrun baris lain, dan itu keputusan Project Control.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint per jenis akun kontrol, check constraint konsistensi `kind`, dan urutan default. |

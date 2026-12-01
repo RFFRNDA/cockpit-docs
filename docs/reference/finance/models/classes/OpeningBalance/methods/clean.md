@@ -1,5 +1,7 @@
 # clean
 
+Memvalidasi bahwa `expiry_date` tidak mendahului `date` dan melempar `ValidationError` jika melanggar.
+
 ## Definition
 
 - **Type:** Method

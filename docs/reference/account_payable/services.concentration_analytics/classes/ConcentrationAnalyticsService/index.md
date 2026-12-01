@@ -1,5 +1,7 @@
 # ConcentrationAnalyticsService
 
+Layanan analitik konsentrasi vendor yang mendelegasikan perhitungan Pareto ke `VendorAnalyticsService`.
+
 ## Definition
 
 - **Type:** Class
@@ -13,4 +15,4 @@ class ConcentrationAnalyticsService
 
 | Method | Description |
 | :--- | :--- |
-| [concentration_dashboard](methods/concentration_dashboard.md) | - |
+| [concentration_dashboard](methods/concentration_dashboard.md) | Mengembalikan data analisis konsentrasi Pareto vendor dari `VendorAnalyticsService.vendor_concentration()`. |

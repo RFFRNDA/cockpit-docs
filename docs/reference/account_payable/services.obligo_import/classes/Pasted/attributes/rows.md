@@ -1,5 +1,7 @@
 # rows
 
+Daftar tuple `(nomor baris sheet, Line)` untuk baris Obligo yang valid.
+
 ## Definition
 
 - **Type:** Attribute

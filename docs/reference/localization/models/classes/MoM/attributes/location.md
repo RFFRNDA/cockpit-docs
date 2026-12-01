@@ -1,5 +1,7 @@
 # location
 
+Lokasi pelaksanaan rapat.
+
 ## Definition
 
 - **Type:** Attribute

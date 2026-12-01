@@ -1,5 +1,7 @@
 # get_context_data
 
+Menyusun data proyek aktif, requirement, katalog, vendor, matriks, bid, dan putaran bidding aktif ke context portal vendor.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # KIND_UNALLOCATED_PROJECT
 
+Konstanta `'unallocated_project'` untuk wadah dokumen proyek tanpa WBS.
+
 ## Definition
 
 - **Type:** Attribute

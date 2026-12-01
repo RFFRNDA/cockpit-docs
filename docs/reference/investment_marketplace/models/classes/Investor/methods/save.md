@@ -1,5 +1,7 @@
 # save
 
+Mengisi `wallet_currency` dengan mata uang bawaan `DEFAULT_WALLET_CURRENCY` bila belum ditentukan sebelum menyimpan profil investor.
+
 ## Definition
 
 - **Type:** Method

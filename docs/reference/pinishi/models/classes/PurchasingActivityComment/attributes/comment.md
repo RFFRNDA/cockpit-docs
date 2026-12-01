@@ -1,5 +1,7 @@
 # comment
 
+Isi teks komentar pada aktivitas pengadaan.
+
 ## Definition
 
 - **Type:** Attribute

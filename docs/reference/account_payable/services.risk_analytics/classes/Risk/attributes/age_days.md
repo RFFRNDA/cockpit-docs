@@ -1,5 +1,7 @@
 # age_days
 
+Umur AP dalam satuan hari pada tanggal penilaian risiko.
+
 ## Definition
 
 - **Type:** Attribute

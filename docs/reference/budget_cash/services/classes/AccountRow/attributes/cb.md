@@ -1,5 +1,7 @@
 # cb
 
+Current budget baris IPP dalam IDR, atau `None` untuk wadah unallocated.
+
 ## Definition
 
 - **Type:** Attribute

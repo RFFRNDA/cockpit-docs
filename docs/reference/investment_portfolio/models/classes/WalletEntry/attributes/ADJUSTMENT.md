@@ -1,5 +1,7 @@
 # ADJUSTMENT
 
+Konstanta string `'ADJUSTMENT'` untuk baris mutasi penyesuaian saldo wallet.
+
 ## Definition
 
 - **Type:** Attribute

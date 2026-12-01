@@ -1,5 +1,7 @@
 # finance.models
 
+Model transaksi arus kas, center, proyek, sumber dana, saldo pembuka, fasilitas kredit, dan penanda ETL maupun impor pada modul Finance.
+
 ## Definition
 
 - **Type:** Module
@@ -11,7 +13,7 @@
 | Class | Description |
 | :--- | :--- |
 | [CaseInsensitiveName](classes/CaseInsensitiveName/index.md) | The lookup of a model whose `name` Treasury types and that name is its identity: any case and any spacing is the same row. The model declares `name` and a unique constraint on its lower-cased name; this is the part that reads it. A name is kept with one space between words whoever saves it, the admin included, so what `find` looks for is what is stored. |
-| [CashFlowEntry](classes/CashFlowEntry/index.md) | - |
+| [CashFlowEntry](classes/CashFlowEntry/index.md) | Model satu entri arus kas aktual maupun rencana beserta pasangan center, proyek, mata uang, dan konversinya ke IDR. |
 | [CashFlowEntryOverride](classes/CashFlowEntryOverride/index.md) | Keputusan manusia yang menimpa satu kolom hasil ETL, ditempel ulang tiap run. |
 | [CashFlowEntrySource](classes/CashFlowEntrySource/index.md) | Asal satu `CashFlowEntry` di sistem luar, untuk ETL yang dijalankan berulang. |
 | [CashFlowImportRow](classes/CashFlowImportRow/index.md) | The import file row a `CashFlowEntry` was made from: the identity `import_cashflow` matches on. |
@@ -36,9 +38,9 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| [DISPLAY_CODE](attributes/DISPLAY_CODE.md) | - |
-| [DISPLAY_DESCRIPTION](attributes/DISPLAY_DESCRIPTION.md) | - |
-| [DISPLAY_NAME](attributes/DISPLAY_NAME.md) | - |
-| [logger](attributes/logger.md) | - |
-| [LOOKALIKE_SCORE](attributes/LOOKALIKE_SCORE.md) | - |
-| [LOOKALIKE_TICK](attributes/LOOKALIKE_TICK.md) | - |
+| [DISPLAY_CODE](attributes/DISPLAY_CODE.md) | Nama kolom anotasi SQL dari `with_display_columns` yang menampung kode center huruf besar. |
+| [DISPLAY_DESCRIPTION](attributes/DISPLAY_DESCRIPTION.md) | Nama kolom anotasi SQL dari `with_display_columns` yang menampung keterangan center yang sudah di-trim. |
+| [DISPLAY_NAME](attributes/DISPLAY_NAME.md) | Nama kolom anotasi SQL dari `with_display_columns` yang menampung nama tampil center dengan fallback kode. |
+| [logger](attributes/logger.md) | Instance logger modul `finance.models` untuk mencatat peringatan perhitungan entri valuta asing tanpa kurs. |
+| [LOOKALIKE_SCORE](attributes/LOOKALIKE_SCORE.md) | Ambang skor kemiripan minimum `textmatch` (`0.7`) untuk menandai nama baru yang mirip dengan entri `CaseInsensitiveName` yang sudah ada. |
+| [LOOKALIKE_TICK](attributes/LOOKALIKE_TICK.md) | Kunci parameter konfirmasi centang (`'lookalike_ok'`) ketika pengguna menyetujui nama baru yang mirip pada pemeriksaan lookalike. |

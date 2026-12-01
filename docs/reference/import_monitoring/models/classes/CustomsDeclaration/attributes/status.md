@@ -1,5 +1,7 @@
 # status
 
+Status pemrosesan deklarasi kepabeanan saat ini.
+
 ## Definition
 
 - **Type:** Attribute

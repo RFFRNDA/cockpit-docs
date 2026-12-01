@@ -20,13 +20,13 @@ hasilnya ke template.
 | Class | Description |
 | :--- | :--- |
 | [CampaignCancelView](classes/CampaignCancelView/index.md) | Admin membatalkan campaign, dan dana investornya diinstruksikan pulang. |
-| [CampaignCreateView](classes/CampaignCreateView/index.md) | - |
-| [CampaignDetailView](classes/CampaignDetailView/index.md) | - |
+| [CampaignCreateView](classes/CampaignCreateView/index.md) | Turunan CampaignFormView untuk membuat campaign pendanaan baru beserta skema imbal hasil dan rekening escrow-nya. |
+| [CampaignDetailView](classes/CampaignDetailView/index.md) | DetailView untuk menampilkan halaman detail satu campaign beserta simulasi skenario imbal hasil, jadwal, milestone, pencairan, dan dokumennya. |
 | [CampaignFormView](classes/CampaignFormView/index.md) | Menerbitkan campaign, atau menyuntingnya. |
 | [CampaignReviewView](classes/CampaignReviewView/index.md) | Admin menyetujui atau menolak satu campaign. |
 | [CampaignSubmitView](classes/CampaignSubmitView/index.md) | Project owner mengajukan campaign draft ke meja admin. |
-| [CampaignUpdateView](classes/CampaignUpdateView/index.md) | - |
-| [CatalogView](classes/CatalogView/index.md) | - |
+| [CampaignUpdateView](classes/CampaignUpdateView/index.md) | Turunan CampaignFormView untuk menyunting data campaign dan skema imbal hasil yang sudah ada. |
+| [CatalogView](classes/CatalogView/index.md) | ListView untuk menampilkan katalog penawaran campaign yang sudah lolos peninjauan beserta ringkasan pendanaan dan filter tipe skema. |
 | [DisbursementApproveView](classes/DisbursementApproveView/index.md) | Admin menyetujui satu pengajuan pencairan. |
 | [DisbursementCreateView](classes/DisbursementCreateView/index.md) | Mengajukan pencairan dana atas satu milestone yang sudah lolos. |
 | [DisbursementRejectView](classes/DisbursementRejectView/index.md) | Admin rejects one disbursement request, with a required reason. |
@@ -68,5 +68,5 @@ hasilnya ke template.
 
 | Attribute | Description |
 | :--- | :--- |
-| [JANGKAR_MILESTONE](attributes/JANGKAR_MILESTONE.md) | - |
-| [REJECTION_NEEDS_NOTE](attributes/REJECTION_NEEDS_NOTE.md) | - |
+| [JANGKAR_MILESTONE](attributes/JANGKAR_MILESTONE.md) | String jangkar URL '#milestone' agar redirect setelah aksi rencana tahap mendarat langsung pada bagian daftar milestone. |
+| [REJECTION_NEEDS_NOTE](attributes/REJECTION_NEEDS_NOTE.md) | Pesan galat terjemahan yang ditampilkan saat penolakan campaign dikirim tanpa menyertakan catatan alasan. |

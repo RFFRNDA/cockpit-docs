@@ -1,5 +1,7 @@
 # currency
 
+Kode mata uang penagihan standar supplier dengan bawaan `'USD'`.
+
 ## Definition
 
 - **Type:** Attribute

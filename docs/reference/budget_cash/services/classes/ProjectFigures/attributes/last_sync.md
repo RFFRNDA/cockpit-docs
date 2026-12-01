@@ -1,5 +1,7 @@
 # last_sync
 
+Timestamp `synced_at` terbaru di antara akun kontrol proyek, atau `None`.
+
 ## Definition
 
 - **Type:** Attribute

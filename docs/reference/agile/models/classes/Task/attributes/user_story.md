@@ -1,5 +1,7 @@
 # user_story
 
+Relasi ke UserStory induk yang dipecah menjadi task ini.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # is_open
 
+Properti boolean yang bernilai benar ketika status AP ini adalah `'open'`.
+
 ## Definition
 
 - **Type:** Attribute

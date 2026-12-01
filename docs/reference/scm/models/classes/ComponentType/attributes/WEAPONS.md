@@ -1,5 +1,7 @@
 # WEAPONS
 
+Nilai pilihan `ComponentType` untuk persenjataan dan sistem misi.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # details
 
+Keterangan singkat opsional mengenai detail aktivitas audit.
+
 ## Definition
 
 - **Type:** Attribute

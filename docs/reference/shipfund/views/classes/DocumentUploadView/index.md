@@ -23,4 +23,4 @@ baru tidak menuntut satu pun `if` tambahan di berkas ini.
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi kategori, izin pengunggah atau kepemilikan KYC investor, serta DocumentForm, lalu menyimpan Document dan mengarahkan ke halaman asal. |

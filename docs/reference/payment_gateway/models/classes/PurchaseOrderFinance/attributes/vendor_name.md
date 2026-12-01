@@ -1,5 +1,7 @@
 # vendor_name
 
+Nama vendor yang mengajukan pembiayaan PO.
+
 ## Definition
 
 - **Type:** Attribute

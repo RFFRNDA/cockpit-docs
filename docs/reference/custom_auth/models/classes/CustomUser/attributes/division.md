@@ -1,5 +1,7 @@
 # division
 
+Keterangan deskriptif divisi asal pengguna pada struktur organisasi.
+
 ## Definition
 
 - **Type:** Attribute

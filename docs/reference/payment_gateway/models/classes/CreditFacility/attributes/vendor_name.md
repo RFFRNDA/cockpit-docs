@@ -1,5 +1,7 @@
 # vendor_name
 
+Nama vendor pemilik fasilitas kredit.
+
 ## Definition
 
 - **Type:** Attribute

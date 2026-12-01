@@ -1,5 +1,7 @@
 # material_rows
 
+Daftar `AccountRow` proyek yang memiliki data kebutuhan material.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # level_5_cost_centers
 
+View analitik GL Level 5 untuk merangkum total debit per cost center dan menyusun heatmap pengeluaran bulanan cost center.
+
 ## Definition
 
 - **Type:** Function

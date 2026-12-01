@@ -1,5 +1,7 @@
 # HEADINGS
 
+Pemetaan nama field internal ke tuple kemungkinan judul kolom di workbook rekap bank.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp waktu pencatatan dividen secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

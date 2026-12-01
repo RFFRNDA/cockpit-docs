@@ -1,5 +1,7 @@
 # last
 
+Tanggal bulan akhir yang dicakup kolom rencana ini, atau `None` jika terbuka.
+
 ## Definition
 
 - **Type:** Attribute

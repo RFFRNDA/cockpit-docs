@@ -1,5 +1,7 @@
 # code
 
+Kode string alasan gagalnya penambahan nomor pembayaran atau keseluruhan daftar.
+
 ## Definition
 
 - **Type:** Attribute

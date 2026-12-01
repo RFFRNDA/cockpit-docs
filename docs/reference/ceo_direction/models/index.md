@@ -1,5 +1,7 @@
 # ceo_direction.models
 
+Model data arah strategis CEO, laporan progres, tahapan proses, serta komentar dan balasan.
+
 ## Definition
 
 - **Type:** Module
@@ -10,11 +12,11 @@
 
 | Class | Description |
 | :--- | :--- |
-| [CeoComment](classes/CeoComment/index.md) | - |
-| [CommentReply](classes/CommentReply/index.md) | - |
-| [ProcessStage](classes/ProcessStage/index.md) | - |
-| [ProgressReport](classes/ProgressReport/index.md) | - |
-| [StrategicDirection](classes/StrategicDirection/index.md) | - |
+| [CeoComment](classes/CeoComment/index.md) | Model komentar CEO terhadap satu elemen arah strategis. |
+| [CommentReply](classes/CommentReply/index.md) | Model balasan terhadap satu CeoComment. |
+| [ProcessStage](classes/ProcessStage/index.md) | Model tahapan siklus proses pada satu StrategicDirection. |
+| [ProgressReport](classes/ProgressReport/index.md) | Model laporan progres berkala pada satu StrategicDirection. |
+| [StrategicDirection](classes/StrategicDirection/index.md) | Model inisiatif atau arah strategis beserta jadwal rencana, realisasi, anggaran, kesiapan, dan status kesehatannya. |
 
 ## Functions
 

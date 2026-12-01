@@ -30,12 +30,12 @@ teks.
 
 | Attribute | Description |
 | :--- | :--- |
-| [content_type](attributes/content_type.md) | - |
-| [log_entry](attributes/log_entry.md) | - |
-| [object_pk](attributes/object_pk.md) | - |
+| [content_type](attributes/content_type.md) | Relasi ForeignKey ke ContentType yang mengidentifikasi tipe model objek induk. |
+| [log_entry](attributes/log_entry.md) | Relasi ForeignKey ke baris auditlog.LogEntry yang ditautkan dengan objek induknya. |
+| [object_pk](attributes/object_pk.md) | Nilai primary key objek induk yang disimpan sebagai teks agar tetap terhubung meskipun objek induknya sudah dihapus. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model LogEntryInduk berupa unique constraint (log_entry, content_type, object_pk) dan indeks (content_type, object_pk). |

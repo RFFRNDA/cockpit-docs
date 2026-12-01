@@ -1,5 +1,7 @@
 # customs_portal
 
+Merender halaman portal kepabeanan `import_monitoring/customs_portal.html` beserta data `customs_tax_rates`.
+
 ## Definition
 
 - **Type:** Function

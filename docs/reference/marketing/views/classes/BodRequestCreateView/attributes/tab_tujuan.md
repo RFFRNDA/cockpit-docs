@@ -1,5 +1,7 @@
 # tab_tujuan
 
+Menetapkan tab tujuan redirect sesudah simpan ke 'approvals'.
+
 ## Definition
 
 - **Type:** Attribute

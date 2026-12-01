@@ -24,12 +24,12 @@ from any endpoint. Missing are that endpoint, which no route of `account_payable
 
 | Attribute | Description |
 | :--- | :--- |
-| [kind](attributes/kind.md) | - |
+| [kind](attributes/kind.md) | Penanda jenis kontrol filter (`'vendor'`) untuk menandai chip filter vendor di luar panel kontrol standar. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
-| [context](methods/context.md) | - |
-| [read](methods/read.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `APEntry` ke satu `vendor_id` UUID yang valid, atau mengembalikan queryset kosong jika ID tidak valid. |
+| [context](methods/context.md) | Menyertakan nama vendor terpilih dan pesan kosong ke konteks tampilan chip filter vendor. |
+| [read](methods/read.md) | Membaca nilai string ID vendor dari parameter query request dengan memangkas spasi ujungnya. |

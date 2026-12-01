@@ -1,5 +1,7 @@
 # OPENING
 
+Konstanta string `'OPENING'` untuk baris mutasi saldo awal wallet.
+
 ## Definition
 
 - **Type:** Attribute

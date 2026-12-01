@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan judul halaman 'Tambah Purchasing Plan' serta script `js/pages/pinishi/purchasing_plan_form.js` ke konteks template.
+
 ## Definition
 
 - **Type:** Method

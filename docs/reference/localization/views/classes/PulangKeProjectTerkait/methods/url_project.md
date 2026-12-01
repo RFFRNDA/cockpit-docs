@@ -1,5 +1,7 @@
 # url_project
 
+Membentuk URL `localization:project_dashboard` bila `project_id` ada, atau fallback ke `localization:dashboard`.
+
 ## Definition
 
 - **Type:** Method

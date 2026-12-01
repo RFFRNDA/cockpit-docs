@@ -1,5 +1,7 @@
 # amount
 
+Nominal dokumen yang dibaca dari kolom Nominal pada blok dokumen rekap bank.
+
 ## Definition
 
 - **Type:** Attribute

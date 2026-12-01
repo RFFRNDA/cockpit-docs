@@ -1,5 +1,7 @@
 # reviewed_by
 
+ForeignKey (`PROTECT`) ke model user yang meninjau flag.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # file
 
+Berkas dokumen investasi yang diunggah dan divalidasi dengan validate_document.
+
 ## Definition
 
 - **Type:** Attribute

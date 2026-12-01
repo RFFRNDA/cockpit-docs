@@ -1,5 +1,7 @@
 # api_add_supplier_progress
 
+Endpoint POST multipart atau JSON untuk menambah `SupplierProgress` dan membuat `NotificationAlert` bila ada `delay_reason`.
+
 ## Definition
 
 - **Type:** Function

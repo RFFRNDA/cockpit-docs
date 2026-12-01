@@ -1,5 +1,7 @@
 # post
 
+Menangani aksi JSON `'submit_bid'` untuk membuat atau memperbarui `VendorBidResponse` serta `'retract_bid'` untuk menghapusnya.
+
 ## Definition
 
 - **Type:** Method

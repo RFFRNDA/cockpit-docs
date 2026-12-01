@@ -1,5 +1,7 @@
 # create_user
 
+Membuat akun pengguna baru dan hanya menetapkan roles yang diberikan secara eksplisit tanpa role bawaan.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # remaining
 
+Total sisa nominal dalam rupiah yang masih harus dibayar atas AP open dan paid milik vendor.
+
 ## Definition
 
 - **Type:** Attribute

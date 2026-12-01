@@ -1,5 +1,7 @@
 # net_position
 
+Posisi saldo kas bersih kumulatif pada akhir bulan ini dalam IDR, atau `None` sebelum dihitung.
+
 ## Definition
 
 - **Type:** Attribute

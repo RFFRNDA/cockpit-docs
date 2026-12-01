@@ -1,5 +1,7 @@
 # save
 
+Menjalankan validasi anti-siklus clean() bila parent berubah sebelum menyimpan instance Role ke database.
+
 ## Definition
 
 - **Type:** Method

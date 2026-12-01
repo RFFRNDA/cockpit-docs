@@ -16,4 +16,4 @@ class ScfScope(param, *, choices, default, aliases=None, none_found='', **kwargs
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `APEntry` berdasarkan status SCF (`scf` atau `non_scf`) menggunakan `services.scf.among()`. |

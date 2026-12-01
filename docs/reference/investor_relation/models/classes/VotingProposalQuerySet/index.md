@@ -1,5 +1,7 @@
 # VotingProposalQuerySet
 
+QuerySet kustom untuk VotingProposal yang menyediakan anotasi rekapitulasi jumlah suara.
+
 ## Definition
 
 - **Type:** Class

@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form cicilan pembayaran (`PaymentInstallmentForm`).
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # api_approve_doc
 
+Endpoint POST untuk mengubah status `Document` menjadi `'Approved'` dan mengantrekan `NotificationAlert`.
+
 ## Definition
 
 - **Type:** Function

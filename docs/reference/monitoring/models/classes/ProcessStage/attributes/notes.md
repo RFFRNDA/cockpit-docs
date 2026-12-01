@@ -1,5 +1,7 @@
 # notes
 
+Catatan tambahan mengenai pelaksanaan tahapan proses.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # facility
 
+Relasi ForeignKey ke `ProjectFinancingFacility` sumber pendanaan tranche.
+
 ## Definition
 
 - **Type:** Attribute

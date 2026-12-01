@@ -1,5 +1,7 @@
 # summary
 
+Ringkasan atau deskripsi dokumen secara opsional.
+
 ## Definition
 
 - **Type:** Attribute

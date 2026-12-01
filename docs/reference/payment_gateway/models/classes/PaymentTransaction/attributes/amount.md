@@ -1,5 +1,7 @@
 # amount
 
+Nominal nilai transaksi pembayaran.
+
 ## Definition
 
 - **Type:** Attribute

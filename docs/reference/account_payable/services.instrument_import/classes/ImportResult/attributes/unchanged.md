@@ -1,5 +1,7 @@
 # unchanged
 
+Jumlah baris impor yang datanya tidak berubah sehingga tidak ditulis ulang.
+
 ## Definition
 
 - **Type:** Attribute

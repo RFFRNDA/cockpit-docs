@@ -1,5 +1,7 @@
 # key
 
+Kunci pengenal unik tile pada strip kesehatan proyek.
+
 ## Definition
 
 - **Type:** Attribute

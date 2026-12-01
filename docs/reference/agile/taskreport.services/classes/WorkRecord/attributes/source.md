@@ -1,5 +1,7 @@
 # source
 
+Sumber data pekerjaan yaitu 'scrum' atau 'kanban'.
+
 ## Definition
 
 - **Type:** Attribute

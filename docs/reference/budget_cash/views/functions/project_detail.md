@@ -1,5 +1,7 @@
 # project_detail
 
+View halaman detail proyek Budget and Cash bertab (`cost`, `material`, `wbs`, `cash`, `insight`) beserta strip tile kesehatannya.
+
 ## Definition
 
 - **Type:** Function

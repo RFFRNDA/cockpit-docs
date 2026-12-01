@@ -35,10 +35,10 @@ besaran yang dipaksakan.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.ISSUER yang membatasi pengumuman dana masuk dari PT PAL ke rekening escrow. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memeriksa kesiapan rekening escrow, status campaign, dan keabsahan nominal positif sebelum memanggil escrow.instruksikan_pendanaan untuk mengumumkan dana masuk PT PAL. |

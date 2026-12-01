@@ -28,10 +28,10 @@
 | [ap_instrument_open](ap_instrument_open.md) | The holder of the Edit level of `rbac.LC` records that the bank opened an LC or SKBDN, with what it holds against it. |
 | [ap_instrument_opened](ap_instrument_opened.md) | The LC and SKBDN the bank opened, with the collateral, expiry and status it holds for each (`_register_rows`). |
 | [ap_instrument_register](ap_instrument_register.md) | The LC and SKBDN still outstanding: the bank has not opened them (`_register_rows`). |
-| [ap_instrument_template](ap_instrument_template.md) | - |
+| [ap_instrument_template](ap_instrument_template.md) | Mengirimkan unduhan berkas template Excel kosong untuk impor AP LC/SKBDN kepada pemegang izin tambah `rbac.LC`. |
 | [ap_instrument_unopen](ap_instrument_unopen.md) | The holder of the Edit level of `rbac.LC` takes back that the bank opened a document: it is outstanding again. |
 | [ap_sync_erp](ap_sync_erp.md) | Treasury pulls draft payments, and re-reads synced ones, now instead of waiting for the ETL run. |
-| [ap_sync_erp_status](ap_sync_erp_status.md) | - |
+| [ap_sync_erp_status](ap_sync_erp_status.md) | Mengembalikan status progres sinkronisasi ERP AP yang sedang berlangsung melalui `erp_run.status_view`. |
 | [batch_lines_table_spec](batch_lines_table_spec.md) | The lines of a draft or a recorded proposal as a table, ten to a page, with the component's own numbered foot. |
 | [batch_table_spec](batch_table_spec.md) | The proposal list as a table; the people offered under "Created by" are those who made one of `batches`. |
 | [benford_analytics_dashboard](benford_analytics_dashboard.md) | Benford Analysis Dashboard |
@@ -67,7 +67,7 @@
 | [payment_batch_import](payment_batch_import.md) | Treasury's weekly list of payment numbers, pasted or uploaded. |
 | [payment_batch_import_history](payment_batch_import_history.md) | Only the history table of `payment_batch_import`: the answer to a page number, a search or a sort. |
 | [payment_batch_import_run](payment_batch_import_run.md) | One import as it was logged: who sent it, when, and what each number became. |
-| [payment_batch_import_template](payment_batch_import_template.md) | - |
+| [payment_batch_import_template](payment_batch_import_template.md) | Mengirimkan unduhan berkas template Excel kosong untuk impor daftar nomor pembayaran. |
 | [payment_batch_lines](payment_batch_lines.md) | Every line of one batch, for the dialog that confirms all of them, asked for when that dialog opens. |
 | [payment_batch_list](payment_batch_list.md) | Every proposal, drafts included; which to look at is for the reader to filter. |
 | [payment_batch_matrix_pdf](payment_batch_matrix_pdf.md) | The whole approval matrix of a batch in review or finalized, as a PDF: who may open the page may download it. |
@@ -79,7 +79,7 @@
 | [recommendations_dashboard](recommendations_dashboard.md) | AI Recommendations Dashboard |
 | [risk_analytics_dashboard](risk_analytics_dashboard.md) | Risk Analytics Dashboard with search, filter, and pagination |
 | [risk_heatmap_view](risk_heatmap_view.md) | Age (days since treasury received the document) against IDR amount. |
-| [scf_scope](scf_scope.md) | - |
+| [scf_scope](scf_scope.md) | Mendeklarasikan filter cakupan `ScfScope` dengan pilihan semua, SCF, dan non-SCF untuk daftar AP. |
 | [status_scope](status_scope.md) | The status control of the AP list and of a vendor's AP table, declared once so the two cannot differ. |
 | [ties_token](ties_token.md) | A digest of the pairs shown to treasury, which the confirmation posts back. |
 | [vendor_analytics_api](vendor_analytics_api.md) | Vendor Analytics API endpoint |

@@ -30,10 +30,10 @@ same status and amount.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.DISBURSEMENT_APPROVE yang membatasi persetujuan pencairan. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memverifikasi status DIAJUKAN, kesesuaian nominal yang dilihat peninjau, verifikasi milestone, dan keaktifan campaign sebelum memperbarui status pencairan ke DISETUJUI secara bersyarat dan mengirim notifikasi. |

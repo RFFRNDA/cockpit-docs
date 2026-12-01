@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [model](model.md) | - | - |
+| [model](model.md) | - | Model Project yang dihapus oleh view ini. |

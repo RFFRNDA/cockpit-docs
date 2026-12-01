@@ -1,5 +1,7 @@
 # ordered_qty
 
+DecimalField total kuantitas yang sudah dipesan pada PO yang disetujui.
+
 ## Definition
 
 - **Type:** Attribute

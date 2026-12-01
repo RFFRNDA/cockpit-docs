@@ -16,4 +16,4 @@ class ShipType
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang mewarisi aturan pengurutan dan keunikan nama case-insensitive dari `NamedLookup.Meta`. |

@@ -1,5 +1,7 @@
 # committed
 
+Total komitmen PO yang disetujui dalam IDR untuk akun kontrol ini.
+
 ## Definition
 
 - **Type:** Attribute

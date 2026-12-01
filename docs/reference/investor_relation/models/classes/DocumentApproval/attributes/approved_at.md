@@ -1,5 +1,7 @@
 # approved_at
 
+Waktu pencatatan proses persetujuan dokumen secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # cb
 
+Total current budget seluruh baris IPP beranggaran proyek dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # position
 
+Relasi ForeignKey opsional ke Position yang disematkan pada sapaan pemegang role ini.
+
 ## Definition
 
 - **Type:** Attribute

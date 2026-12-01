@@ -1,5 +1,7 @@
 # campaign
 
+Relasi ForeignKey ke Campaign pemilik milestone.
+
 ## Definition
 
 - **Type:** Attribute

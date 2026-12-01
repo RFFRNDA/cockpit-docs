@@ -1,5 +1,7 @@
 # app_label
 
+Label aplikasi asal agent yang menerbitkan insight.
+
 ## Definition
 
 - **Type:** Attribute

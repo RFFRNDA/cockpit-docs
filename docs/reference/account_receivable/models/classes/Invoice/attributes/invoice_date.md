@@ -1,5 +1,7 @@
 # invoice_date
 
+DateField opsional tanggal terbit invoice pada dokumen ERP.
+
 ## Definition
 
 - **Type:** Attribute

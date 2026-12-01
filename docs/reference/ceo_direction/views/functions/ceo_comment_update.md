@@ -1,5 +1,7 @@
 # ceo_comment_update
 
+View untuk memperbarui isi satu CeoComment dan mengarahkan kembali ke dashboard.
+
 ## Definition
 
 - **Type:** Function

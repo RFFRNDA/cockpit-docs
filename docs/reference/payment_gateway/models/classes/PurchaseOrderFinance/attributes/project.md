@@ -1,5 +1,7 @@
 # project
 
+Relasi ForeignKey ke Project yang terkait dengan Purchase Order.
+
 ## Definition
 
 - **Type:** Attribute

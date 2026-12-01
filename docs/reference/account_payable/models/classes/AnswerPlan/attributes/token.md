@@ -1,5 +1,7 @@
 # token
 
+Digest SHA-256 atas daftar baris, statusnya, dan jawaban saat ini untuk memvalidasi konsistensi sebelum penulisan massal.
+
 ## Definition
 
 - **Type:** Attribute

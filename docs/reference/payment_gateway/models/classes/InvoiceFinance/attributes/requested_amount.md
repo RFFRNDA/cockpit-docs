@@ -1,5 +1,7 @@
 # requested_amount
 
+Nominal pembiayaan yang diminta atas invoice terkait.
+
 ## Definition
 
 - **Type:** Attribute

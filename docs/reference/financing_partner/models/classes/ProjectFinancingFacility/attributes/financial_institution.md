@@ -1,5 +1,7 @@
 # financial_institution
 
+Relasi ForeignKey ke FinancialInstitution penyedia fasilitas kredit dengan proteksi PROTECT.
+
 ## Definition
 
 - **Type:** Attribute

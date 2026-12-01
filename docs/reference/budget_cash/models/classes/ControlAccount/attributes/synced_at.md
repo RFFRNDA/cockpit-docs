@@ -1,5 +1,7 @@
 # synced_at
 
+DateTimeField (`auto_now=True`) waktu sinkronisasi terakhir baris `ControlAccount`.
+
 ## Definition
 
 - **Type:** Attribute

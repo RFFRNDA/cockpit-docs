@@ -22,13 +22,13 @@ pair of its own. Made by `Vendor.record_review`.
 
 | Attribute | Description |
 | :--- | :--- |
-| [note](attributes/note.md) | - |
-| [reviewed_at](attributes/reviewed_at.md) | - |
-| [reviewed_by](attributes/reviewed_by.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [note](attributes/note.md) | Catatan verifikasi manual vendor yang diisi petugas Treasury. |
+| [reviewed_at](attributes/reviewed_at.md) | Timestamp pencatatan verifikasi vendor. |
+| [reviewed_by](attributes/reviewed_by.md) | Relasi foreign key ke pengguna yang melakukan verifikasi vendor. |
+| [vendor](attributes/vendor.md) | Relasi foreign key ke `Vendor` yang diverifikasi. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `VendorReview` yang mengurutkan riwayat verifikasi dari yang terbaru. |

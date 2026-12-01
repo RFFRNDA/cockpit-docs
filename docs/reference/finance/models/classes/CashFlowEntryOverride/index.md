@@ -33,15 +33,15 @@ ERP memang sumber yang benar dan koreksi manusia tidak menjadikannya usang.
 
 | Attribute | Description |
 | :--- | :--- |
-| [base_revenue_centre_code](attributes/base_revenue_centre_code.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [decided_by](attributes/decided_by.md) | - |
-| [reason](attributes/reason.md) | - |
-| [revenue_centre](attributes/revenue_centre.md) | - |
-| [source_id](attributes/source_id.md) | - |
-| [source_table](attributes/source_table.md) | - |
-| [split_index](attributes/split_index.md) | - |
-| [updated_at](attributes/updated_at.md) | - |
+| [base_revenue_centre_code](attributes/base_revenue_centre_code.md) | CharField kode revenue center hasil perhitungan ETL saat override dibuat sebagai merge base. |
+| [created_at](attributes/created_at.md) | DateTimeField (`auto_now_add=True`) waktu dibuatnya keputusan override. |
+| [decided_by](attributes/decided_by.md) | CharField opsional nama pihak yang menetapkan keputusan override. |
+| [reason](attributes/reason.md) | CharField opsional alasan penimpaan revenue center hasil ETL. |
+| [revenue_centre](attributes/revenue_centre.md) | ForeignKey (`PROTECT`) ke `CenterData` sebagai revenue center pengganti yang ditetapkan manusia. |
+| [source_id](attributes/source_id.md) | BigIntegerField primary key baris pada tabel sumber eksternal. |
+| [source_table](attributes/source_table.md) | CharField nama tabel asal pada sistem sumber eksternal. |
+| [split_index](attributes/split_index.md) | PositiveSmallIntegerField indeks pecahan entri dari satu baris sumber (default `0`). |
+| [updated_at](attributes/updated_at.md) | DateTimeField (`auto_now=True`) waktu pembaruan terakhir baris override. |
 
 ## Methods
 
@@ -53,4 +53,4 @@ ERP memang sumber yang benar dan koreksi manusia tidak menjadikannya usang.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint pada kombinasi `source_table`, `source_id`, dan `split_index`. |

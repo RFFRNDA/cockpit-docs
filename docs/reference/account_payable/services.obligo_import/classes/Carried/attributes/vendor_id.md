@@ -1,5 +1,7 @@
 # vendor_id
 
+ID vendor yang diwarisi dari baris BTD sama pada daftar Obligo sebelumnya.
+
 ## Definition
 
 - **Type:** Attribute

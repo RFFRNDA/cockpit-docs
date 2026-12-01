@@ -1,5 +1,7 @@
 # add_obstacle_comment
 
+View POST untuk menambahkan komentar tim (`Channel.TEAM`) pada sebuah `Obstacle` lalu kembali ke drawer isu.
+
 ## Definition
 
 - **Type:** Function

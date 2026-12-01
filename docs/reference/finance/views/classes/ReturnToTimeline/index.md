@@ -20,5 +20,5 @@ the rule is md_files/design/13-tujuan-sesudah-simpan.md §6.
 
 | Method | Description |
 | :--- | :--- |
-| [get_context_data](methods/get_context_data.md) | - |
-| [get_success_url](methods/get_success_url.md) | - |
+| [get_context_data](methods/get_context_data.md) | Menetapkan default `cancel_url` pada konteks template ke `get_success_url()`. |
+| [get_success_url](methods/get_success_url.md) | Mengembalikan URL rute `finance:cash_flow_timeline`. |

@@ -1,5 +1,7 @@
 # comment
 
+Isi teks komentar dari BoD.
+
 ## Definition
 
 - **Type:** Attribute

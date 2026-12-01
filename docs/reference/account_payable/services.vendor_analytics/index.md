@@ -1,5 +1,7 @@
 # account_payable.services.vendor_analytics
 
+Menyediakan `VendorAnalyticsService` untuk menganalisis vendor teratas, frekuensi transaksi, rata-rata nilai, tren bulanan, dan konsentrasi Pareto vendor dari `APEntry`.
+
 ## Definition
 
 - **Type:** Module

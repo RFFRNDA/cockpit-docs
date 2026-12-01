@@ -1,5 +1,7 @@
 # STATUS
 
+Daftar pilihan status penarikan insight untuk field status.
+
 ## Definition
 
 - **Type:** Attribute

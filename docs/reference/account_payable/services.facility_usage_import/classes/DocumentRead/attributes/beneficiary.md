@@ -1,5 +1,7 @@
 # beneficiary
 
+Teks nama penerima manfaat dokumen dari kolom `Nama Beneficiary`.
+
 ## Definition
 
 - **Type:** Attribute

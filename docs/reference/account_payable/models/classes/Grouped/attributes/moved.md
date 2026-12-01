@@ -1,5 +1,7 @@
 # moved
 
+Jumlah `APEntry` yang dipindahkan dari vendor yang dihapus ke vendor tujuan.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # CONTRACT
 
+Tahap penandatanganan atau penerbitan kontrak.
+
 ## Definition
 
 - **Type:** Attribute

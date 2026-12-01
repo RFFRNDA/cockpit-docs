@@ -16,17 +16,17 @@ class PurchaseOrder
 
 | Attribute | Description |
 | :--- | :--- |
-| [incoterm](attributes/incoterm.md) | - |
-| [INCOTERM_CHOICES](attributes/INCOTERM_CHOICES.md) | - |
-| [material](attributes/material.md) | - |
-| [po](attributes/po.md) | - |
-| [priority](attributes/priority.md) | - |
-| [PRIORITY_CHOICES](attributes/PRIORITY_CHOICES.md) | - |
-| [qty](attributes/qty.md) | - |
+| [incoterm](attributes/incoterm.md) | Kode incoterm pengiriman kargo internasional sesuai `INCOTERM_CHOICES`. |
+| [INCOTERM_CHOICES](attributes/INCOTERM_CHOICES.md) | Daftar pilihan incoterm pengiriman barang internasional untuk PO impor. |
+| [material](attributes/material.md) | Nama material atau komponen pada Purchase Order impor. |
+| [po](attributes/po.md) | Kode atau nomor unik Purchase Order. |
+| [priority](attributes/priority.md) | Tingkat prioritas PO sesuai `PRIORITY_CHOICES` dengan bawaan `'Normal'`. |
+| [PRIORITY_CHOICES](attributes/PRIORITY_CHOICES.md) | Daftar pilihan tingkat prioritas PO antara `'Critical'`, `'High'`, dan `'Normal'`. |
+| [qty](attributes/qty.md) | Jumlah unit material yang dipesan pada PO. |
 | [stage](attributes/stage.md) | Name of the stage the PO is at. |
-| [stage_index](attributes/stage_index.md) | - |
-| [supplier](attributes/supplier.md) | - |
-| [vessel](attributes/vessel.md) | - |
+| [stage_index](attributes/stage_index.md) | Indeks posisi tahapan workflow PO saat ini pada rentang 0 sampai `LAST_STAGE`. |
+| [supplier](attributes/supplier.md) | Relasi ForeignKey ke `Supplier` penyedia PO ini. |
+| [vessel](attributes/vessel.md) | Nama kapal pengangkut atau keterangan kargo pengiriman. |
 
 ## Methods
 

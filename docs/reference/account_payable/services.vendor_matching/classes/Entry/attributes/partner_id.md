@@ -1,5 +1,7 @@
 # partner_id
 
+ID `res_partner` di ERP bila data berasal dari sync ERP.
+
 ## Definition
 
 - **Type:** Attribute

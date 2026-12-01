@@ -1,5 +1,7 @@
 # cast_at
 
+Waktu pemberian suara yang dicatat otomatis.
+
 ## Definition
 
 - **Type:** Attribute

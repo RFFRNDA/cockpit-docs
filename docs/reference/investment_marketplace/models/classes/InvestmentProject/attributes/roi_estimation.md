@@ -1,5 +1,7 @@
 # roi_estimation
 
+Estimasi persentase imbal hasil (ROI) campaign dalam desimal.
+
 ## Definition
 
 - **Type:** Attribute

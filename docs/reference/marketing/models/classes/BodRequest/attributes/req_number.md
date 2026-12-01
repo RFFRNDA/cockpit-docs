@@ -1,5 +1,7 @@
 # req_number
 
+Nomor referensi permintaan BoD.
+
 ## Definition
 
 - **Type:** Attribute

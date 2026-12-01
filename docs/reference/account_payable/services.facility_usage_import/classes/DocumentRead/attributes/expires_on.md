@@ -1,5 +1,7 @@
 # expires_on
 
+Tanggal jatuh tempo dokumen dari kolom `Tanggal Jatuh Tempo`.
+
 ## Definition
 
 - **Type:** Attribute

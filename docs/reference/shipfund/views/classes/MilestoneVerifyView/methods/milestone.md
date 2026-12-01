@@ -1,5 +1,7 @@
 # milestone
 
+Mengambil objek Milestone beserta select_related campaign dan prefetch_related dokumen berdasarkan pk.
+
 ## Definition
 
 - **Type:** Method

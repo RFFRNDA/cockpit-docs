@@ -1,5 +1,7 @@
 # company_name
 
+Nama perusahaan opsional milik investor.
+
 ## Definition
 
 - **Type:** Attribute

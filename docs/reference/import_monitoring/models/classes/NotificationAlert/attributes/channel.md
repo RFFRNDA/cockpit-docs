@@ -1,5 +1,7 @@
 # channel
 
+Kanal pengiriman notifikasi seperti Email Queue atau WhatsApp Queue.
+
 ## Definition
 
 - **Type:** Attribute

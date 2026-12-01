@@ -1,5 +1,7 @@
 # docx
 
+Menghasilkan dan mengunduh laporan Media Monitoring dalam format DOCX berdasarkan filter serta bagian yang dipilih sambil mencatat log unduhan.
+
 ## Definition
 
 - **Type:** Function

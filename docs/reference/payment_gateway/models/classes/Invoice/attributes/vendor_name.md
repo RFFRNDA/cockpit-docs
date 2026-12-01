@@ -1,5 +1,7 @@
 # vendor_name
 
+Nama vendor penerbit invoice.
+
 ## Definition
 
 - **Type:** Attribute

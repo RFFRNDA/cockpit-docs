@@ -1,5 +1,7 @@
 # alert_card
 
+View fragmen htmx yang merender ulang kartu antrean alert (`_alert_card.html`) beserta cakupan dan jumlahnya.
+
 ## Definition
 
 - **Type:** Function

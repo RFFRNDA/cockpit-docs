@@ -1,5 +1,7 @@
 # TT
 
+Pilihan instrumen pembayaran Telegraphic Transfer (TT).
+
 ## Definition
 
 - **Type:** Attribute

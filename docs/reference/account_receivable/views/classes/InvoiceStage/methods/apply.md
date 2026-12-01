@@ -1,5 +1,7 @@
 # apply
 
+Menyaring queryset `Invoice` berdasarkan tahap tindak lanjut terakhir atau dokumen yang belum memiliki tahap.
+
 ## Definition
 
 - **Type:** Method

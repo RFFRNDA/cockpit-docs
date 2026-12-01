@@ -1,5 +1,7 @@
 # outcome
 
+Kode hasil penempatan atau kode masalah yang dialami nomor pembayaran ini.
+
 ## Definition
 
 - **Type:** Attribute

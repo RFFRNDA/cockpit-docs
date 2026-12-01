@@ -1,5 +1,7 @@
 # FUNDED
 
+Konstanta string `'FUNDED'` untuk menandai stage pendanaan campaign yang telah mencapai target.
+
 ## Definition
 
 - **Type:** Attribute

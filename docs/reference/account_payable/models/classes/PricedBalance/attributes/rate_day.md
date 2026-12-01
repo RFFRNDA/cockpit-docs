@@ -1,5 +1,7 @@
 # rate_day
 
+Tanggal kurs yang dipakai pada saldo draft, atau None untuk IDR, mata uang tanpa kurs, atau saldo yang sudah dipin.
+
 ## Definition
 
 - **Type:** Attribute

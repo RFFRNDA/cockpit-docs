@@ -1,5 +1,7 @@
 # document_status
 
+Relasi opsional ke `InstrumentStatus` yang mencatat Status Dokumen tahap ini.
+
 ## Definition
 
 - **Type:** Attribute

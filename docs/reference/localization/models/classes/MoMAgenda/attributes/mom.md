@@ -1,5 +1,7 @@
 # mom
 
+FK ke `MoM` induk tempat agenda tercatat.
+
 ## Definition
 
 - **Type:** Attribute

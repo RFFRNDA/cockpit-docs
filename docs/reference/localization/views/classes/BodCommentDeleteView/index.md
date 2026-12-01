@@ -21,5 +21,5 @@ md_files/design/13-tujuan-sesudah-simpan.md §3.
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [model](attributes/model.md) | Model target yang dihapus, yaitu `BodComment`. |
+| [template_name](attributes/template_name.md) | Template konfirmasi hapus generik ('localization/generic_confirm_delete.html'). |

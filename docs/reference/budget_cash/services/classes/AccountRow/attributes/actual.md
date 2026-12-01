@@ -1,5 +1,7 @@
 # actual
 
+Total realisasi biaya (vendor bill ter-posting) dalam IDR untuk akun kontrol ini.
+
 ## Definition
 
 - **Type:** Attribute

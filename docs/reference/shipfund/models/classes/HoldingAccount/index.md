@@ -34,15 +34,15 @@ Nama kelasnya dipertahankan supaya tidak bertabrakan pembicaraan dengan app`escr
 
 | Attribute | Description |
 | :--- | :--- |
-| [bank](attributes/bank.md) | - |
-| [campaign](attributes/campaign.md) | - |
+| [bank](attributes/bank.md) | Relasi ForeignKey opsional ke Bank tempat rekening escrow berdiri untuk keperluan transfer dan pencairan. |
+| [campaign](attributes/campaign.md) | Relasi OneToOneField ke Campaign pemilik rekening escrow ini. |
 | [dana_diinstruksikan](attributes/dana_diinstruksikan.md) | Yang sudah diinstruksikan keluar tapi belum dieksekusi kustodian. |
 | [dana_masuk_diinstruksikan](attributes/dana_masuk_diinstruksikan.md) | Yang sudah diumumkan masuk tapi belum dikonfirmasi kustodian. |
 | [dana_tersedia](attributes/dana_tersedia.md) | Yang masih bebas dipakai, **menurut catatan kami**. |
-| [dibuat_pada](attributes/dibuat_pada.md) | - |
-| [kustodian](attributes/kustodian.md) | - |
-| [nomor_rekening](attributes/nomor_rekening.md) | - |
-| [saldo](attributes/saldo.md) | - |
+| [dibuat_pada](attributes/dibuat_pada.md) | Waktu pembuatan catatan rekening escrow secara otomatis. |
+| [kustodian](attributes/kustodian.md) | Nama lembaga kustodian yang memegang kendali atas rekening escrow. |
+| [nomor_rekening](attributes/nomor_rekening.md) | Nomor rekening escrow di bank kustodian. |
+| [saldo](attributes/saldo.md) | Salinan terakhir saldo rekening escrow berdasarkan mutasi tereksekusi yang dilaporkan kustodian. |
 | [terpasang](attributes/terpasang.md) | Sudah punya rekening di kustodian? |
 
 ## Nested Classes

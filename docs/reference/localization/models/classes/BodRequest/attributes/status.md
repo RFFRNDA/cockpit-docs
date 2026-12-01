@@ -1,5 +1,7 @@
 # status
 
+Catatan posisi alur persetujuan permintaan selama belum selesai.
+
 ## Definition
 
 - **Type:** Attribute

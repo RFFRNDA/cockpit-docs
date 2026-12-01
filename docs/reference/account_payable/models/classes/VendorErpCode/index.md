@@ -25,14 +25,14 @@ this table and the code of a payment from the payment, with no scan of one to an
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
+| [code](attributes/code.md) | Kode `receiver_id` vendor dari dokumen pembayaran ERP. |
 | [mark](attributes/mark.md) | `'AD'` or `'AS'` when the code ends so, else `''`. The ending itself; `mark_label` is the reading of it, which Treasury gives as "usually" right (21 Oct 2026) and the legend says so. |
 | [mark_label](attributes/mark_label.md) | What the badge of a payment says for its `mark`: Goods or Services, '' when the code ends in neither. |
-| [MARKS](attributes/MARKS.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [MARKS](attributes/MARKS.md) | Tuple akhiran kode (`'AD'`, `'AS'`) yang dipakai untuk mengenali indikasi transaksi barang atau jasa. |
+| [vendor](attributes/vendor.md) | Relasi foreign key ke `Vendor` yang tercatat memegang kode ERP ini. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `VendorErpCode` untuk pengurutan kode, keunikan `(vendor, code)`, dan constraint kode non-kosong. |

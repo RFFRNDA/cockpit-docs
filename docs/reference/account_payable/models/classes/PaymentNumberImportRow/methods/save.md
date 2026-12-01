@@ -1,5 +1,7 @@
 # save
 
+Menyimpan baris hasil impor baru dan menolak pengubahan baris yang sudah tersimpan agar tetap append-only.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # empty_hint
 
+Kalimat panduan yang menyertai ajakan mengisi tabel saat masih kosong.
+
 ## Definition
 
 - **Type:** Attribute

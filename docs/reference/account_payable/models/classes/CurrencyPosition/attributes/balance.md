@@ -1,5 +1,7 @@
 # balance
 
+Sisa kas yang tersedia pada mata uang `symbol` setelah dikurangi persetujuan tunai, atau None bila proposal tidak bertumpu pada saldo kas.
+
 ## Definition
 
 - **Type:** Attribute

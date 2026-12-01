@@ -1,5 +1,7 @@
 # code
 
+CharField kode identifikasi node di dalam satu template workflow.
+
 ## Definition
 
 - **Type:** Attribute

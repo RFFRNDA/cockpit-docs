@@ -1,5 +1,7 @@
 # icon
 
+CharField opsional nama ikon tampilan node workflow.
+
 ## Definition
 
 - **Type:** Attribute

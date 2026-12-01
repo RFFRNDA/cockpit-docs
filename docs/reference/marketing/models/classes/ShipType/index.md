@@ -16,4 +16,4 @@ class ShipType
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata ShipType yang mewarisi pengaturan keunikan nama dan pengurutan dari NamedLookup.Meta. |

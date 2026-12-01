@@ -1,5 +1,7 @@
 # description
 
+Deskripsi teks opsional mengenai dimensi penilaian.
+
 ## Definition
 
 - **Type:** Attribute

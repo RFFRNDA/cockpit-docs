@@ -1,5 +1,7 @@
 # created_at
 
+Waktu pengunggahan lampiran task yang diisi otomatis.
+
 ## Definition
 
 - **Type:** Attribute

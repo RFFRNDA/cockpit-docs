@@ -1,5 +1,7 @@
 # customer
 
+Nama pelanggan atau pemilik proyek.
+
 ## Definition
 
 - **Type:** Attribute

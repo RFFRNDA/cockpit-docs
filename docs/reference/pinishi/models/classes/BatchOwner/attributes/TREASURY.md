@@ -1,5 +1,7 @@
 # TREASURY
 
+Pilihan divisi Treasury sebagai pemilik batch material.
+
 ## Definition
 
 - **Type:** Attribute

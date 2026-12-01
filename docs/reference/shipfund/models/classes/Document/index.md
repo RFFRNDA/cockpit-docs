@@ -32,27 +32,27 @@ menggantung tanpa induk tidak bisa tersimpan.
 
 | Attribute | Description |
 | :--- | :--- |
-| [berkas](attributes/berkas.md) | - |
-| [BOLEH_DISUNTING](attributes/BOLEH_DISUNTING.md) | - |
+| [berkas](attributes/berkas.md) | Berkas unggahan dokumen bukti yang divalidasi dengan validate_document. |
+| [BOLEH_DISUNTING](attributes/BOLEH_DISUNTING.md) | Frozenset kategori dokumen ('BUKTI_MILESTONE') yang masih dapat disunting atau dihapus oleh pengunggahnya sebelum tahap diajukan. |
 | [boleh_disunting](attributes/boleh_disunting_2.md) | Berkas ini masih boleh dibereskan atau dihapus pengunggahnya? |
-| [campaign](attributes/campaign.md) | - |
-| [diunggah_oleh](attributes/diunggah_oleh.md) | - |
-| [diunggah_pada](attributes/diunggah_pada.md) | - |
-| [INDUK](attributes/INDUK.md) | - |
-| [investor](attributes/investor.md) | - |
-| [judul](attributes/judul.md) | - |
-| [kategori](attributes/kategori.md) | - |
-| [KATEGORI_CHOICES](attributes/KATEGORI_CHOICES.md) | - |
-| [milestone](attributes/milestone.md) | - |
-| [PENGUNGGAH](attributes/PENGUNGGAH.md) | - |
-| [TERLIHAT_INVESTOR](attributes/TERLIHAT_INVESTOR.md) | - |
-| [terlihat_investor](attributes/terlihat_investor_2.md) | - |
+| [campaign](attributes/campaign.md) | Relasi ForeignKey opsional ke Campaign induk untuk dokumen kategori PROYEK atau KEUANGAN. |
+| [diunggah_oleh](attributes/diunggah_oleh.md) | Relasi ForeignKey opsional ke akun pengguna yang mengunggah dokumen. |
+| [diunggah_pada](attributes/diunggah_pada.md) | Waktu pengunggahan dokumen yang dicatat otomatis. |
+| [INDUK](attributes/INDUK.md) | Pemetaan setiap kategori dokumen ke nama field induk wajibnya yaitu campaign, milestone, atau investor. |
+| [investor](attributes/investor.md) | Relasi ForeignKey opsional ke Investor induk untuk dokumen kategori KYC. |
+| [judul](attributes/judul.md) | Judul berkas dokumen bukti. |
+| [kategori](attributes/kategori.md) | Kategori berkas dokumen sesuai pilihan pada KATEGORI_CHOICES. |
+| [KATEGORI_CHOICES](attributes/KATEGORI_CHOICES.md) | Daftar pilihan kategori berkas bukti yaitu PROYEK, BUKTI_MILESTONE, LAPORAN_SURVEYOR, KEUANGAN, dan KYC. |
+| [milestone](attributes/milestone.md) | Relasi ForeignKey opsional ke Milestone induk untuk dokumen kategori BUKTI_MILESTONE atau LAPORAN_SURVEYOR. |
+| [PENGUNGGAH](attributes/PENGUNGGAH.md) | Pemetaan setiap kategori dokumen ke scope kemampuan pengunggahnya, atau None khusus untuk dokumen KYC investor. |
+| [TERLIHAT_INVESTOR](attributes/TERLIHAT_INVESTOR.md) | Frozenset kategori dokumen ('PROYEK', 'BUKTI_MILESTONE', 'LAPORAN_SURVEYOR') yang boleh ditampilkan kepada investor di halaman campaign. |
+| [terlihat_investor](attributes/terlihat_investor_2.md) | Properti yang menandakan apakah kategori dokumen ini termasuk dalam TERLIHAT_INVESTOR. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [clean](methods/clean.md) | - |
+| [clean](methods/clean.md) | Memastikan tepat satu field induk yang terisi dan sesuai dengan ketentuan INDUK untuk kategori dokumen terpilih. |
 | [may_be_read_by](methods/may_be_read_by.md) | Whether `user` may open this file through the media route. |
 
 ## Nested Classes

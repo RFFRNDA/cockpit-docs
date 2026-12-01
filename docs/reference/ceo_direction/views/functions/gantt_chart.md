@@ -1,5 +1,7 @@
 # gantt_chart
 
+View yang menyiapkan data jadwal rencana dan progres elemen StrategicDirection untuk dirender sebagai Gantt chart.
+
 ## Definition
 
 - **Type:** Function

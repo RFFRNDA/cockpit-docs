@@ -1,5 +1,7 @@
 # description
 
+CharField opsional uraian baris IPP dari ERP.
+
 ## Definition
 
 - **Type:** Attribute

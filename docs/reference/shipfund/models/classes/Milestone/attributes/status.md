@@ -1,5 +1,7 @@
 # status
 
+Status pengerjaan dan verifikasi milestone sesuai pilihan pada STATUS_CHOICES.
+
 ## Definition
 
 - **Type:** Attribute

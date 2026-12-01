@@ -29,12 +29,12 @@ posted payments (20 Nov 2026: 32,224). Reading the log for all of them removes i
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [currency](attributes/currency.md) | - |
-| [objects](attributes/objects.md) | - |
-| [paid_on](attributes/paid_on.md) | - |
-| [partner](attributes/partner.md) | - |
-| [payments](attributes/payments.md) | - |
+| [amount](attributes/amount.md) | Jumlah agregat pembayaran ERP posted kepada partner pada mata uang dan tanggal terkait. |
+| [currency](attributes/currency.md) | Relasi foreign key ke `Currency` mata uang pembayaran. |
+| [objects](attributes/objects.md) | Manager bawaan `ErpPartnerPaid` yang menggunakan `GuardedQuerySet`. |
+| [paid_on](attributes/paid_on.md) | Tanggal `payment_date` ERP yang menjadi tanggal pencatatan dan konversi kurs IDR. |
+| [partner](attributes/partner.md) | Relasi foreign key ke `ErpPartner` penerima pembayaran. |
+| [payments](attributes/payments.md) | Banyaknya dokumen pembayaran ERP posted yang dijumlahkan pada baris agregat ini. |
 
 ## Methods
 
@@ -46,4 +46,4 @@ posted payments (20 Nov 2026: 32,224). Reading the log for all of them removes i
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `ErpPartnerPaid` yang menjamin keunikan kombinasi `partner`, `currency`, dan `paid_on`. |

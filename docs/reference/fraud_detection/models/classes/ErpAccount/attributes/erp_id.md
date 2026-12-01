@@ -1,5 +1,7 @@
 # erp_id
 
+BigIntegerField unik ID akun pada chart of accounts ERP.
+
 ## Definition
 
 - **Type:** Attribute

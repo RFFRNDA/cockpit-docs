@@ -1,5 +1,7 @@
 # notes
 
+Catatan hasil kunjungan pabrik atau keterangan progres fabrikasi.
+
 ## Definition
 
 - **Type:** Attribute

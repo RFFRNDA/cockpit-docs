@@ -1,5 +1,7 @@
 # BodRequestDeleteView
 
+View berbasis kelas untuk menghapus `BodRequest` dan kembali ke tab approvals proyek terkait.
+
 ## Definition
 
 - **Type:** Class
@@ -14,6 +16,6 @@ class BodRequestDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
-| [tab_tujuan](attributes/tab_tujuan.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [model](attributes/model.md) | Model target yang dihapus, yaitu `BodRequest`. |
+| [tab_tujuan](attributes/tab_tujuan.md) | Tab dashboard tujuan setelah penghapusan ('approvals'). |
+| [template_name](attributes/template_name.md) | Template konfirmasi hapus generik ('pinishi/generic_confirm_delete.html'). |

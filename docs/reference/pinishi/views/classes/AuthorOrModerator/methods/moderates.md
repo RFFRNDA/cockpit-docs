@@ -1,5 +1,7 @@
 # moderates
 
+Mengembalikan kebenaran apakah `user` memiliki izin hapus pada scope rute komentar yang sedang diakses.
+
 ## Definition
 
 - **Type:** Method

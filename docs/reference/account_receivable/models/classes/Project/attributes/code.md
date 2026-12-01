@@ -1,5 +1,7 @@
 # code
 
+CharField opsional kode proyek dari ERP.
+
 ## Definition
 
 - **Type:** Attribute

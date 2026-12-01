@@ -16,6 +16,6 @@ class Restoration
 
 | Attribute | Description |
 | :--- | :--- |
-| [NEVER](attributes/NEVER.md) | - |
-| [ON_REPAYMENT](attributes/ON_REPAYMENT.md) | - |
-| [WHEN_ALL_REPAID](attributes/WHEN_ALL_REPAID.md) | - |
+| [NEVER](attributes/NEVER.md) | Pilihan `never` yang menandakan limit terpakai tidak pulih setelah pelunasan. |
+| [ON_REPAYMENT](attributes/ON_REPAYMENT.md) | Pilihan `on_repayment` yang menandakan limit pulih bertahap setiap kali dokumen dilunasi. |
+| [WHEN_ALL_REPAID](attributes/WHEN_ALL_REPAID.md) | Pilihan `when_all_repaid` yang menandakan limit pulih penuh setelah seluruh kewajiban lunas. |

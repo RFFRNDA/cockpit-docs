@@ -1,5 +1,7 @@
 # LOW
 
+Pilihan tingkat keparahan risiko rendah (`'low'`, label `'Rendah'`).
+
 ## Definition
 
 - **Type:** Attribute

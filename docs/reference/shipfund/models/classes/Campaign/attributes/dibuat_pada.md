@@ -1,5 +1,7 @@
 # dibuat_pada
 
+Waktu pembuatan baris campaign secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

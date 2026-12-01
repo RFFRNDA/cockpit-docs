@@ -1,5 +1,7 @@
 # title
 
+Judul campaign pendanaan.
+
 ## Definition
 
 - **Type:** Attribute

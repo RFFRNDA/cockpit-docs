@@ -1,5 +1,7 @@
 # reconcile_id
 
+IntegerField opsional ID rekonsiliasi parsial di ERP (null bila pelunasan tanpa padanan).
+
 ## Definition
 
 - **Type:** Attribute

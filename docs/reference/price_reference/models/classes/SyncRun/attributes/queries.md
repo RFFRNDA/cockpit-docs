@@ -1,5 +1,7 @@
 # queries
 
+Jumlah kueri yang dieksekusi selama satu proses sinkronisasi.
+
 ## Definition
 
 - **Type:** Attribute

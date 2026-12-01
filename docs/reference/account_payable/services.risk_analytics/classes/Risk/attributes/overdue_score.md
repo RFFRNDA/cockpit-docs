@@ -1,5 +1,7 @@
 # overdue_score
 
+Skor komponen umur AP antara 0 hingga 1 berdasarkan rasio umur hari terhadap 180 hari.
+
 ## Definition
 
 - **Type:** Attribute

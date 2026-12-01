@@ -1,5 +1,7 @@
 # BULK
 
+Nilai pilihan `LeadClass` untuk material curah dan outfitting.
+
 ## Definition
 
 - **Type:** Attribute

@@ -23,14 +23,14 @@ kolom itu, tidak disimpan.
 
 | Attribute | Description |
 | :--- | :--- |
-| [dibaca_pada](attributes/dibaca_pada.md) | - |
-| [dibuat_pada](attributes/dibuat_pada.md) | - |
-| [judul](attributes/judul.md) | - |
-| [penerima](attributes/penerima.md) | - |
-| [pesan](attributes/pesan.md) | - |
-| [repeat_key](attributes/repeat_key.md) | - |
-| [sudah_dibaca](attributes/sudah_dibaca.md) | - |
-| [url](attributes/url.md) | - |
+| [dibaca_pada](attributes/dibaca_pada.md) | Waktu saat notifikasi dibaca oleh penerima, atau bernilai null jika belum dibaca. |
+| [dibuat_pada](attributes/dibuat_pada.md) | Waktu pembuatan notifikasi yang diisi otomatis saat baris pertama kali disimpan. |
+| [judul](attributes/judul.md) | Judul notifikasi sepanjang maksimal 255 karakter. |
+| [penerima](attributes/penerima.md) | Relasi ForeignKey ke user penerima notifikasi dengan penghapusan cascade. |
+| [pesan](attributes/pesan.md) | Isi pesan notifikasi berupa teks panjang yang boleh dikosongkan. |
+| [repeat_key](attributes/repeat_key.md) | Identitas pengirim notifikasi sepanjang maksimal 100 karakter untuk mengenali pengulangan kabar yang sama. |
+| [sudah_dibaca](attributes/sudah_dibaca.md) | Properti boolean yang bernilai True apabila kolom dibaca_pada tidak null. |
+| [url](attributes/url.md) | Path URL halaman tujuan saat notifikasi diklik sepanjang maksimal 255 karakter, atau kosong jika tidak bertautan. |
 
 ## Methods
 
@@ -42,4 +42,4 @@ kolom itu, tidak disimpan.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Mengatur pengurutan default berdasarkan dibuat_pada dan id menurun serta dua indeks komposit untuk query penerima dan waktu baca. |

@@ -1,5 +1,7 @@
 # form_class
 
+Menentukan form kelas BodRequestCreateForm untuk pembuatan permintaan BoD.
+
 ## Definition
 
 - **Type:** Attribute

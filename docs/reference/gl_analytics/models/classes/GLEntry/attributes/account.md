@@ -1,5 +1,7 @@
 # account
 
+CharField nama akun buku besar pada baris entri GL.
+
 ## Definition
 
 - **Type:** Attribute

@@ -21,10 +21,10 @@ no code beside it, so it is the identity: unique ignoring case.
 
 | Attribute | Description |
 | :--- | :--- |
-| [name](attributes/name.md) | - |
+| [name](attributes/name.md) | Nama badan klasifikasi kapal. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` dengan `UniqueConstraint` case-insensitive pada kolom `name`. |

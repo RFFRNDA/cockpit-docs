@@ -1,5 +1,7 @@
 # wbs
 
+CharField opsional kode atau nama WBS pada baris entri GL.
+
 ## Definition
 
 - **Type:** Attribute

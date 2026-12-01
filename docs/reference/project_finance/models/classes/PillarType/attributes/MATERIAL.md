@@ -1,5 +1,7 @@
 # MATERIAL
 
+Pilihan pilar biaya `'MATERIAL'` dengan label `'Material'`.
+
 ## Definition
 
 - **Type:** Attribute

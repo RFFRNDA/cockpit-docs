@@ -33,12 +33,12 @@ Entries that existed before this table were all given one (migration 0033), type
 
 | Attribute | Description |
 | :--- | :--- |
-| [entry](attributes/entry.md) | - |
-| [occurrence](attributes/occurrence.md) | - |
-| [row_key](attributes/row_key.md) | - |
+| [entry](attributes/entry.md) | OneToOneField (`CASCADE`) ke `CashFlowEntry` yang dibuat dari baris berkas impor ini. |
+| [occurrence](attributes/occurrence.md) | PositiveIntegerField nomor urut kemunculan baris identik di dalam satu berkas impor. |
+| [row_key](attributes/row_key.md) | CharField kunci hash kolom baris berkas impor untuk mencegah impor duplikat. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint pada pasangan `row_key` dan `occurrence`. |

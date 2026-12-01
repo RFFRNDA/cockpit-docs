@@ -1,5 +1,7 @@
 # at
 
+Timestamp saat kejadian pada proposal dicatat.
+
 ## Definition
 
 - **Type:** Attribute

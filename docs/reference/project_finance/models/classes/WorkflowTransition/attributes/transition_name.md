@@ -1,5 +1,7 @@
 # transition_name
 
+CharField opsional nama label transisi.
+
 ## Definition
 
 - **Type:** Attribute

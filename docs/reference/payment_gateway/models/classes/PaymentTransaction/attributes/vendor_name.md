@@ -1,5 +1,7 @@
 # vendor_name
 
+Nama vendor yang terlibat dalam transaksi apabila ada.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # AlertQuerySet
 
+QuerySet khusus `Alert` untuk menganotasi `status` terkini berdasarkan `AlertEvent` paling akhir.
+
 ## Definition
 
 - **Type:** Class

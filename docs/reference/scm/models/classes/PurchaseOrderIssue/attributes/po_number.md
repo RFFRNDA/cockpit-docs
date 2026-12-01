@@ -1,5 +1,7 @@
 # po_number
 
+Nomor unik Purchase Order sebagai referensi transaksi.
+
 ## Definition
 
 - **Type:** Attribute

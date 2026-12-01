@@ -1,5 +1,7 @@
 # benford_dashboard
 
+Mengembalikan hasil perhitungan `benford_analysis` untuk tampilan dashboard Benford.
+
 ## Definition
 
 - **Type:** Method

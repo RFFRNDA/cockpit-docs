@@ -1,5 +1,7 @@
 # risk_level
 
+Tingkat risiko campaign berdasarkan `RISK_LEVELS` dengan nilai bawaan 'MEDIUM'.
+
 ## Definition
 
 - **Type:** Attribute

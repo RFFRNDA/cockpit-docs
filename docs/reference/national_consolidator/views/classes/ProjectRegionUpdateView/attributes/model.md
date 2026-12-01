@@ -1,5 +1,7 @@
 # model
 
+Model NationalConsolidatedProject yang diperbarui oleh view ini.
+
 ## Definition
 
 - **Type:** Attribute

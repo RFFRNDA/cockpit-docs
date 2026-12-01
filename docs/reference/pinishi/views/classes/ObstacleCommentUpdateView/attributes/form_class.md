@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form komentar isu (`ObstacleCommentForm`).
+
 ## Definition
 
 - **Type:** Attribute

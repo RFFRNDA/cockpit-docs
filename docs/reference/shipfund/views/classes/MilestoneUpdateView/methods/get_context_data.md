@@ -1,5 +1,7 @@
 # get_context_data
 
+Menyertakan objek campaign dan view ke dalam konteks template penyuntingan milestone.
+
 ## Definition
 
 - **Type:** Method

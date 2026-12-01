@@ -1,5 +1,7 @@
 # nominal
 
+Nominal dana dalam rupiah yang ditempatkan oleh investor.
+
 ## Definition
 
 - **Type:** Attribute

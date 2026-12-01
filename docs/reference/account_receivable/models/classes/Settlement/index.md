@@ -22,18 +22,18 @@ remaining `balance - sum(amount)` on an invoice and on a credit note alike, as E
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [counterpart_date](attributes/counterpart_date.md) | - |
-| [counterpart_number](attributes/counterpart_number.md) | - |
-| [date](attributes/date.md) | - |
-| [kind](attributes/kind.md) | - |
-| [line](attributes/line.md) | - |
-| [objects](attributes/objects.md) | - |
-| [reconcile_id](attributes/reconcile_id.md) | - |
+| [amount](attributes/amount.md) | DecimalField nilai penyelesaian dalam IDR yang bertanda sesuai sisi baris piutang. |
+| [counterpart_date](attributes/counterpart_date.md) | DateField opsional tanggal dokumen lawan yang merekonsiliasi baris piutang. |
+| [counterpart_number](attributes/counterpart_number.md) | CharField opsional nomor dokumen lawan pada rekonsiliasi. |
+| [date](attributes/date.md) | DateField tanggal terbaru dari kedua baris yang menjadi tanggal berlakunya penyelesaian. |
+| [kind](attributes/kind.md) | CharField pilihan `Settlement.Kind` untuk jenis sumber penyelesaian atau pelunasan. |
+| [line](attributes/line.md) | ForeignKey (`CASCADE`) ke `ReceivableLine` yang terkena rekonsiliasi ini. |
+| [objects](attributes/objects.md) | Manager default `Settlement` berbasis `GuardedQuerySet`. |
+| [reconcile_id](attributes/reconcile_id.md) | IntegerField opsional ID rekonsiliasi parsial di ERP (null bila pelunasan tanpa padanan). |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Kind` | - |
-| `Meta` | - |
+| `Kind` | Kelas `TextChoices` jenis transaksi penyelesaian piutang (`PAYMENT`, `BANK`, `CREDIT_NOTE`, `INVOICE`, `EXCHANGE`, `OTHER`, `UNMATCHED`). |
+| `Meta` | Konfigurasi urutan berdasarkan `date` dan `reconcile_id` serta unique constraint pada pasangan `reconcile_id` dan `line`. |

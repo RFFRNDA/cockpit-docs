@@ -1,5 +1,7 @@
 # message
 
+Isi teks pesan obrolan diskusi proyek.
+
 ## Definition
 
 - **Type:** Attribute

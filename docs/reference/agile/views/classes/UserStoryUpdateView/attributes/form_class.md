@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form UserStoryForm yang digunakan untuk menyunting story.
+
 ## Definition
 
 - **Type:** Attribute

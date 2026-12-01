@@ -1,5 +1,7 @@
 # date
 
+DateField tanggal mulai berlakunya catatan batas fasilitas ini.
+
 ## Definition
 
 - **Type:** Attribute

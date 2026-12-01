@@ -1,5 +1,7 @@
 # draft
 
+Instance `PaymentBatch` draft yang menerima nomor pembayaran belum posted, atau None bila tidak ada.
+
 ## Definition
 
 - **Type:** Attribute

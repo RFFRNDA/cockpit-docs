@@ -1,5 +1,7 @@
 # label
 
+TextField opsional uraian atau teks voucher baris entri GL.
+
 ## Definition
 
 - **Type:** Attribute

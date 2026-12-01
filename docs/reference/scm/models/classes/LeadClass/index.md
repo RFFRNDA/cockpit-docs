@@ -22,6 +22,6 @@ up to 351 days, equipment up to 591, propulsion and weapons beyond.
 
 | Attribute | Description |
 | :--- | :--- |
-| [BULK](attributes/BULK.md) | - |
-| [EQUIPMENT](attributes/EQUIPMENT.md) | - |
-| [MAJOR](attributes/MAJOR.md) | - |
+| [BULK](attributes/BULK.md) | Nilai pilihan `LeadClass` untuk material curah dan outfitting. |
+| [EQUIPMENT](attributes/EQUIPMENT.md) | Nilai pilihan `LeadClass` untuk material kategori peralatan. |
+| [MAJOR](attributes/MAJOR.md) | Nilai pilihan `LeadClass` untuk propulsi dan senjata. |

@@ -16,5 +16,5 @@ class StageGroup(stage: ProcurementStage, pairs: list)
 | Attribute | Description |
 | :--- | :--- |
 | [late](attributes/late.md) | Past the PO deadline while short, or past the day of need once ordered in full (`MaterialNeed.overdue`). |
-| [pairs](attributes/pairs.md) | - |
-| [stage](attributes/stage.md) | - |
+| [pairs](attributes/pairs.md) | Daftar pasangan `(AccountRow, MaterialNeed)` yang berada pada tahapan pengadaan ini. |
+| [stage](attributes/stage.md) | Tahapan pengadaan (`ProcurementStage`) yang diwakili oleh grup ini. |

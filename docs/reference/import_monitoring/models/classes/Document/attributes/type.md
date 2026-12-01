@@ -1,5 +1,7 @@
 # type
 
+Jenis dokumen impor seperti Commercial Invoice.
+
 ## Definition
 
 - **Type:** Attribute

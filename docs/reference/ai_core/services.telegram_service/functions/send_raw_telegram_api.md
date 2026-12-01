@@ -1,5 +1,7 @@
 # send_raw_telegram_api
 
+Memanggil endpoint Telegram Bot API secara langsung via HTTP POST dengan melewati eksekusi saat pengujian atau ketika token belum dikonfigurasi.
+
 ## Definition
 
 - **Type:** Function

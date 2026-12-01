@@ -1,5 +1,7 @@
 # ceo_comment_create
 
+View untuk membuat CeoComment baru pada StrategicDirection tertentu dan mengarahkan kembali ke dashboard.
+
 ## Definition
 
 - **Type:** Function

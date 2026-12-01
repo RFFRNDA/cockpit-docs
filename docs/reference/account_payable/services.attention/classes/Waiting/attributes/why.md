@@ -1,5 +1,7 @@
 # why
 
+Kalimat alasan mengapa item ini masuk dalam daftar Needs attention.
+
 ## Definition
 
 - **Type:** Attribute

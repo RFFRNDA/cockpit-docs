@@ -1,5 +1,7 @@
 # send_custom_telegram_message
 
+Mengirim pesan HTML kustom ke chat_id tertentu melalui send_raw_telegram_api dengan metode sendMessage.
+
 ## Definition
 
 - **Type:** Function

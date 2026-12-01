@@ -1,5 +1,7 @@
 # SOURCE_CHOICES
 
+Daftar pasangan pilihan `(kode, label)` untuk field `source`.
+
 ## Definition
 
 - **Type:** Attribute

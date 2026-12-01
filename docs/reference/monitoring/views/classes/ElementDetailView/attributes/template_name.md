@@ -1,5 +1,7 @@
 # template_name
 
+Template halaman detail elemen ('monitoring/element_detail.html').
+
 ## Definition
 
 - **Type:** Attribute

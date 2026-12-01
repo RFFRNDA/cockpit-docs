@@ -1,5 +1,7 @@
 # creator
 
+CharField nama pembuat catatan BOD.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # judul
 
+Judul penawaran campaign pendanaan.
+
 ## Definition
 
 - **Type:** Attribute

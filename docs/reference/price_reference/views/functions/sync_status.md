@@ -1,5 +1,7 @@
 # sync_status
 
+Endpoint GET JSON yang membaca status proses sinkronisasi ERP melalui `integration.erp_run.status_view`.
+
 ## Definition
 
 - **Type:** Function

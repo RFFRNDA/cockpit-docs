@@ -1,5 +1,7 @@
 # invoice
 
+ForeignKey (`DO_NOTHING`, `db_constraint=False`) ke `Invoice` melalui `move_id` ERP.
+
 ## Definition
 
 - **Type:** Attribute

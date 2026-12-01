@@ -1,5 +1,7 @@
 # planned_value
 
+DecimalField nilai rencana (PV) kumulatif hingga `snapshot_date`.
+
 ## Definition
 
 - **Type:** Attribute

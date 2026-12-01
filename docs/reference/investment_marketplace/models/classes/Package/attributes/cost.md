@@ -1,5 +1,7 @@
 # cost
 
+Estimasi nilai biaya komponen atau paket pekerjaan pada campaign.
+
 ## Definition
 
 - **Type:** Attribute

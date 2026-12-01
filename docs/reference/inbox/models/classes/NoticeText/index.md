@@ -23,6 +23,6 @@ whatever it could not fill in.
 
 | Attribute | Description |
 | :--- | :--- |
-| [body](attributes/body.md) | - |
-| [key](attributes/key.md) | - |
-| [title](attributes/title.md) | - |
+| [body](attributes/body.md) | Teks isi notifikasi pengganti yang ditulis admin, atau string kosong bila memakai teks bawaan kode. |
+| [key](attributes/key.md) | Kunci unik identifikasi notifikasi sepanjang maksimal 100 karakter sesuai deklarasi pengirim. |
+| [title](attributes/title.md) | Teks judul notifikasi pengganti yang ditulis admin, atau string kosong bila memakai judul bawaan kode. |

@@ -1,5 +1,7 @@
 # model
 
+Model Django target yang disunting oleh `CashFlowEntryUpdateView` (`CashFlowEntry`).
+
 ## Definition
 
 - **Type:** Attribute

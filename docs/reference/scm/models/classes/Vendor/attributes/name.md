@@ -1,5 +1,7 @@
 # name
 
+Nama perusahaan pemasok atau vendor.
+
 ## Definition
 
 - **Type:** Attribute

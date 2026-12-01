@@ -1,5 +1,7 @@
 # check_entries_exist
 
+Helper untuk memeriksa apakah tabel `GLEntry` telah berisi minimal satu baris data.
+
 ## Definition
 
 - **Type:** Function

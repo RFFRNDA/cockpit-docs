@@ -1,5 +1,7 @@
 # fields
 
+Daftar field model yang ditampilkan pada form yaitu progress_increment dan notes.
+
 ## Definition
 
 - **Type:** Attribute

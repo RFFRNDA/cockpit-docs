@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form Django yang digunakan untuk pembaruan profil investor, yaitu `InvestorEditForm`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # write
 
+Tuple berisi ID baris yang akan ditulis atau diperbarui keputusannya.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # document
 
+Relasi ForeignKey ke InvestmentDocument yang ditinjau.
+
 ## Definition
 
 - **Type:** Attribute

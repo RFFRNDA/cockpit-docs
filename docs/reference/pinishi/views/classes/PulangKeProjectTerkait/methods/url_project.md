@@ -1,5 +1,7 @@
 # url_project
 
+Membentuk URL dashboard proyek dengan query `?tab=` aktif atau fallback ke `pinishi:dashboard` bila `project_id` kosong.
+
 ## Definition
 
 - **Type:** Method

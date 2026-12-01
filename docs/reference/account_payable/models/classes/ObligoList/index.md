@@ -22,4 +22,4 @@ the bank disbursed; whether a line is right or leaves one of those empty is read
 
 | Attribute | Description |
 | :--- | :--- |
-| [KIND](attributes/KIND.md) | - |
+| [KIND](attributes/KIND.md) | Konstanta label jenis daftar (`'Obligo'`) untuk tampilan `__str__` pada `ObligoList`. |

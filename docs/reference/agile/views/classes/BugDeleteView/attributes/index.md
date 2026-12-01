@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [model](model.md) | - | - |
+| [model](model.md) | - | Model Bug yang dihapus oleh view ini. |

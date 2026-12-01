@@ -1,5 +1,7 @@
 # rekening
 
+Relasi ForeignKey ke HoldingAccount tempat baris mutasi ledger dibukukan.
+
 ## Definition
 
 - **Type:** Attribute

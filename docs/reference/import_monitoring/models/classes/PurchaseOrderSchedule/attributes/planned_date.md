@@ -1,5 +1,7 @@
 # planned_date
 
+Tanggal target penyelesaian tahap workflow PO.
+
 ## Definition
 
 - **Type:** Attribute

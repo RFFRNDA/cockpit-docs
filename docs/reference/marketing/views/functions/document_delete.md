@@ -1,5 +1,7 @@
 # document_delete
 
+Menghapus satu RelatedDocument via POST dan mengembalikan respons pulang ke halaman dokumen atau tab dashboard asal.
+
 ## Definition
 
 - **Type:** Function

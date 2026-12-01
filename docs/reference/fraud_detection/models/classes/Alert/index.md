@@ -16,19 +16,19 @@ class Alert
 
 | Attribute | Description |
 | :--- | :--- |
-| [currency](attributes/currency.md) | - |
-| [detected_at](attributes/detected_at.md) | - |
-| [exposure](attributes/exposure.md) | - |
-| [fingerprint](attributes/fingerprint.md) | - |
-| [last_seen_at](attributes/last_seen_at.md) | - |
-| [objects](attributes/objects.md) | - |
-| [risk_score](attributes/risk_score.md) | - |
+| [currency](attributes/currency.md) | CharField opsional kode mata uang untuk nilai `exposure`. |
+| [detected_at](attributes/detected_at.md) | DateTimeField (`auto_now_add=True`) waktu pertama kali alert dideteksi. |
+| [exposure](attributes/exposure.md) | DecimalField opsional nilai transaksi yang berpotensi terdampak pada temuan aturan. |
+| [fingerprint](attributes/fingerprint.md) | CharField hash kunci alami objek temuan agar pemindaian ulang mengenali alert yang sama. |
+| [last_seen_at](attributes/last_seen_at.md) | DateTimeField waktu pemindaian terakhir yang masih mencocokkan alert ini. |
+| [objects](attributes/objects.md) | Manager default `Alert` berbasis `AlertQuerySet`. |
+| [risk_score](attributes/risk_score.md) | PositiveSmallIntegerField opsional skor prioritas antrean 0 sampai 100 yang diperbarui saat pemindaian dan keputusan. |
 | [rule](attributes/rule.md) | The catalog entry this alert was raised by; None for a rule since removed. |
-| [rule_key](attributes/rule_key.md) | - |
-| [rule_version](attributes/rule_version.md) | - |
-| [severity](attributes/severity.md) | - |
+| [rule_key](attributes/rule_key.md) | CharField kunci aturan deteksi yang membangkitkan alert ini. |
+| [rule_version](attributes/rule_version.md) | CharField versi aturan deteksi saat alert ini dibuat. |
+| [severity](attributes/severity.md) | CharField pilihan `Severity` yang menyatakan tingkat keparahan risiko alert. |
 | [status_label](attributes/status_label.md) | Label of `status`, which only `with_status()` annotates. |
-| [summary](attributes/summary.md) | - |
+| [summary](attributes/summary.md) | TextField ringkasan kalimat temuan yang ditampilkan kepada peninjau. |
 
 ## Methods
 
@@ -41,4 +41,4 @@ class Alert
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint per kombinasi `rule_key`, `rule_version`, dan `fingerprint` serta index pada `-detected_at`. |

@@ -1,5 +1,7 @@
 # SprintCreateView
 
+CreateView untuk menambahkan Sprint baru menggunakan SprintCreateForm.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class SprintCreateView
 
 | Attribute | Description |
 | :--- | :--- |
-| [form_class](attributes/form_class.md) | - |
-| [model](attributes/model.md) | - |
+| [form_class](attributes/form_class.md) | Kelas form SprintCreateForm yang mengecualikan field status saat pembuatan. |
+| [model](attributes/model.md) | Model Sprint yang dibuat oleh view ini. |

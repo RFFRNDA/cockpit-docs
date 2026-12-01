@@ -24,20 +24,20 @@ every reading.
 
 | Attribute | Description |
 | :--- | :--- |
-| [cost_progress](attributes/cost_progress.md) | - |
-| [label](attributes/label.md) | - |
-| [period](attributes/period.md) | - |
-| [project](attributes/project.md) | - |
-| [work_progress](attributes/work_progress.md) | - |
+| [cost_progress](attributes/cost_progress.md) | Nilai progres rencana biaya dalam persen. |
+| [label](attributes/label.md) | Properti yang memformat `period` menjadi label bulan dan tahun singkat (mis. 'Mei 2026'), atau '-' jika kosong. |
+| [period](attributes/period.md) | Tanggal hari pertama bulan untuk titik periode S-curve. |
+| [project](attributes/project.md) | FK opsional ke `Project` pemilik data S-curve. |
+| [work_progress](attributes/work_progress.md) | Nilai progres rencana pekerjaan dalam persen. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [save](methods/save.md) | - |
+| [save](methods/save.md) | Menormalkan tanggal `period` ke hari ke-1 di bulan yang sama sebelum menyimpan baris. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang mengurutkan data S-curve menurut `period` serta membatasi keunikan `(project, period)` dan tanggal pada hari pertama bulan. |

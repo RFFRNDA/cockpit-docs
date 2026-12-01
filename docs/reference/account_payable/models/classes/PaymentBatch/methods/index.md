@@ -45,7 +45,7 @@
 | [prime_opening_balances](prime_opening_balances.md) | Read what the drafts among `batches` take for today once, so a list costs a few queries and not a few per draft. The caller prefetches `balance_pins`. With two drafts nothing is taken, so nothing is read for them. |
 | [prime_week_ordinals](prime_week_ordinals.md) | Work out `week_ordinal` of every submitted batch in `batches` with no query. |
 | [record](record.md) | A recorded batch of `installments`, made by `by`, who proposes payments (Treasury); returns it. |
-| [refresh_from_db](refresh_from_db.md) | - |
+| [refresh_from_db](refresh_from_db.md) | Memuat ulang field `PaymentBatch` dari database sekaligus menghapus cache internal pembacaan saldo pembukaan. |
 | [remove_line](remove_line.md) | Take one line out of the draft. The installment stays, free to reuse. |
 | [remove_lines](remove_lines.md) | Take lines out of the proposal under one lock, while it is at one of `stages`. The installments stay, free to reuse. |
 | [return_to_draft](return_to_draft.md) | Unlock a proposal under review, so Treasury may change its lines again. Any `SUBMIT` holder may, a stand-in included. |

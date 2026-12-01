@@ -23,15 +23,15 @@ not move with the rate table (`idr`).
 
 | Attribute | Description |
 | :--- | :--- |
-| [balance](attributes/balance.md) | - |
-| [batch](attributes/batch.md) | - |
+| [balance](attributes/balance.md) | Relasi foreign key ke `finance.OpeningBalance` yang disematkan ke proposal. |
+| [batch](attributes/batch.md) | Relasi foreign key ke `PaymentBatch` yang bersandar pada saldo ini. |
 | [idr](attributes/idr.md) | The balance in IDR at the pinned rate; None when the currency had no rate. |
-| [objects](attributes/objects.md) | - |
-| [OWNER](attributes/OWNER.md) | - |
-| [rate](attributes/rate.md) | - |
+| [objects](attributes/objects.md) | Manager kustom `PaymentBatchBalanceManager`. |
+| [OWNER](attributes/OWNER.md) | Konstanta penanda tipe pemilik (`'batch'`) yang dipakai layar saldo kas untuk merujuk proposal pembayaran. |
+| [rate](attributes/rate.md) | Nilai kurs IDR per unit mata uang saldo saat dipin (`1` untuk IDR, atau null jika kurs tidak ditemukan). |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `PaymentBatchBalance` dengan constraint keunikan pasangan `batch` dan `balance`. |

@@ -1,5 +1,7 @@
 # code
 
+CharField kode unik center dalam bentuk kanonik huruf kecil.
+
 ## Definition
 
 - **Type:** Attribute

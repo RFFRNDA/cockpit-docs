@@ -24,14 +24,14 @@ Not registered in the admin: it is one person's browsing record, read only by th
 
 | Attribute | Description |
 | :--- | :--- |
-| [count](attributes/count.md) | - |
-| [day](attributes/day.md) | - |
-| [path](attributes/path.md) | - |
-| [title](attributes/title.md) | - |
-| [user](attributes/user.md) | - |
+| [count](attributes/count.md) | Jumlah kunjungan pengguna pada halaman (path) tersebut di tanggal (day) yang bersangkutan. |
+| [day](attributes/day.md) | Tanggal terjadinya kunjungan halaman untuk pencatatan agregat harian. |
+| [path](attributes/path.md) | Path URL halaman yang dikunjungi pengguna tanpa menyertakan query string. |
+| [title](attributes/title.md) | Label judul halaman dari kunjungan terakhir untuk keperluan tampilan. |
+| [user](attributes/user.md) | Relasi ForeignKey ke pengguna yang melakukan kunjungan halaman. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model PageVisit berupa unique constraint (user, path, day) dan indeks (user, day). |

@@ -1,5 +1,7 @@
 # partner
 
+CharField opsional nama mitra atau vendor pada baris entri GL.
+
 ## Definition
 
 - **Type:** Attribute

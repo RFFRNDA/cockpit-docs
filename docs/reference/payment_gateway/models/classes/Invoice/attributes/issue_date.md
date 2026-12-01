@@ -1,5 +1,7 @@
 # issue_date
 
+Tanggal penerbitan invoice.
+
 ## Definition
 
 - **Type:** Attribute

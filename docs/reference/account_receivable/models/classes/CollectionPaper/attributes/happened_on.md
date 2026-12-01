@@ -1,5 +1,7 @@
 # happened_on
 
+DateField tanggal berkas penagihan mencapai tahapan tersebut.
+
 ## Definition
 
 - **Type:** Attribute

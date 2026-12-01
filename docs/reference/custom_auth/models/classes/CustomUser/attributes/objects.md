@@ -1,5 +1,7 @@
 # objects
 
+Manager default CustomUser yang menggunakan CustomUserManager.
+
 ## Definition
 
 - **Type:** Attribute

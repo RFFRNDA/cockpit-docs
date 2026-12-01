@@ -1,5 +1,7 @@
 # eac
 
+Total batas bawah EAC seluruh baris IPP beranggaran dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

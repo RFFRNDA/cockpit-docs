@@ -1,5 +1,7 @@
 # in_batch
 
+Persentase bulat nilai AP yang berada di proposal pembayaran terbuka atau disetujui namun belum dibayar.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # objects
 
+Manager default `Invoice` berbasis `InvoiceQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

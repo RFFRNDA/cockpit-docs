@@ -1,5 +1,7 @@
 # action
 
+Teks langkah tindakan yang dianjurkan untuk menyelesaikan baris perhatian ini.
+
 ## Definition
 
 - **Type:** Attribute

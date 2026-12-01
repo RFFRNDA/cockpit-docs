@@ -1,5 +1,7 @@
 # found
 
+Penanda boolean apakah nomor BTD baris ditemukan pada Check No minimal satu `ErpPayment`.
+
 ## Definition
 
 - **Type:** Attribute

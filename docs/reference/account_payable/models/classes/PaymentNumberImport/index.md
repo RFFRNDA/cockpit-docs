@@ -24,23 +24,23 @@ row keeps the number of the proposal it went to even when that proposal was disc
 
 | Attribute | Description |
 | :--- | :--- |
-| [at](attributes/at.md) | - |
-| [by](attributes/by.md) | - |
-| [FILE](attributes/FILE.md) | - |
-| [objects](attributes/objects.md) | - |
-| [PASTE](attributes/PASTE.md) | - |
-| [refused](attributes/refused.md) | - |
-| [source](attributes/source.md) | - |
-| [SOURCE_CHOICES](attributes/SOURCE_CHOICES.md) | - |
+| [at](attributes/at.md) | Timestamp saat impor daftar nomor pembayaran dicatat. |
+| [by](attributes/by.md) | Relasi foreign key ke pengguna yang mengirim daftar nomor pembayaran. |
+| [FILE](attributes/FILE.md) | Konstanta kode sumber `'file'` untuk impor dari unggahan file `.xlsx`. |
+| [objects](attributes/objects.md) | Manager bawaan `PaymentNumberImport` yang menggunakan `PaymentNumberImportQuerySet`. |
+| [PASTE](attributes/PASTE.md) | Konstanta kode sumber `'paste'` untuk impor dari teks tempelan. |
+| [refused](attributes/refused.md) | Kode penolakan ketika seluruh daftar gagal diimpor, atau string kosong jika daftar diproses. |
+| [source](attributes/source.md) | Kode sumber masukan daftar (`PASTE` atau `FILE`). |
+| [SOURCE_CHOICES](attributes/SOURCE_CHOICES.md) | Daftar pasangan pilihan `(kode, label)` untuk field `source`. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [save](methods/save.md) | - |
+| [save](methods/save.md) | Menyimpan log impor baru dan menolak pembaruan log yang sudah ada agar bersifat append-only. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `PaymentNumberImport` yang mengurutkan riwayat dari yang paling baru (`-at`, `-pk`). |

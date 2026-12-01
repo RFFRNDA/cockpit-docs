@@ -1,5 +1,7 @@
 # entry_detail
 
+View GET untuk menampilkan halaman detail satu baris `GLEntry` atau halaman empty state jika ledger kosong.
+
 ## Definition
 
 - **Type:** Function

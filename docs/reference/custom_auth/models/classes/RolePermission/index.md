@@ -23,11 +23,11 @@ menyimpannya bukan yang memberikannya kepada seseorang.
 
 | Attribute | Description |
 | :--- | :--- |
-| [audit_prefetch](attributes/audit_prefetch.md) | - |
-| [role](attributes/role.md) | - |
+| [audit_prefetch](attributes/audit_prefetch.md) | Tuple relasi ('role',) yang di-prefetch sebelum penghapusan cascade agar __str__ tetap terbaca saat pencatatan audit. |
+| [role](attributes/role.md) | Relasi ForeignKey ke Role pemilik baris kebijakan izin ini. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model RolePermission berupa pengurutan (app, scope, action) dan constraint agar app tidak mengandung titik. |

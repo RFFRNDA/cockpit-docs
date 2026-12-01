@@ -1,5 +1,7 @@
 # source_label
 
+Properti label asal sumber observasi berdasarkan `SOURCE_LABELS`.
+
 ## Definition
 
 - **Type:** Attribute

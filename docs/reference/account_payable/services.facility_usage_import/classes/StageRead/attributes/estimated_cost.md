@@ -1,5 +1,7 @@
 # estimated_cost
 
+Nominal estimasi biaya UPAS dari kolom `Estimasi Biaya UPAS`.
+
 ## Definition
 
 - **Type:** Attribute

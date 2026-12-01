@@ -1,5 +1,7 @@
 # remember_board
 
+Menyimpan key papan Kanban yang sedang dipilih ke dalam sesi pengguna.
+
 ## Definition
 
 - **Type:** Function

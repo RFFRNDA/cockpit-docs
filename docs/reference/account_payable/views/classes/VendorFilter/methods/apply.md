@@ -1,5 +1,7 @@
 # apply
 
+Menyaring queryset `APEntry` ke satu `vendor_id` UUID yang valid, atau mengembalikan queryset kosong jika ID tidak valid.
+
 ## Definition
 
 - **Type:** Method

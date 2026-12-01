@@ -1,5 +1,7 @@
 # total
 
+Penanda boolean apakah kolom ini berfungsi sebagai kolom total tahunan.
+
 ## Definition
 
 - **Type:** Attribute

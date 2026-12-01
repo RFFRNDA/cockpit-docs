@@ -1,5 +1,7 @@
 # switched_idr
 
+DecimalField nilai pergeseran anggaran (`switched`) baris IPP pada versi aktif dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

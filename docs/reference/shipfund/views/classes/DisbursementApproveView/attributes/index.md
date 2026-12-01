@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [izin](izin.md) | - | - |
+| [izin](izin.md) | - | Tuple scope izin kemampuan.DISBURSEMENT_APPROVE yang membatasi persetujuan pencairan. |

@@ -1,5 +1,7 @@
 # department
 
+Keterangan deskriptif departemen asal pengguna pada struktur organisasi.
+
 ## Definition
 
 - **Type:** Attribute

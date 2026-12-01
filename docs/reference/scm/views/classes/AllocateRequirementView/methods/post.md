@@ -1,5 +1,7 @@
 # post
 
+Membaca payload JSON proyek, komponen, dan kuantitas lalu membuat baris `SCMProjectRequirement` baru.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `ErpPayment` yang menggunakan `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

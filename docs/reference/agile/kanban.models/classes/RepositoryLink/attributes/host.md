@@ -1,5 +1,7 @@
 # host
 
+URL dasar host GitLab repositori.
+
 ## Definition
 
 - **Type:** Attribute

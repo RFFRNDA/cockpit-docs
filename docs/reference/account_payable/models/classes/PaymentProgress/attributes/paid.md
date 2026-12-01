@@ -1,5 +1,7 @@
 # paid
 
+Persentase bulat nilai AP yang sudah dibayar.
+
 ## Definition
 
 - **Type:** Attribute

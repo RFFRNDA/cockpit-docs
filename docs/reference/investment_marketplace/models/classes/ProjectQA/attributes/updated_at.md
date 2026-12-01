@@ -1,5 +1,7 @@
 # updated_at
 
+Timestamp waktu pembaruan terakhir entri tanya jawab secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

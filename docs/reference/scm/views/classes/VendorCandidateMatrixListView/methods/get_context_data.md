@@ -1,5 +1,7 @@
 # get_context_data
 
+Menerapkan filter pencarian, kategori, mata uang, band lead time, dan paginasi pada `VendorCandidateMatrix` beserta data pendukungnya.
+
 ## Definition
 
 - **Type:** Method

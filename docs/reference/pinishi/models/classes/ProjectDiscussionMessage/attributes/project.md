@@ -1,5 +1,7 @@
 # project
 
+FK ke `Project` pemilik utas diskusi.
+
 ## Definition
 
 - **Type:** Attribute

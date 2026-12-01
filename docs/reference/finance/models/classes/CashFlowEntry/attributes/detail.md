@@ -1,5 +1,7 @@
 # detail
 
+CharField uraian utama atau pihak lawan transaksi pada entri arus kas.
+
 ## Definition
 
 - **Type:** Attribute

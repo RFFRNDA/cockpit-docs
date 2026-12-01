@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp otomatis saat baris laporan AI dibuat.
+
 ## Definition
 
 - **Type:** Attribute

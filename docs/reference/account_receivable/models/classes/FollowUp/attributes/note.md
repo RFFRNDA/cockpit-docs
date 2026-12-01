@@ -1,5 +1,7 @@
 # note
 
+TextField catatan rincian komunikasi penagihan atau keterangan internal.
+
 ## Definition
 
 - **Type:** Attribute

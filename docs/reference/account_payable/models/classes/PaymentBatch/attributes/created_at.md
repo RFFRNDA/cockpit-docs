@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp pembuatan proposal pembayaran.
+
 ## Definition
 
 - **Type:** Attribute

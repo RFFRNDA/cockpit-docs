@@ -24,19 +24,19 @@ mengubah tabel ini.
 
 | Attribute | Description |
 | :--- | :--- |
-| [app_label](attributes/app_label.md) | - |
-| [body](attributes/body.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [cursor](attributes/cursor.md) | - |
+| [app_label](attributes/app_label.md) | Label aplikasi asal agent yang menerbitkan insight. |
+| [body](attributes/body.md) | Muatan data JSON insight spesifik sesuai struktur masing-masing agent. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan insight di layanan Agent Monitoring. |
+| [cursor](attributes/cursor.md) | Nilai kursor unik dari feed handoff yang sekaligus menjadi identitas baris insight. |
 | [kesehatan](attributes/kesehatan.md) | Warna yang sudah diputuskan di seberang, kalau agent-nya mengirimnya. |
-| [model_name](attributes/model_name.md) | - |
-| [provider](attributes/provider.md) | - |
-| [pulled_at](attributes/pulled_at.md) | - |
-| [report_type](attributes/report_type.md) | - |
-| [summary](attributes/summary.md) | - |
-| [target](attributes/target.md) | - |
-| [TARGET_ALL](attributes/TARGET_ALL.md) | - |
-| [target_name](attributes/target_name.md) | - |
+| [model_name](attributes/model_name.md) | Nama model LLM yang digunakan oleh agent untuk menyusun insight. |
+| [provider](attributes/provider.md) | Nama penyedia layanan LLM yang menjalankan agent. |
+| [pulled_at](attributes/pulled_at.md) | Waktu saat baris insight disalin ke database Cockpit. |
+| [report_type](attributes/report_type.md) | Jenis laporan insight dengan nilai bawaan 'analysis'. |
+| [summary](attributes/summary.md) | Ringkasan teks utama dari insight agent. |
+| [target](attributes/target.md) | Pengenal target insight seperti kode proyek atau konstanta TARGET_ALL. |
+| [TARGET_ALL](attributes/TARGET_ALL.md) | Konstanta nilai target untuk agent yang menulis satu baris insight mencakup seluruh proyek atau gudang. |
+| [target_name](attributes/target_name.md) | Nama lengkap target insight yang diterima dari feed. |
 
 ## Methods
 
@@ -51,4 +51,4 @@ mengubah tabel ini.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata AgentInsight dengan urutan terbaru lebih dulu serta index pada (app_label, target, -created_at). |

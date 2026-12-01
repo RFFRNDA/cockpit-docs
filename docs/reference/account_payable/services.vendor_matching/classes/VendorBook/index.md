@@ -21,7 +21,7 @@ import and a sync decide a vendor the same way.
 
 | Attribute | Description |
 | :--- | :--- |
-| [before_merge](attributes/before_merge.md) | - |
+| [before_merge](attributes/before_merge.md) | Callback opsional yang dipanggil sebelum penggabungan dua vendor di database agar pemanggil dapat menulis perubahan tertunda lebih dahulu. |
 
 ## Methods
 

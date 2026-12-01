@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [logger](logger.md) | - | - |
+| [logger](logger.md) | - | Logger modul untuk mencatat kegagalan pemanggilan Telegram Bot API. |

@@ -21,16 +21,16 @@ nama rute), tapi tabelnya sendiri: yang itu kotak masuk vendor.
 
 | Attribute | Description |
 | :--- | :--- |
-| [body](attributes/body.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [event](attributes/event.md) | - |
-| [is_read](attributes/is_read.md) | - |
-| [recipient](attributes/recipient.md) | - |
-| [target_url](attributes/target_url.md) | - |
+| [body](attributes/body.md) | Isi teks pesan notifikasi Agile. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan notifikasi yang diisi otomatis. |
+| [event](attributes/event.md) | Jenis peristiwa pemicu notifikasi berdasarkan Notification.Event. |
+| [is_read](attributes/is_read.md) | Penanda boolean apakah notifikasi telah dibaca dengan bawaan False. |
+| [recipient](attributes/recipient.md) | Relasi ke pengguna penerima notifikasi. |
+| [target_url](attributes/target_url.md) | Snapshot path URL tujuan saat notifikasi dibuka. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Event` | - |
-| `Meta` | - |
+| `Event` | Pilihan jenis peristiwa notifikasi yaitu Assigned dan Help asked. |
+| `Meta` | Konfigurasi metadata model untuk pengurutan terbaru dan indeks pada recipient dan is_read. |

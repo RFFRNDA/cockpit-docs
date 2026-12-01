@@ -4,7 +4,7 @@
 | :--- | :--- |
 | [audit_text](audit_text.md) | `rows` as the audit log keeps them: source, amount, day and id of each, so the row can be found again. |
 | [by_day](by_day.md) | `{date: [rows, newest first]}` for the dates from `first` to `last`, both included. |
-| [clean](clean.md) | - |
+| [clean](clean.md) | Memvalidasi bahwa `expiry_date` tidak mendahului `date` dan melempar `ValidationError` jika melanggar. |
 | [idr_on](idr_on.md) | This amount in IDR at the rate of `day`; None when its currency has no rate at all. |
 | [on](on.md) | The balances written for `day`: the newest row of each position, or an empty list. |
 | [position_of](position_of.md) | What a later row replaces: the same source in the same currency. No source is a position of its own. |

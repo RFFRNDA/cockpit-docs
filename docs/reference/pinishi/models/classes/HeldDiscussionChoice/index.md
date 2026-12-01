@@ -21,14 +21,14 @@ their projects' order changes before they answer.
 
 | Attribute | Description |
 | :--- | :--- |
-| [held](attributes/held.md) | - |
-| [own](attributes/own.md) | - |
-| [position](attributes/position.md) | - |
-| [project](attributes/project.md) | - |
-| [reply_to](attributes/reply_to.md) | - |
+| [held](attributes/held.md) | FK ke pesan diskusi WhatsApp yang ditahan (`HeldDiscussionMessage`). |
+| [own](attributes/own.md) | Penanda boolean apakah proyek pilihan ini termasuk daftar proyek milik pengirim. |
+| [position](attributes/position.md) | Nomor urut pilihan proyek yang ditawarkan kepada pengirim pesan. |
+| [project](attributes/project.md) | FK ke `Project` yang ditawarkan pada posisi pilihan ini. |
+| [reply_to](attributes/reply_to.md) | FK opsional ke `ProjectDiscussionMessage` notifikasi yang sedang dibalas oleh pesan tertahan ini. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang mengurutkan pilihan menurut `position` dan mewajibkan keunikan pasangan `held` dan `position`. |

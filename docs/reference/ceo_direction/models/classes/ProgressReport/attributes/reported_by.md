@@ -1,5 +1,7 @@
 # reported_by
 
+Relasi ke pengguna yang melaporkan progres.
+
 ## Definition
 
 - **Type:** Attribute

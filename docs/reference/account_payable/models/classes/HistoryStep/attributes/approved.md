@@ -1,5 +1,7 @@
 # approved
 
+Jumlah baris yang disetujui dalam langkah jawaban pada riwayat.
+
 ## Definition
 
 - **Type:** Attribute

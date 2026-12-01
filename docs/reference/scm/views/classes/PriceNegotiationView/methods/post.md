@@ -1,5 +1,7 @@
 # post
 
+Menyimpan `PriceNegotiationForm` dan mengarahkan ke halaman `PriceDeal` bila disepakati atau kembali ke daftar bid.
+
 ## Definition
 
 - **Type:** Method

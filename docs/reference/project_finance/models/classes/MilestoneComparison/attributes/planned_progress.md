@@ -1,5 +1,7 @@
 # planned_progress
 
+Persentase progres rencana pada tanggal target (`float`).
+
 ## Definition
 
 - **Type:** Attribute

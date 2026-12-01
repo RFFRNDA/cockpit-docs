@@ -1,5 +1,7 @@
 # health_status
 
+Status kesehatan pelaksanaan berdasarkan pilihan HealthStatusChoices dengan bawaan On Track.
+
 ## Definition
 
 - **Type:** Attribute

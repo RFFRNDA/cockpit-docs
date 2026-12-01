@@ -16,5 +16,5 @@ class DiscardRefusal
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
-| [text](attributes/text.md) | - |
+| [code](attributes/code.md) | Kode identifikasi alasan penolakan pembuangan proposal. |
+| [text](attributes/text.md) | Kalimat penjelasan alasan mengapa pengguna tidak dapat membuang proposal. |

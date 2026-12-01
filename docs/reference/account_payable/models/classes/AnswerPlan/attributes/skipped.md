@@ -1,5 +1,7 @@
 # skipped
 
+Jumlah baris yang dilewati karena pembayarannya sudah dibayar atau dibatalkan di ERP.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # project
 
+Relasi opsional ke Project pemilik rencana pengadaan.
+
 ## Definition
 
 - **Type:** Attribute

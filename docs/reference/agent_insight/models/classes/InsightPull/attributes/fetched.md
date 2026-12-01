@@ -1,5 +1,7 @@
 # fetched
 
+Jumlah total baris insight yang diambil dari feed pada satu kali penarikan.
+
 ## Definition
 
 - **Type:** Attribute

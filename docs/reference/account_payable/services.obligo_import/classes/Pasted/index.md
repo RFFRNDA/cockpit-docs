@@ -16,6 +16,6 @@ class Pasted
 
 | Attribute | Description |
 | :--- | :--- |
-| [problems](attributes/problems.md) | - |
-| [rows](attributes/rows.md) | - |
-| [unread](attributes/unread.md) | - |
+| [problems](attributes/problems.md) | Daftar tuple `(nomor baris sheet, pesan masalah)` untuk baris yang gagal diparse. |
+| [rows](attributes/rows.md) | Daftar tuple `(nomor baris sheet, Line)` untuk baris Obligo yang valid. |
+| [unread](attributes/unread.md) | Kamus `{heading: jumlah sel terisi}` untuk kolom bertipe `unread` yang tidak disimpan. |

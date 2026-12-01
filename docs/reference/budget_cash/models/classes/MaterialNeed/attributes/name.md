@@ -1,5 +1,7 @@
 # name
 
+CharField nama material pada baris MTO.
+
 ## Definition
 
 - **Type:** Attribute

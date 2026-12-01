@@ -1,5 +1,7 @@
 # currency
 
+ForeignKey (`PROTECT`) ke `Currency` untuk mata uang fasilitas kredit.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # form_valid
 
+Mengisi atau mengosongkan completed_date sesuai status Completed sebelum menyimpan form.
+
 ## Definition
 
 - **Type:** Method

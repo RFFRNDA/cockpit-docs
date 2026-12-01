@@ -1,5 +1,7 @@
 # run
 
+Instance `PaymentNumberImport` log impor yang dibuat setelah daftar diproses.
+
 ## Definition
 
 - **Type:** Attribute

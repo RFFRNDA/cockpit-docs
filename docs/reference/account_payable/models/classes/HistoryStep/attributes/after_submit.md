@@ -1,5 +1,7 @@
 # after_submit
 
+Penanda boolean apakah langkah jawaban pada riwayat ini ditulis setelah proposal diajukan.
+
 ## Definition
 
 - **Type:** Attribute

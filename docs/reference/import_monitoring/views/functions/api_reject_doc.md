@@ -1,5 +1,7 @@
 # api_reject_doc
 
+Endpoint POST untuk mengubah status `Document` menjadi `'Revision'` dan mengantrekan `NotificationAlert`.
+
 ## Definition
 
 - **Type:** Function

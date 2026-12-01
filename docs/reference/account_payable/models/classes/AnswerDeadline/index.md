@@ -26,10 +26,10 @@ the deadline table, the glow in the matrix and the notices all read `due_for`. T
 
 | Attribute | Description |
 | :--- | :--- |
-| [cutoff](attributes/cutoff.md) | - |
-| [days](attributes/days.md) | - |
-| [role](attributes/role.md) | - |
-| [starts_on](attributes/starts_on.md) | - |
+| [cutoff](attributes/cutoff.md) | Jam batas waktu pada hari jatuh tempo setelahnya kolom approval yang belum dijawab dianggap terlambat. |
+| [days](attributes/days.md) | Jumlah hari penuh setelah tanggal pengajuan proposal hingga hari jatuh tempo pemberian jawaban. |
+| [role](attributes/role.md) | Relasi opsional ke `custom_auth.Role` pemilik aturan tenggat ini, atau null sebagai aturan bawaan bagi role tanpa aturan khusus. |
+| [starts_on](attributes/starts_on.md) | Tanggal mulai berlakunya aturan tenggat jawaban bagi proposal yang diajukan pada atau setelah hari tersebut. |
 
 ## Methods
 
@@ -42,4 +42,4 @@ the deadline table, the glow in the matrix and the notices all read `due_for`. T
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `AnswerDeadline` yang memaksa keunikan kombinasi `role` dan `starts_on` termasuk saat `role` kosong. |

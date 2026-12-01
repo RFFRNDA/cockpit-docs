@@ -1,5 +1,7 @@
 # name
 
+Nama vendor atau pihak penerima dari ERP maupun file impor.
+
 ## Definition
 
 - **Type:** Attribute

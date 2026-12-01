@@ -16,10 +16,10 @@ class CampaignReviewView
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.REVIEW yang membatasi peninjauan campaign hanya untuk meja review. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi status REVIEW dan ReviewCampaignForm, menolak persetujuan bila tanggal tutup sudah lewat, menyimpan keputusan AKTIF atau DITOLAK beserta jejak peninjau, lalu mengirim notifikasi. |

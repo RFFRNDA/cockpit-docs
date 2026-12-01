@@ -1,5 +1,7 @@
 # rencana_mulai
 
+Tanggal rencana dimulainya tahap milestone.
+
 ## Definition
 
 - **Type:** Attribute

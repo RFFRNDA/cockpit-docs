@@ -1,5 +1,7 @@
 # model
 
+Model ProgressReport yang dibuat oleh view ini.
+
 ## Definition
 
 - **Type:** Attribute

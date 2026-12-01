@@ -1,5 +1,7 @@
 # outcomes
 
+Daftar `Outcome` per nomor dalam urutan daftar masukan (kosong bila seluruh daftar ditolak).
+
 ## Definition
 
 - **Type:** Attribute

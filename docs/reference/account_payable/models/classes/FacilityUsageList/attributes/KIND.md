@@ -1,5 +1,7 @@
 # KIND
 
+Konstanta label jenis daftar (`'Facility usage'`) untuk representasi teks `FacilityUsageList`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # template_name
 
+Path template HTML yang dirender oleh `ScmDashboardView` (`'scm/dashboard.html'`).
+
 ## Definition
 
 - **Type:** Attribute

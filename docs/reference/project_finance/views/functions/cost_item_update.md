@@ -1,5 +1,7 @@
 # cost_item_update
 
+View CRUD untuk menyunting data `CostItem` melalui `CostItemForm` dan kembali ke dashboard proyek.
+
 ## Definition
 
 - **Type:** Function

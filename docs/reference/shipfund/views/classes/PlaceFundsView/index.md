@@ -30,4 +30,4 @@ bank asal padahal investornya punya rekening tujuan.
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi profil investor, nominal positif dan batas tiket/sisa dana, jendela campaign, bank setor, dan kesiapan rekening escrow sebelum membuat Order berstatus MENUNGGU_DANA, menerbitkan VA, dan mengirim notifikasi. |

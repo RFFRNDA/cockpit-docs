@@ -1,5 +1,7 @@
 # status_summary
 
+Ringkasan teks status dari laporan AI yang diindeks.
+
 ## Definition
 
 - **Type:** Attribute

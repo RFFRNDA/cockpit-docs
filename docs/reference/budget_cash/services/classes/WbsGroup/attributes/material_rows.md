@@ -1,5 +1,7 @@
 # material_rows
 
+Daftar `AccountRow` dalam kelompok WBS ini yang memiliki data kebutuhan material.
+
 ## Definition
 
 - **Type:** Attribute

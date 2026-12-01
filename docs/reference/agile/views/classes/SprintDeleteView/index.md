@@ -1,5 +1,7 @@
 # SprintDeleteView
 
+DeleteView untuk menghapus satu instance Sprint.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class SprintDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
+| [model](attributes/model.md) | Model Sprint yang dihapus oleh view ini. |

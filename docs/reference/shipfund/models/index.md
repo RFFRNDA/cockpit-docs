@@ -67,4 +67,4 @@ Angkanya karangan: modul ini showcase, tidak memegang uang.
 
 | Attribute | Description |
 | :--- | :--- |
-| [PERSEN](attributes/PERSEN.md) | - |
+| [PERSEN](attributes/PERSEN.md) | Daftar validator batas nilai 0 sampai 100 yang dipakai bersama oleh seluruh kolom parameter persentase di modul Shipfund. |

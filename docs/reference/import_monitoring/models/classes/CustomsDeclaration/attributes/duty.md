@@ -1,5 +1,7 @@
 # duty
 
+Nilai bea masuk kepabeanan dalam satuan USD.
+
 ## Definition
 
 - **Type:** Attribute

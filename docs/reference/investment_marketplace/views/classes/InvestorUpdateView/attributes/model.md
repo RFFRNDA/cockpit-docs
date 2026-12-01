@@ -1,5 +1,7 @@
 # model
 
+Model Django yang digunakan oleh view ini, yaitu `Investor`.
+
 ## Definition
 
 - **Type:** Attribute

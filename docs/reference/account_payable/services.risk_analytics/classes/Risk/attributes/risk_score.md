@@ -1,5 +1,7 @@
 # risk_score
 
+Skor risiko total berbobot milik AP setelah penerapan `BANK_RISK_COEFFICIENT` bila vendornya bank.
+
 ## Definition
 
 - **Type:** Attribute

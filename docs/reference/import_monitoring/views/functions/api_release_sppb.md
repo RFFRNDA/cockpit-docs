@@ -1,5 +1,7 @@
 # api_release_sppb
 
+Endpoint POST untuk menerbitkan nomor SPPB dan status `'Cleared'` pada `CustomsDeclaration` yang sudah lunas pajak serta memindahkan PO ke `LAST_STAGE`.
+
 ## Definition
 
 - **Type:** Function

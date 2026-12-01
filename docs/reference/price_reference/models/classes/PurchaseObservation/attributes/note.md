@@ -1,5 +1,7 @@
 # note
 
+Keterangan sumber angka harga manual seperti nomor kuotasi, email, atau telepon.
+
 ## Definition
 
 - **Type:** Attribute

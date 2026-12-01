@@ -1,5 +1,7 @@
 # model
 
+Model Django target yang diperbarui oleh `CurrencyUpdateView` (`Currency`).
+
 ## Definition
 
 - **Type:** Attribute

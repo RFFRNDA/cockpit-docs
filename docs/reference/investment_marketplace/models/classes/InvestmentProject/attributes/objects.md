@@ -1,5 +1,7 @@
 # objects
 
+Manager default model `InvestmentProject` yang dibangun dari `InvestmentProjectQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

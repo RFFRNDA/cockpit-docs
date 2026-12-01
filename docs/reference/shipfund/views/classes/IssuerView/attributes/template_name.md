@@ -1,5 +1,7 @@
 # template_name
 
+Path template HTML 'shipfund/issuer.html' untuk halaman Issuer Desk.
+
 ## Definition
 
 - **Type:** Attribute

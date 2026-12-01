@@ -1,5 +1,7 @@
 # dibuat_pada
 
+Waktu pencatatan baris mutasi ledger secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

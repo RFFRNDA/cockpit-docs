@@ -1,5 +1,7 @@
 # disbursed_on
 
+Tanggal pencairan bertipe `date` hasil parsing baris Obligo, atau None bila kosong.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp waktu pembuatan pertanyaan secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

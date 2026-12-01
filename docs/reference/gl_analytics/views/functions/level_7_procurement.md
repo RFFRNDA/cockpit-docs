@@ -1,5 +1,7 @@
 # level_7_procurement
 
+View analitik GL Level 7 untuk menghitung total belanja debit dan frekuensi transaksi per kategori pengadaan berdasarkan `label`.
+
 ## Definition
 
 - **Type:** Function

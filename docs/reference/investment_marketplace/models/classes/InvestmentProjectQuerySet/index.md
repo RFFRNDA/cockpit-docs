@@ -1,5 +1,7 @@
 # InvestmentProjectQuerySet
 
+QuerySet khusus untuk `InvestmentProject` yang menyediakan anotasi total pendanaan dan filter berdasarkan `funding_stage`.
+
 ## Definition
 
 - **Type:** Class

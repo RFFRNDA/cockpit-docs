@@ -1,5 +1,7 @@
 # reason
 
+Catatan alasan pemberian atau pencabutan akses per pengguna untuk keperluan peninjauan.
+
 ## Definition
 
 - **Type:** Attribute

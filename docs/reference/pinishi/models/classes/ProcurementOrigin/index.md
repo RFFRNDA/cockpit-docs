@@ -23,5 +23,5 @@ sendiri, tidak ditebak dari instrumen yang dipilih di stage pembayaran.
 
 | Attribute | Description |
 | :--- | :--- |
-| [IMPORT](attributes/IMPORT.md) | - |
-| [LOCAL](attributes/LOCAL.md) | - |
+| [IMPORT](attributes/IMPORT.md) | Pilihan asal pengadaan impor (`Impor`). |
+| [LOCAL](attributes/LOCAL.md) | Pilihan asal pengadaan dalam negeri (`Lokal`). |

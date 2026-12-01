@@ -1,5 +1,7 @@
 # amount
 
+DecimalField nilai penyelesaian dalam IDR yang bertanda sesuai sisi baris piutang.
+
 ## Definition
 
 - **Type:** Attribute

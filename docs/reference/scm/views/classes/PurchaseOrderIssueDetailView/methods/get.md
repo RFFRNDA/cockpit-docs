@@ -1,5 +1,7 @@
 # get
 
+Menampilkan `PurchaseOrderIssueForm` untuk objek PO terkait pada template `scm/po_issue.html`.
+
 ## Definition
 
 - **Type:** Method

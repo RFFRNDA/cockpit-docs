@@ -1,5 +1,7 @@
 # token_manager.models
 
+Model Django untuk menyimpan Token API milik pengguna bagi layanan eksternal.
+
 ## Definition
 
 - **Type:** Module

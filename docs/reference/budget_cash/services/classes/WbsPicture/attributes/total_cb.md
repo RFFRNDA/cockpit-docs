@@ -1,5 +1,7 @@
 # total_cb
 
+Property total current budget dari seluruh `IppWbsLine` proyek.
+
 ## Definition
 
 - **Type:** Attribute

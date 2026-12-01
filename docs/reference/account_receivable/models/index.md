@@ -27,7 +27,7 @@ from its lines and their settlements (`InvoiceQuerySet.with_figures`, `aging`).
 | [FlagReview](classes/FlagReview/index.md) | Someone checked one flag of the watchlist on one document and said why it may stand. |
 | [FollowUp](classes/FollowUp/index.md) | One entry in the log of collecting a document: a contact with the customer and what they promised, or an internal note, which may move the document to another stage without anyone being contacted. |
 | [Invoice](classes/Invoice/index.md) | A posted ERP document that opens a receivable: a customer invoice, a credit note, or a receivable entry booked by hand (an opening balance, a manual entry, a receipt not matched to an invoice). One that ERP no longer holds as posted, or an entry that no longer owes anything, is deleted by the sync. |
-| [InvoiceQuerySet](classes/InvoiceQuerySet/index.md) | - |
+| [InvoiceQuerySet](classes/InvoiceQuerySet/index.md) | QuerySet khusus `Invoice` untuk menganotasi angka piutang serta menyaring dokumen terbuka atau lunas. |
 | [Project](classes/Project/index.md) | One ERP project an invoice line is booked to. Its own thin dictionary, as `account_payable.Project`. |
 | [ReceivableLine](classes/ReceivableLine/index.md) | One receivable line of an invoice: a term of its payment, due on its own date. |
 | [Settlement](classes/Settlement/index.md) | One ERP partial reconcile as it touches one receivable line. |
@@ -36,6 +36,6 @@ from its lines and their settlements (`InvoiceQuerySet.with_figures`, `aging`).
 
 | Attribute | Description |
 | :--- | :--- |
-| [NO_STAGE_LABEL](attributes/NO_STAGE_LABEL.md) | - |
-| [STAGE_NUMBER](attributes/STAGE_NUMBER.md) | - |
-| [ZERO](attributes/ZERO.md) | - |
+| [NO_STAGE_LABEL](attributes/NO_STAGE_LABEL.md) | Label teks bawaan (`No follow-up yet`) untuk dokumen AR sebelum memiliki entri tindak lanjut. |
+| [STAGE_NUMBER](attributes/STAGE_NUMBER.md) | Kamus pemetaan nilai `FollowUp.Stage` ke nomor urut tahap penagihan dari 1 hingga 6. |
+| [ZERO](attributes/ZERO.md) | Ekspresi ORM `Value(0)` bertipe `DecimalField(18, 2)` untuk nilai awal penjumlahan agregat piutang. |

@@ -2,4 +2,4 @@
 
 | Class | Description |
 | :--- | :--- |
-| [BenfordAnalyticsService](BenfordAnalyticsService/index.md) | - |
+| [BenfordAnalyticsService](BenfordAnalyticsService/index.md) | Layanan analitik yang mengevaluasi distribusi digit pertama nominal `APEntry` bernilai positif terhadap Hukum Benford. |

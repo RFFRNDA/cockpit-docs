@@ -1,5 +1,7 @@
 # account_payable.services.executive_kpi
 
+Menyediakan `ExecutiveKPIService` untuk menghitung ringkasan KPI eksekutif AP beserta rincian per status pembayaran dan mata uang dalam dua query.
+
 ## Definition
 
 - **Type:** Module
@@ -16,4 +18,4 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| [ZERO](attributes/ZERO.md) | - |
+| [ZERO](attributes/ZERO.md) | Konstanta `Decimal('0')` yang dipakai sebagai nilai nol default saat menjumlahkan metrik KPI. |

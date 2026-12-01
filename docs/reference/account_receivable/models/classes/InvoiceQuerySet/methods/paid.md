@@ -1,5 +1,7 @@
 # paid
 
+Menyaring queryset `Invoice` hanya untuk dokumen dengan sisa piutang nol (`remaining=0`).
+
 ## Definition
 
 - **Type:** Method

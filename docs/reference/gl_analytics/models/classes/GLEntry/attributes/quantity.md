@@ -1,5 +1,7 @@
 # quantity
 
+DecimalField kuantitas pada baris entri GL (default `0.0`).
+
 ## Definition
 
 - **Type:** Attribute

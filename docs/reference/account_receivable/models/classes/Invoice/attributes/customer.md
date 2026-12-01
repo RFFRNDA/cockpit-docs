@@ -1,5 +1,7 @@
 # customer
 
+ForeignKey opsional (`PROTECT`) ke `Customer` pemilik dokumen piutang.
+
 ## Definition
 
 - **Type:** Attribute

@@ -16,4 +16,4 @@ class InvoiceStage(param, *, choices=None, related_model=None, max_options=None,
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `Invoice` berdasarkan tahap tindak lanjut terakhir atau dokumen yang belum memiliki tahap. |

@@ -1,5 +1,7 @@
 # title
 
+Judul atau topik rapat investor.
+
 ## Definition
 
 - **Type:** Attribute

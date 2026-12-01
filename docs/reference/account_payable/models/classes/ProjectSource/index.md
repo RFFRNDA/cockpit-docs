@@ -24,10 +24,10 @@ would claim the same source row.
 
 | Attribute | Description |
 | :--- | :--- |
-| [project](attributes/project.md) | - |
+| [project](attributes/project.md) | Relasi one-to-one ke `Project` yang dihasilkan oleh ETL AP dari baris proyek ERP. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `ProjectSource` yang menjamin keunikan pasangan `source_table` dan `source_id`. |

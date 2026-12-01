@@ -22,6 +22,6 @@ change there and a data row here, never a schema change.
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
+| [code](attributes/code.md) | CharField kode unik jenis pergerakan kas yang dirujuk oleh ETL dan kode program. |
+| [name](attributes/name.md) | CharField opsional label tampilan untuk jenis pergerakan kas. |
+| [objects](attributes/objects.md) | Manager default `CashFlowKind` berbasis `GuardedQuerySet`. |

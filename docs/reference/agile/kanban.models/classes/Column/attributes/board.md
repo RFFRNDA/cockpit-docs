@@ -1,5 +1,7 @@
 # board
 
+Relasi ke Board pemilik kolom.
+
 ## Definition
 
 - **Type:** Attribute

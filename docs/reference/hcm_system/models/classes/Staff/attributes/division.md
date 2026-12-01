@@ -1,5 +1,7 @@
 # division
 
+Nama divisi tempat karyawan bertugas.
+
 ## Definition
 
 - **Type:** Attribute

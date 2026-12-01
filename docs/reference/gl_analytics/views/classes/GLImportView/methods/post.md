@@ -1,5 +1,7 @@
 # post
 
+Membaca file `.xlsx` atau `.csv` secara streaming, mengganti seluruh baris `GLEntry` dalam transaksi atomik, dan menyisipkan entri baru secara batch.
+
 ## Definition
 
 - **Type:** Method

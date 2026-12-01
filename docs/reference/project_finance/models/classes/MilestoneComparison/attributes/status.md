@@ -1,5 +1,7 @@
 # status
 
+String status perbandingan progres (`'AHEAD'`, `'ON_TRACK'`, atau `'BEHIND'`).
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # issued_on
 
+Tanggal terbit dokumen dari kolom `Tanggal Terbit`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # kuantitas
 
+Keterangan kuantitas atau volume pekerjaan secara opsional.
+
 ## Definition
 
 - **Type:** Attribute

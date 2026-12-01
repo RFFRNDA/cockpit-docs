@@ -1,5 +1,7 @@
 # STATUS_CHOICES
 
+Daftar pilihan status pemeriksaan dokumen kepatuhan impor.
+
 ## Definition
 
 - **Type:** Attribute

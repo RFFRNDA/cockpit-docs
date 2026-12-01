@@ -1,5 +1,7 @@
 # CHOICES
 
+Daftar pilihan suara voting yaitu 'yes', 'no', dan 'abstain'.
+
 ## Definition
 
 - **Type:** Attribute

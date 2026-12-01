@@ -1,5 +1,7 @@
 # end_date
 
+Tanggal berakhirnya periode pemungutan suara proposal.
+
 ## Definition
 
 - **Type:** Attribute

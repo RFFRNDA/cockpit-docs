@@ -22,8 +22,8 @@ which stored figure it reconciles.
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [investment_project](attributes/investment_project.md) | - |
-| [investment_round](attributes/investment_round.md) | - |
-| [reason](attributes/reason.md) | - |
+| [amount](attributes/amount.md) | Nominal penyesuaian dana bertanda (signed) yang dihitung ke total pendanaan campaign. |
+| [created_at](attributes/created_at.md) | Timestamp waktu pembuatan baris penyesuaian dana secara otomatis. |
+| [investment_project](attributes/investment_project.md) | Relasi ForeignKey ke `InvestmentProject` yang menerima penyesuaian dana dengan proteksi PROTECT. |
+| [investment_round](attributes/investment_round.md) | Relasi ForeignKey opsional ke `InvestmentRound` terkait dengan perilaku `SET_NULL` saat round dihapus. |
+| [reason](attributes/reason.md) | Keterangan teks mengenai alasan penyesuaian dana atau angka tersimpan yang direkonsiliasi. |

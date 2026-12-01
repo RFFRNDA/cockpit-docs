@@ -1,5 +1,7 @@
 # mulai
 
+Tanggal rencana dimulainya pekerjaan.
+
 ## Definition
 
 - **Type:** Attribute

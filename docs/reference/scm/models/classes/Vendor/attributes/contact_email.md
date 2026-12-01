@@ -1,5 +1,7 @@
 # contact_email
 
+Alamat email kontak utama milik vendor.
+
 ## Definition
 
 - **Type:** Attribute

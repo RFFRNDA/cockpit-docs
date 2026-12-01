@@ -1,5 +1,7 @@
 # get
 
+Menampilkan form `PriceDealForm` untuk objek `PriceDeal` yang diminta pada template `scm/price_deal.html`.
+
 ## Definition
 
 - **Type:** Method

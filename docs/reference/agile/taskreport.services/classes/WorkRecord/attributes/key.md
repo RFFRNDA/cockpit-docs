@@ -1,5 +1,7 @@
 # key
 
+Kode atau representasi pengenal item pekerjaan.
+
 ## Definition
 
 - **Type:** Attribute

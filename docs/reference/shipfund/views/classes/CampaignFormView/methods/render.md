@@ -1,5 +1,7 @@
 # render
 
+Mengembalikan TemplateResponse berisi PaketCampaignForm, objek campaign bila sudah ada, flag boleh_ajukan, dan profil investor aktif.
+
 ## Definition
 
 - **Type:** Method

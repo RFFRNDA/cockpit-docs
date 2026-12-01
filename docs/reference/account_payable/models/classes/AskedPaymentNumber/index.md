@@ -23,10 +23,10 @@ one process does not give. `record` deletes the rows past the window, so the tab
 
 | Attribute | Description |
 | :--- | :--- |
-| [asked_at](attributes/asked_at.md) | - |
-| [NUMBER_LENGTH](attributes/NUMBER_LENGTH.md) | - |
-| [number_payment](attributes/number_payment.md) | - |
-| [WINDOW](attributes/WINDOW.md) | - |
+| [asked_at](attributes/asked_at.md) | Timestamp terakhir kali nomor pembayaran ini diminta dari ERP oleh proses sync. |
+| [NUMBER_LENGTH](attributes/NUMBER_LENGTH.md) | Panjang maksimum karakter nomor pembayaran yang diambil dari panjang field `ErpPayment.number_payment`. |
+| [number_payment](attributes/number_payment.md) | Nomor pembayaran ERP unik yang telah dicari ke ERP selama jendela waktu `WINDOW`. |
+| [WINDOW](attributes/WINDOW.md) | Durasi retensi penyimpanan nomor pembayaran (`1` jam) sebelum boleh ditanyakan kembali ke ERP. |
 
 ## Methods
 

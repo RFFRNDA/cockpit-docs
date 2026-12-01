@@ -1,5 +1,7 @@
 # published_date
 
+Waktu publikasi pengumuman yang dicatat otomatis saat dibuat.
+
 ## Definition
 
 - **Type:** Attribute

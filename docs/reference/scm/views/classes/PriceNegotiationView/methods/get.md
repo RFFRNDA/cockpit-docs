@@ -1,5 +1,7 @@
 # get
 
+Mengambil atau menginisialisasi `PriceNegotiation` dengan target awal 90% harga penawaran lalu merender `scm/negotiate.html`.
+
 ## Definition
 
 - **Type:** Method

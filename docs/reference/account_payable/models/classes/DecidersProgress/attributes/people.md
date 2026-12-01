@@ -1,5 +1,7 @@
 # people
 
+Daftar pengguna yang menempati kolom penilaian sebelum kolom finalizer.
+
 ## Definition
 
 - **Type:** Attribute

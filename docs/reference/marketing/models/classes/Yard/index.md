@@ -16,4 +16,4 @@ class Yard
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata Yard yang mewarisi pengaturan keunikan nama dan pengurutan dari NamedLookup.Meta. |

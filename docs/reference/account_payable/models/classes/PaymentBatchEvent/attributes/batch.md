@@ -1,5 +1,7 @@
 # batch
 
+Relasi foreign key ke `PaymentBatch` tempat peristiwa berlangsung.
+
 ## Definition
 
 - **Type:** Attribute

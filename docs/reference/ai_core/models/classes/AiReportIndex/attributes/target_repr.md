@@ -1,5 +1,7 @@
 # target_repr
 
+Representasi teks objek target yang dianalisis oleh laporan AI.
+
 ## Definition
 
 - **Type:** Attribute

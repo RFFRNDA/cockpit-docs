@@ -15,9 +15,9 @@ class VendorRow(vendor: Vendor, anomalies: int, standing: VendorStanding | None,
 
 | Attribute | Description |
 | :--- | :--- |
-| [anomalies](attributes/anomalies.md) | - |
-| [last](attributes/last.md) | - |
-| [never_verified](attributes/never_verified.md) | - |
-| [open_anomaly](attributes/open_anomaly.md) | - |
-| [standing](attributes/standing.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [anomalies](attributes/anomalies.md) | Jumlah anomali terbuka yang dimiliki vendor pada baris ini. |
+| [last](attributes/last.md) | Instance `VendorReview` verifikasi terbaru milik vendor, atau None jika belum pernah diverifikasi. |
+| [never_verified](attributes/never_verified.md) | Properti yang mengembalikan `'never'` bila `last` bernilai None, atau None bila sudah pernah diverifikasi. |
+| [open_anomaly](attributes/open_anomaly.md) | Properti yang mengembalikan `'anomaly'` bila jumlah `anomalies` lebih dari nol, atau None bila tidak ada. |
+| [standing](attributes/standing.md) | Instance `VendorStanding` yang merangkum status nominal open dan paid milik vendor, atau None jika tidak ada. |
+| [vendor](attributes/vendor.md) | Instance `Vendor` yang ditampilkan oleh baris daftar vendor ini. |

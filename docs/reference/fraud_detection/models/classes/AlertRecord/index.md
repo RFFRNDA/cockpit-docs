@@ -16,13 +16,13 @@ class AlertRecord
 
 | Attribute | Description |
 | :--- | :--- |
-| [alert](attributes/alert.md) | - |
-| [record_id](attributes/record_id.md) | - |
-| [snapshot](attributes/snapshot.md) | - |
-| [source](attributes/source.md) | - |
+| [alert](attributes/alert.md) | ForeignKey (`CASCADE`) ke `Alert` yang didukung oleh baris bukti sumber ini. |
+| [record_id](attributes/record_id.md) | CharField ID baris sumber bukti dalam bentuk string. |
+| [snapshot](attributes/snapshot.md) | JSONField salinan nilai kolom baris sumber sebagaimana diamati saat deteksi. |
+| [source](attributes/source.md) | CharField label model atau tabel asal baris bukti (misalnya `'account_payable.APEntry'`). |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint agar satu `(source, record_id)` tersimpan sekali per `alert`. |

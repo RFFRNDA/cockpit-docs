@@ -1,5 +1,7 @@
 # invoice
 
+ForeignKey (`CASCADE`) ke `Invoice` induk baris piutang ini.
+
 ## Definition
 
 - **Type:** Attribute

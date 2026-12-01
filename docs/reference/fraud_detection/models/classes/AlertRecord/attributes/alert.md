@@ -1,5 +1,7 @@
 # alert
 
+ForeignKey (`CASCADE`) ke `Alert` yang didukung oleh baris bukti sumber ini.
+
 ## Definition
 
 - **Type:** Attribute

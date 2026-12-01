@@ -1,5 +1,7 @@
 # summary
 
+TextField ringkasan kalimat temuan yang ditampilkan kepada peninjau.
+
 ## Definition
 
 - **Type:** Attribute

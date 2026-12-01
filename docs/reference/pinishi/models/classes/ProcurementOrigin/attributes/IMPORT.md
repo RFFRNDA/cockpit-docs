@@ -1,5 +1,7 @@
 # IMPORT
 
+Pilihan asal pengadaan impor (`Impor`).
+
 ## Definition
 
 - **Type:** Attribute

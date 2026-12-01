@@ -1,5 +1,7 @@
 # decide
 
+View POST untuk memvalidasi `DecisionForm`, mencatat keputusan pada `Alert`, memperbarui skor risiko, dan kembali ke detail alert.
+
 ## Definition
 
 - **Type:** Function

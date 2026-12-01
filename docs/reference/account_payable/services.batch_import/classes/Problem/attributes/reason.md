@@ -1,5 +1,7 @@
 # reason
 
+Kode alasan penahanan `HeldErpPayment.reason` apabila `code` bernilai `'held'`.
+
 ## Definition
 
 - **Type:** Attribute

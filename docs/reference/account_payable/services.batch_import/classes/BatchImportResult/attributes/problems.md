@@ -1,5 +1,7 @@
 # problems
 
+Daftar `Problem` yang mencatat alasan suatu nomor atau seluruh daftar gagal ditambahkan.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # etl_cashflow_status
 
+View JSON yang mengembalikan status run ETL cash flow terkini via `erp_run.status_view` bagi admin finance.
+
 ## Definition
 
 - **Type:** Function

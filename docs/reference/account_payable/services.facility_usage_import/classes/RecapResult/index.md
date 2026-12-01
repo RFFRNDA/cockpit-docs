@@ -16,11 +16,11 @@ class RecapResult(errors: list[tuple[int | None, str]] = list(), usage_list: Fac
 
 | Attribute | Description |
 | :--- | :--- |
-| [documents](attributes/documents.md) | - |
-| [skipped_sheets](attributes/skipped_sheets.md) | - |
-| [stages](attributes/stages.md) | - |
-| [unread](attributes/unread.md) | - |
-| [usage_list](attributes/usage_list.md) | - |
+| [documents](attributes/documents.md) | Jumlah `FacilityUsageDocument` yang berhasil disimpan ke database. |
+| [skipped_sheets](attributes/skipped_sheets.md) | Daftar judul sheet yang dilewati karena tidak memiliki kolom wajib dari `SHAPES`. |
+| [stages](attributes/stages.md) | Jumlah `UpasStage` yang berhasil disimpan ke database. |
+| [unread](attributes/unread.md) | Kamus `{heading: jumlah sel terisi}` untuk kolom hitungan bank (`COUNTED`) yang tidak dibaca nilainya. |
+| [usage_list](attributes/usage_list.md) | Instance `FacilityUsageList` yang tersimpan, atau None apabila impor gagal atau dibatalkan. |
 
 ## Methods
 

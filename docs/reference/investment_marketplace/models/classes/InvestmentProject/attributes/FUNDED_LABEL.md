@@ -1,5 +1,7 @@
 # FUNDED_LABEL
 
+Label tampilan terjemahan untuk stage `'FUNDED'` yaitu `'Fully Funded'`.
+
 ## Definition
 
 - **Type:** Attribute

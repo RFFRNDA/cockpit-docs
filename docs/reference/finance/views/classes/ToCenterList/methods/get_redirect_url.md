@@ -1,5 +1,7 @@
 # get_redirect_url
 
+Mengembalikan URL `finance:center_list` via `super().get_redirect_url()` tanpa meneruskan kwarg URL.
+
 ## Definition
 
 - **Type:** Method

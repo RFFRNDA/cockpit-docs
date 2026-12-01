@@ -1,5 +1,7 @@
 # payment_batch_import_template
 
+Mengirimkan unduhan berkas template Excel kosong untuk impor daftar nomor pembayaran.
+
 ## Definition
 
 - **Type:** Function

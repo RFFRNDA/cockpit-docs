@@ -1,5 +1,7 @@
 # name
 
+Teks nama vendor hasil parsing baris Obligo, atau string kosong bila tidak diisi.
+
 ## Definition
 
 - **Type:** Attribute

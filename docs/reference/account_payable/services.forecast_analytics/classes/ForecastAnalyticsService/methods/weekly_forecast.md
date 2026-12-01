@@ -1,5 +1,7 @@
 # weekly_forecast
 
+Mengembalikan label minggu dan total nominal `Installment` berstatus pending yang jatuh tempo pada tiap minggu selama `periods` ke depan.
+
 ## Definition
 
 - **Type:** Method

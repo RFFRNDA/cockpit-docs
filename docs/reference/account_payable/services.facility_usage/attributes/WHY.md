@@ -1,5 +1,7 @@
 # WHY
 
+Pemetaan kode alasan tidak terhitungnya penggunaan limit ke kalimat penjelasan bagi pembaca.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # objects
 
+Manager model berbasis `GuardedQuerySet` untuk kueri `WorkGroupClass`.
+
 ## Definition
 
 - **Type:** Attribute

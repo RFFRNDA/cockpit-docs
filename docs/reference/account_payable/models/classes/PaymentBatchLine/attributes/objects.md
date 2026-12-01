@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `PaymentBatchLine` yang menggunakan `PaymentBatchLineQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

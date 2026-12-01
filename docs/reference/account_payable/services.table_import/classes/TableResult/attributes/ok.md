@@ -1,5 +1,7 @@
 # ok
 
+Properti boolean yang bernilai benar ketika daftar `errors` kosong.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # AddWalletFundsView
 
+View POST untuk menambahkan dana deposit ke wallet investor saat ini.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class AddWalletFundsView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi nominal deposit positif dari POST, mencatat entri kredit `WalletEntry` bertipe `DEPOSIT` serta `PaymentTransaction`, lalu mengalihkan ke dashboard Portfolio. |

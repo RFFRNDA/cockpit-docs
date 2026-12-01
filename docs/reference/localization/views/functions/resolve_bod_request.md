@@ -1,5 +1,7 @@
 # resolve_bod_request
 
+View POST untuk menandai `BodRequest` sebagai selesai (`is_resolved=True`) lalu mengarahkan kembali ke dashboard proyek terkait.
+
 ## Definition
 
 - **Type:** Function

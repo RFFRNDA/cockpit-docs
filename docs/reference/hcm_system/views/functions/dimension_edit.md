@@ -1,5 +1,7 @@
 # dimension_edit
 
+Menampilkan dan memproses formulir penyuntingan satu Dimension beserta inline formset Criterion miliknya.
+
 ## Definition
 
 - **Type:** Function

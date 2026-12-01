@@ -22,10 +22,10 @@ joins two. The codes ERP gave it (`erp_codes`) describe the vendor and never fin
 
 | Attribute | Description |
 | :--- | :--- |
-| [id](attributes/id.md) | - |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
-| [payment_terms](attributes/payment_terms.md) | - |
+| [id](attributes/id.md) | Primary key UUID unik yang dibangkitkan otomatis untuk setiap vendor. |
+| [name](attributes/name.md) | Nama entitas legal utama milik vendor. |
+| [objects](attributes/objects.md) | Manager bawaan `Vendor` yang menggunakan `GuardedQuerySet`. |
+| [payment_terms](attributes/payment_terms.md) | Teks syarat pembayaran vendor hingga 64 karakter. |
 
 ## Methods
 

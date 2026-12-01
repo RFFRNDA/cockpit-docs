@@ -1,5 +1,7 @@
 # MR
 
+Pilihan enum sapaan 'Mr' pada Salutation.
+
 ## Definition
 
 - **Type:** Attribute

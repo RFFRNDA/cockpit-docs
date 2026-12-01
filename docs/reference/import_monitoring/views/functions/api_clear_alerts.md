@@ -1,5 +1,7 @@
 # api_clear_alerts
 
+Endpoint POST untuk menghapus seluruh baris pada `NotificationAlert`.
+
 ## Definition
 
 - **Type:** Function

@@ -21,16 +21,16 @@ moved with float arithmetic, with no history behind it.
 
 | Attribute | Description |
 | :--- | :--- |
-| [ADJUSTMENT](attributes/ADJUSTMENT.md) | - |
-| [amount](attributes/amount.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [DEPOSIT](attributes/DEPOSIT.md) | - |
-| [INVESTMENT](attributes/INVESTMENT.md) | - |
-| [investment](attributes/investment_2.md) | - |
-| [investor](attributes/investor.md) | - |
-| [kind](attributes/kind.md) | - |
-| [KIND_CHOICES](attributes/KIND_CHOICES.md) | - |
-| [OPENING](attributes/OPENING.md) | - |
+| [ADJUSTMENT](attributes/ADJUSTMENT.md) | Konstanta string `'ADJUSTMENT'` untuk baris mutasi penyesuaian saldo wallet. |
+| [amount](attributes/amount.md) | Nominal mutasi wallet bertanda (positif untuk kredit, negatif untuk debit) dalam `wallet_currency` investor. |
+| [created_at](attributes/created_at.md) | Timestamp waktu pembuatan baris mutasi wallet secara otomatis. |
+| [DEPOSIT](attributes/DEPOSIT.md) | Konstanta string `'DEPOSIT'` untuk baris mutasi setoran dana ke wallet. |
+| [INVESTMENT](attributes/INVESTMENT.md) | Konstanta string `'INVESTMENT'` untuk baris mutasi debit akibat investasi. |
+| [investment](attributes/investment_2.md) | Relasi OneToOne opsional ke `Investment` terkait yang wajib terisi hanya saat `kind` bernilai `'INVESTMENT'` dengan proteksi PROTECT. |
+| [investor](attributes/investor.md) | Relasi ForeignKey ke `Investor` pemilik wallet dengan proteksi PROTECT. |
+| [kind](attributes/kind.md) | Jenis mutasi wallet berdasarkan `KIND_CHOICES`. |
+| [KIND_CHOICES](attributes/KIND_CHOICES.md) | Daftar pilihan jenis mutasi wallet (`OPENING`, `DEPOSIT`, `INVESTMENT`, `ADJUSTMENT`). |
+| [OPENING](attributes/OPENING.md) | Konstanta string `'OPENING'` untuk baris mutasi saldo awal wallet. |
 
 ## Methods
 
@@ -42,4 +42,4 @@ moved with float arithmetic, with no history behind it.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Metadata Django model `WalletEntry` yang menetapkan constraint database atas keterkaitan `investment` dengan `kind` serta tanda nominal per jenis mutasi. |

@@ -1,5 +1,7 @@
 # cost_center
 
+CharField opsional nama cost center pada baris entri GL.
+
 ## Definition
 
 - **Type:** Attribute

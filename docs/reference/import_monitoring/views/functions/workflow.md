@@ -1,5 +1,7 @@
 # workflow
 
+Merender halaman alur kerja monitoring impor pada template `import_monitoring/workflow.html` dengan daftar `STAGES`.
+
 ## Definition
 
 - **Type:** Function

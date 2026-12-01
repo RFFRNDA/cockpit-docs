@@ -1,5 +1,7 @@
 # lama_ms
 
+Durasi respons atau waktu tunggu pemeriksaan VM-LLM dalam milidetik.
+
 ## Definition
 
 - **Type:** Attribute

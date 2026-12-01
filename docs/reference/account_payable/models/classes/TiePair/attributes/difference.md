@@ -1,5 +1,7 @@
 # difference
 
+Selisih antara nominal pembayaran dengan jumlah nominal `installment` dan `covers`.
+
 ## Definition
 
 - **Type:** Attribute

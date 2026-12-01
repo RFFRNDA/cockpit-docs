@@ -1,5 +1,7 @@
 # save
 
+Menyimpan baris peristiwa baru dan menolak pengubahan baris peristiwa yang sudah memiliki `pk` agar tetap append-only.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # last_cash_update
 
+Timestamp `updated_at` terbaru dari entri kas proyek, atau `None`.
+
 ## Definition
 
 - **Type:** Attribute

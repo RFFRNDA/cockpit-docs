@@ -1,5 +1,7 @@
 # months
 
+Daftar objek `CashMonth` berurutan hingga akhir horizon `FORECAST_MONTHS`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -21,11 +21,11 @@ is none). A role points to the post it gives; several roles may give the same on
 
 | Attribute | Description |
 | :--- | :--- |
-| [name](attributes/name.md) | - |
-| [rank](attributes/rank.md) | - |
+| [name](attributes/name.md) | Nama jabatan dalam struktur organisasi berbahasa Inggris yang ditampilkan sebelum nama pengguna. |
+| [rank](attributes/rank.md) | Angka peringkat senioritas jabatan dengan nilai lebih kecil menandakan jabatan yang lebih tinggi. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model Position untuk mengurutkan baris berdasarkan (rank, name). |

@@ -28,35 +28,35 @@ unit. Weight is kept only when the MTO counts the material in kg.
 
 | Attribute | Description |
 | :--- | :--- |
-| [advice](attributes/advice.md) | - |
-| [control_account](attributes/control_account.md) | - |
-| [days_late](attributes/days_late.md) | - |
-| [days_past_due](attributes/days_past_due.md) | - |
-| [due_on](attributes/due_on.md) | - |
-| [erp_mto_line_id](attributes/erp_mto_line_id.md) | - |
-| [last_ordered_on](attributes/last_ordered_on.md) | - |
-| [last_received_on](attributes/last_received_on.md) | - |
-| [missing_kg](attributes/missing_kg.md) | - |
-| [name](attributes/name.md) | - |
-| [needed_on](attributes/needed_on.md) | - |
-| [objects](attributes/objects.md) | - |
-| [order_by](attributes/order_by.md) | - |
-| [ordered_idr](attributes/ordered_idr.md) | - |
-| [ordered_qty](attributes/ordered_qty.md) | - |
-| [other_unit_lines](attributes/other_unit_lines.md) | - |
-| [over](attributes/over.md) | - |
+| [advice](attributes/advice.md) | Atribut dinamis rekomendasi tindakan untuk material pada hari pembacaan halaman (diisi `MaterialPicture`). |
+| [control_account](attributes/control_account.md) | ForeignKey (`CASCADE`) ke `ControlAccount` baris IPP pemilik kebutuhan material ini. |
+| [days_late](attributes/days_late.md) | Atribut dinamis jumlah hari keterlambatan langkah pengadaan terhadap tenggat (diisi `MaterialPicture`). |
+| [days_past_due](attributes/days_past_due.md) | Atribut dinamis selisih hari sejak tanggal batas PO atau tanggal kebutuhan material (diisi `MaterialPicture`). |
+| [due_on](attributes/due_on.md) | Atribut dinamis tanggal tenggat langkah berikutnya (batas PO saat kurang atau `needed_on` saat penuh). |
+| [erp_mto_line_id](attributes/erp_mto_line_id.md) | BigIntegerField unik ID baris MTO (`shipyard_mrp_material.id`) di ERP. |
+| [last_ordered_on](attributes/last_ordered_on.md) | DateField opsional tanggal persetujuan PO terbaru untuk material ini. |
+| [last_received_on](attributes/last_received_on.md) | DateField opsional tanggal serah terima terbaru yang tercatat di gudang pada penerimaan PO. |
+| [missing_kg](attributes/missing_kg.md) | Property sisa berat material yang belum dipesan dalam kg, atau `None` jika baris tidak memiliki berat rencana. |
+| [name](attributes/name.md) | CharField nama material pada baris MTO. |
+| [needed_on](attributes/needed_on.md) | DateField opsional tanggal kebutuhan paling awal (`schedule_date`) dari PR yang dibuat untuk material ini. |
+| [objects](attributes/objects.md) | Manager default `MaterialNeed` berbasis `GuardedQuerySet`. |
+| [order_by](attributes/order_by.md) | Atribut dinamis tanggal batas penempatan PO untuk mengurutkan prioritas order (diisi `MaterialPicture`). |
+| [ordered_idr](attributes/ordered_idr.md) | DecimalField total nilai rupiah dari baris PO berharga yang disetujui untuk material ini. |
+| [ordered_qty](attributes/ordered_qty.md) | DecimalField total kuantitas yang sudah dipesan pada PO yang disetujui. |
+| [other_unit_lines](attributes/other_unit_lines.md) | PositiveIntegerField jumlah baris PO dengan satuan berbeda dari MTO yang dilewati dari perbandingan kuantitas. |
+| [over](attributes/over.md) | Property kelebihan kuantitas yang dipesan di atas `planned_qty` (minimal nol). |
 | [overdue](attributes/overdue.md) | Past `due_on` with some of it not yet received; False until `materials.MaterialPicture` has dated it. |
-| [planned_kg](attributes/planned_kg.md) | - |
-| [planned_price](attributes/planned_price.md) | - |
-| [planned_qty](attributes/planned_qty.md) | - |
-| [planned_t](attributes/planned_t.md) | - |
-| [priced_qty](attributes/priced_qty.md) | - |
-| [procurement_stage](attributes/procurement_stage.md) | - |
-| [received_qty](attributes/received_qty.md) | - |
-| [short_qty](attributes/short_qty.md) | - |
-| [unit](attributes/unit.md) | - |
+| [planned_kg](attributes/planned_kg.md) | DecimalField opsional berat rencana kebutuhan material dalam satuan kg. |
+| [planned_price](attributes/planned_price.md) | DecimalField opsional harga satuan rencana pada MTO dalam rupiah per satuan beli. |
+| [planned_qty](attributes/planned_qty.md) | DecimalField kuantitas kebutuhan rencana material dalam satuan beli PO. |
+| [planned_t](attributes/planned_t.md) | Property yang mengonversi `planned_kg` ke satuan ton (`planned_kg / 1000`), atau `None` jika kosong. |
+| [priced_qty](attributes/priced_qty.md) | DecimalField kuantitas dari baris PO berharga yang menjadi penyebut perhitungan `unit_price`. |
+| [procurement_stage](attributes/procurement_stage.md) | CharField pilihan `ProcurementStage` yang mencatat tahapan terjauh PR material saat sinkronisasi terakhir. |
+| [received_qty](attributes/received_qty.md) | DecimalField kuantitas bersih yang sudah diterima pada PO terkait setelah dikurangi retur. |
+| [short_qty](attributes/short_qty.md) | Property sisa kuantitas rencana yang belum dipesan (`max(planned_qty - ordered_qty, 0)`). |
+| [unit](attributes/unit.md) | CharField opsional satuan beli material pada baris PO dan MTO. |
 | [unit_price](attributes/unit_price.md) | Rupiah per purchase unit: what its PO lines paid, else the MTO's own price; None when neither has one. |
-| [unreceived_qty](attributes/unreceived_qty.md) | - |
+| [unreceived_qty](attributes/unreceived_qty.md) | Property sisa kuantitas rencana yang belum diterima (`max(planned_qty - received_qty, 0)`). |
 
 ## Methods
 
@@ -68,4 +68,4 @@ unit. Weight is kept only when the MTO counts the material in kg.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi urutan default berdasarkan `control_account`, `needed_on`, dan `pk`. |

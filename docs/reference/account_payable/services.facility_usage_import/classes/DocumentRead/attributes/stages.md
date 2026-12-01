@@ -1,5 +1,7 @@
 # stages
 
+Daftar objek `StageRead` yang terkumpul dari setiap baris tahap UPAS milik dokumen ini.
+
 ## Definition
 
 - **Type:** Attribute

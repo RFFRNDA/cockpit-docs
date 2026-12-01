@@ -1,5 +1,7 @@
 # document_comment_delete
 
+Menghapus satu DocumentComment via POST dan mengembalikan respons pulang ke halaman dokumen atau tab dashboard asal.
+
 ## Definition
 
 - **Type:** Function

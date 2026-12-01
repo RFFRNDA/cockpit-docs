@@ -1,5 +1,7 @@
 # EpicCreateView
 
+CreateView untuk menambahkan Epic baru menggunakan EpicForm.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class EpicCreateView
 
 | Attribute | Description |
 | :--- | :--- |
-| [form_class](attributes/form_class.md) | - |
-| [model](attributes/model.md) | - |
+| [form_class](attributes/form_class.md) | Kelas form EpicForm yang digunakan untuk membuat epic. |
+| [model](attributes/model.md) | Model Epic yang dibuat oleh view ini. |

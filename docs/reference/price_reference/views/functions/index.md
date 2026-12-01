@@ -12,11 +12,11 @@
 | [import_prices](import_prices.md) | Upload a sheet of quoted prices. |
 | [import_template](import_template.md) | An empty sheet with the columns the upload expects. |
 | [manual_rows](manual_rows.md) | The hand-entered table on its own, fetched a page at a time. |
-| [observation_delete](observation_delete.md) | - |
+| [observation_delete](observation_delete.md) | Endpoint POST yang memeriksa izin tulis, menghapus `PurchaseObservation` bertanda manual, dan menyegarkan `manual_count` komponen. |
 | [observation_edit](observation_edit.md) | Correct a price somebody typed. Purchase history is not reachable here. |
 | [observation_new](observation_new.md) | Add one quoted price to a component, whatever the component's origin. |
 | [search](search.md) | The component list, with the filter panel that searches it. |
 | [search_rows](search_rows.md) | The component table on its own, fetched a page at a time. |
 | [sync](sync.md) | The page that starts a pull and shows how the last one went. |
 | [sync_start](sync_start.md) | Light one run, then answer without waiting for it to finish. |
-| [sync_status](sync_status.md) | - |
+| [sync_status](sync_status.md) | Endpoint GET JSON yang membaca status proses sinkronisasi ERP melalui `integration.erp_run.status_view`. |

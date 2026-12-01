@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `LineDecision` yang menggunakan `LineDecisionQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

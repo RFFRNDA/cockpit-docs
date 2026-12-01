@@ -1,5 +1,7 @@
 # post
 
+Memeriksa batas penyuntingan melalui _tertutup sebelum memproses pembaruan milestone.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # name
 
+Nama unik instrumen pembayaran dalam ejaan kanonik huruf kapital.
+
 ## Definition
 
 - **Type:** Attribute

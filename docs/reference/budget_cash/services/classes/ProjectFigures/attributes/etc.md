@@ -1,5 +1,7 @@
 # etc
 
+Total Estimate to Complete seluruh baris IPP beranggaran dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

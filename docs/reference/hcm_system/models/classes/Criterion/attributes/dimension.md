@@ -1,5 +1,7 @@
 # dimension
 
+Relasi ForeignKey ke Dimension induk dari kriteria.
+
 ## Definition
 
 - **Type:** Attribute

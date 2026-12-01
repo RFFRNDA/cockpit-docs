@@ -1,5 +1,7 @@
 # facility
 
+Properti yang mengembalikan instance `finance.Facility` dari baris limit `row`.
+
 ## Definition
 
 - **Type:** Attribute

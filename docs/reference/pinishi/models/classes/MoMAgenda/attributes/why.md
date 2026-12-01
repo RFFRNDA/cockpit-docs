@@ -1,5 +1,7 @@
 # why
 
+Alasan atau latar belakang diperlukannya agenda (`Why`).
+
 ## Definition
 
 - **Type:** Attribute

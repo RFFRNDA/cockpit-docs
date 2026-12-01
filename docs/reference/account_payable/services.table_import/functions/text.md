@@ -1,5 +1,7 @@
 # text
 
+Mengubah nilai sel menjadi string yang dipangkas spasi ujungnya, atau string kosong jika bernilai `None`.
+
 ## Definition
 
 - **Type:** Function

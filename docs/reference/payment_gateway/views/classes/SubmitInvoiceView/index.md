@@ -1,5 +1,7 @@
 # SubmitInvoiceView
 
+View untuk memproses pengiriman invoice baru dari vendor ke galangan.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class SubmitInvoiceView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi nominal tagihan, membuat nomor invoice acak, lalu menyimpan Invoice berstatus SUBMITTED dengan jatuh tempo 60 hari dari hari ini. |

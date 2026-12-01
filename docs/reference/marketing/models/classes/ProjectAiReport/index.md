@@ -16,6 +16,6 @@ class ProjectAiReport
 
 | Attribute | Description |
 | :--- | :--- |
-| [insights_data](attributes/insights_data.md) | - |
-| [project](attributes/project.md) | - |
-| [warnings_data](attributes/warnings_data.md) | - |
+| [insights_data](attributes/insights_data.md) | Daftar insight strategis terstruktur dalam format JSON. |
+| [project](attributes/project.md) | Relasi ForeignKey ke Project yang dianalisis oleh laporan AI. |
+| [warnings_data](attributes/warnings_data.md) | Daftar peringatan dan risiko terstruktur dalam format JSON. |

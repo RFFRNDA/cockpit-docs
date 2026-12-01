@@ -1,5 +1,7 @@
 # REVIEW
 
+Konstanta tahap (`'review'`) untuk keputusan pada fase review Treasury.
+
 ## Definition
 
 - **Type:** Attribute

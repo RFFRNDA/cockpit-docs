@@ -1,5 +1,7 @@
 # form_valid
 
+Mengisi `status` permintaan baru dengan `BodRequest.STARTING_STATUS` sebelum menyimpan form.
+
 ## Definition
 
 - **Type:** Method

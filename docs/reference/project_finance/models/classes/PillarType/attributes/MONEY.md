@@ -1,5 +1,7 @@
 # MONEY
 
+Pilihan pilar biaya `'MONEY'` dengan label `'Cost of Money'`.
+
 ## Definition
 
 - **Type:** Attribute

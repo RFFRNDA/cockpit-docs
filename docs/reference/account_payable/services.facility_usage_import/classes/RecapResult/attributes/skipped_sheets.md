@@ -1,5 +1,7 @@
 # skipped_sheets
 
+Daftar judul sheet yang dilewati karena tidak memiliki kolom wajib dari `SHAPES`.
+
 ## Definition
 
 - **Type:** Attribute

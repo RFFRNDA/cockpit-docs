@@ -16,6 +16,6 @@ class Customer
 
 | Attribute | Description |
 | :--- | :--- |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
-| [partner_id](attributes/partner_id.md) | - |
+| [name](attributes/name.md) | CharField opsional nama mitra komersial pelanggan dari ERP. |
+| [objects](attributes/objects.md) | Manager default `Customer` berbasis `GuardedQuerySet`. |
+| [partner_id](attributes/partner_id.md) | IntegerField unik ID mitra komersial (`res_partner`) di ERP. |

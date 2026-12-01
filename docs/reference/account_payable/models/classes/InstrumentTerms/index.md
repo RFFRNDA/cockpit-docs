@@ -27,10 +27,10 @@ in the pattern of `InstallmentSource`, filled by the sync from those payments, r
 
 | Attribute | Description |
 | :--- | :--- |
-| [ap_entry](attributes/ap_entry.md) | - |
-| [collateral](attributes/collateral.md) | - |
-| [expiry_date](attributes/expiry_date.md) | - |
-| [status](attributes/status.md) | - |
+| [ap_entry](attributes/ap_entry.md) | Relasi one-to-one ke `APEntry` dokumen LC atau SKBDN yang telah dibuka bank. |
+| [collateral](attributes/collateral.md) | Nominal dana jaminan yang diblokir bank dalam mata uang AP, jika diisi. |
+| [expiry_date](attributes/expiry_date.md) | Tanggal kedaluwarsa LC atau SKBDN dari bank, jika diisi. |
+| [status](attributes/status.md) | Relasi opsional ke `InstrumentStatus` untuk status dokumen yang dibuka bank. |
 
 ## Methods
 
@@ -42,4 +42,4 @@ in the pattern of `InstallmentSource`, filled by the sync from those payments, r
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `InstrumentTerms` yang menambahkan constraint agar `collateral` bernilai tidak negatif. |

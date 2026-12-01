@@ -1,5 +1,7 @@
 # shared
 
+Daftar label proposal lain yang juga memakai baris `OpeningBalance` yang sama.
+
 ## Definition
 
 - **Type:** Attribute

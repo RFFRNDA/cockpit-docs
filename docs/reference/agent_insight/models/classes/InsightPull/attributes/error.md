@@ -1,5 +1,7 @@
 # error
 
+Pesan kesalahan apabila proses penarikan insight gagal.
+
 ## Definition
 
 - **Type:** Attribute

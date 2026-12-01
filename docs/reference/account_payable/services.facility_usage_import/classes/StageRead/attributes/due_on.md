@@ -1,5 +1,7 @@
 # due_on
 
+Tanggal jatuh tempo tahap UPAS dari kolom `Jt Tempo UPAS`.
+
 ## Definition
 
 - **Type:** Attribute

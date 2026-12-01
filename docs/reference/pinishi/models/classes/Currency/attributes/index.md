@@ -2,6 +2,6 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [EUR](EUR.md) | - | - |
-| [IDR](IDR.md) | - | - |
-| [USD](USD.md) | - | - |
+| [EUR](EUR.md) | - | Pilihan mata uang Euro (`EUR`). |
+| [IDR](IDR.md) | - | Pilihan mata uang Rupiah Indonesia (`IDR`). |
+| [USD](USD.md) | - | Pilihan mata uang Dolar Amerika Serikat (`USD`). |

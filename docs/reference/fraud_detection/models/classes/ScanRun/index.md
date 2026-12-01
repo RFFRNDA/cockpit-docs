@@ -16,13 +16,13 @@ class ScanRun
 
 | Attribute | Description |
 | :--- | :--- |
-| [created](attributes/created.md) | - |
-| [finished_at](attributes/finished_at.md) | - |
-| [matched](attributes/matched.md) | - |
-| [started_at](attributes/started_at.md) | - |
+| [created](attributes/created.md) | PositiveIntegerField jumlah alert baru yang dibuat selama satu kali pemindaian. |
+| [finished_at](attributes/finished_at.md) | DateTimeField opsional waktu selesainya pemindaian. |
+| [matched](attributes/matched.md) | PositiveIntegerField jumlah total temuan yang cocok selama satu kali pemindaian. |
+| [started_at](attributes/started_at.md) | DateTimeField (`auto_now_add=True`) waktu dimulainya pemindaian. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi urutan terbaru dulu berdasarkan `-started_at`. |

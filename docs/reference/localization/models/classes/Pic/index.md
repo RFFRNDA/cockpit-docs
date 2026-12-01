@@ -16,4 +16,4 @@ class Pic
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang mewarisi `NamedLookup.Meta` dan menetapkan `verbose_name` menjadi 'PIC'. |

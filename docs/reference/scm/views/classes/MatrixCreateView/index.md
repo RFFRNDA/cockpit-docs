@@ -1,5 +1,7 @@
 # MatrixCreateView
 
+View endpoint untuk menambahkan entri rute baru pada `VendorCandidateMatrix`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class MatrixCreateView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi keunikan komponen-vendor lalu membuat `VendorCandidateMatrix` beserta riwayat harga awalnya secara atomik. |

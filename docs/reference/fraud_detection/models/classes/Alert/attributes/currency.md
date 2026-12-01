@@ -1,5 +1,7 @@
 # currency
 
+CharField opsional kode mata uang untuk nilai `exposure`.
+
 ## Definition
 
 - **Type:** Attribute

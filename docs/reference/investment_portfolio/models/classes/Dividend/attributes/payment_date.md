@@ -1,5 +1,7 @@
 # payment_date
 
+Tanggal pembayaran atau jadwal pembayaran dividen.
+
 ## Definition
 
 - **Type:** Attribute

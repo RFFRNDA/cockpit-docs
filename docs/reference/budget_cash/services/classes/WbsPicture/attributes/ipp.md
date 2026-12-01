@@ -1,5 +1,7 @@
 # ipp
 
+Objek `WbsFill` yang mencatat keterisian kolom pada node WBS yang memegang baris IPP.
+
 ## Definition
 
 - **Type:** Attribute

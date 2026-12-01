@@ -1,5 +1,7 @@
 # model
 
+Kelas model Campaign yang menjadi sumber data halaman detail.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # synced_at
 
+Waktu sinkronisasi berhasil terakhir dengan GitLab.
+
 ## Definition
 
 - **Type:** Attribute

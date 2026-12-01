@@ -1,5 +1,7 @@
 # risk_level
 
+Kategori tingkat risiko (`LOW`, `MEDIUM`, `HIGH`, atau `CRITICAL`) berdasarkan `risk_score`.
+
 ## Definition
 
 - **Type:** Attribute

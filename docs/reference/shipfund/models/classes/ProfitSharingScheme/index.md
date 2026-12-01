@@ -16,6 +16,6 @@ class ProfitSharingScheme
 
 | Attribute | Description |
 | :--- | :--- |
-| [HITUNG](attributes/HITUNG.md) | - |
-| [nisbah_investor](attributes/nisbah_investor.md) | - |
-| [perhitungan](attributes/perhitungan.md) | - |
+| [HITUNG](attributes/HITUNG.md) | Kelas perhitungan calculations.BagiHasil yang dipakai oleh skema bagi hasil mudharabah. |
+| [nisbah_investor](attributes/nisbah_investor.md) | Persentase porsi laba untuk investor pada akad bagi hasil yang divalidasi oleh PERSEN. |
+| [perhitungan](attributes/perhitungan.md) | Properti yang mengembalikan instance calculations.BagiHasil terisi nilai nisbah_investor milik baris ini. |

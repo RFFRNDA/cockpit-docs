@@ -1,5 +1,7 @@
 # name
 
+Nama pekerjaan WBS atau penanda jika node WBS belum dimuat.
+
 ## Definition
 
 - **Type:** Attribute

@@ -22,6 +22,6 @@ of what they rate, so the word never ranks one thing two ways.
 
 | Attribute | Description |
 | :--- | :--- |
-| [CRITICAL](attributes/CRITICAL.md) | - |
-| [HIGH](attributes/HIGH.md) | - |
-| [MEDIUM](attributes/MEDIUM.md) | - |
+| [CRITICAL](attributes/CRITICAL.md) | Tingkat urgensi 'critical' (`Kritis`) ketika tanggal pakai terlewat atau proyeksi tiba melampaui tanggal pakai. |
+| [HIGH](attributes/HIGH.md) | Tingkat urgensi 'high' (`Segera`) ketika tenggat berada dalam rentang `URGENCY_HIGH_DAYS`. |
+| [MEDIUM](attributes/MEDIUM.md) | Tingkat urgensi 'medium' (`Dekat`) ketika tenggat berada dalam rentang `URGENCY_MEDIUM_DAYS`. |

@@ -1,5 +1,7 @@
 # updated_at
 
+Timestamp waktu pembaruan terakhir data campaign secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

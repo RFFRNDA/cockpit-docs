@@ -1,5 +1,7 @@
 # name
 
+Nama lembaga keuangan mitra pendanaan.
+
 ## Definition
 
 - **Type:** Attribute

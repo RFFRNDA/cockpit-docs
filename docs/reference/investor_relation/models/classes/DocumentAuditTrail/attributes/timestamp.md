@@ -1,5 +1,7 @@
 # timestamp
 
+Waktu terjadinya aktivitas audit yang dicatat otomatis.
+
 ## Definition
 
 - **Type:** Attribute

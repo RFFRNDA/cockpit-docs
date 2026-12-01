@@ -1,5 +1,7 @@
 # project
 
+Relasi ke Project Scrum pemilik sprint.
+
 ## Definition
 
 - **Type:** Attribute

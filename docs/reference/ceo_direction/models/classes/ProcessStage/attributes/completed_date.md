@@ -1,5 +1,7 @@
 # completed_date
 
+Tanggal penyelesaian tahapan proses yang bersifat opsional.
+
 ## Definition
 
 - **Type:** Attribute

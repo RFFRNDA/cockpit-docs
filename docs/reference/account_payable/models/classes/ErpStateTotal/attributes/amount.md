@@ -1,5 +1,7 @@
 # amount
 
+Total nominal gabungan seluruh `ErpPayment` milik AP pada status `state`.
+
 ## Definition
 
 - **Type:** Attribute

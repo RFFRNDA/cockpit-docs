@@ -1,5 +1,7 @@
 # version
 
+IntegerField nomor versi template workflow (default `1`).
+
 ## Definition
 
 - **Type:** Attribute

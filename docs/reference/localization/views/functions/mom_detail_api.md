@@ -1,5 +1,7 @@
 # mom_detail_api
 
+Endpoint API GET yang mengembalikan detail `MoM` beserta seluruh butir `MoMAgenda` dalam format JSON.
+
 ## Definition
 
 - **Type:** Function

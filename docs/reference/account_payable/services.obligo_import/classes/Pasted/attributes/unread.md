@@ -1,5 +1,7 @@
 # unread
 
+Kamus `{heading: jumlah sel terisi}` untuk kolom bertipe `unread` yang tidak disimpan.
+
 ## Definition
 
 - **Type:** Attribute

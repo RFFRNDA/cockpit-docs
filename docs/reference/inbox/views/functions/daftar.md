@@ -1,5 +1,7 @@
 # daftar
 
+View berautentikasi untuk merender halaman utama daftar Inbox beserta tabel notifikasi pengguna dan jumlah belum dibaca.
+
 ## Definition
 
 - **Type:** Function

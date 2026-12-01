@@ -1,5 +1,7 @@
 # post
 
+Mencari `VendorCandidateMatrix` berdasarkan requirement dan vendor lalu menyimpannya sebagai `selected_vendor_route`.
+
 ## Definition
 
 - **Type:** Method

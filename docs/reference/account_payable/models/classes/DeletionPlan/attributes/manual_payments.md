@@ -1,5 +1,7 @@
 # manual_payments
 
+Tuple `ManualPayment` pada installment AP ini yang ikut terhapus bersama AP.
+
 ## Definition
 
 - **Type:** Attribute

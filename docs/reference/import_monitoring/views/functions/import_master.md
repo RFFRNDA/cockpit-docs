@@ -1,5 +1,7 @@
 # import_master
 
+Merender halaman master supplier dan PO impor pada template `import_monitoring/import_master.html`.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # user_list
 
+View terautentikasi untuk menampilkan daftar CustomUser dengan pencarian teks q serta filter berdasarkan Role.
+
 ## Definition
 
 - **Type:** Function

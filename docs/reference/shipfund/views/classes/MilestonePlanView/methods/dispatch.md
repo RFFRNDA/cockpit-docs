@@ -1,5 +1,7 @@
 # dispatch
 
+Memuat objek Campaign target berdasarkan parameter pk sebelum memproses permintaan.
+
 ## Definition
 
 - **Type:** Method

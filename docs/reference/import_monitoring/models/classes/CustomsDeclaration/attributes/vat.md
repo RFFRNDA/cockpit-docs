@@ -1,5 +1,7 @@
 # vat
 
+Nilai pajak pertambahan nilai impor dalam satuan USD.
+
 ## Definition
 
 - **Type:** Attribute

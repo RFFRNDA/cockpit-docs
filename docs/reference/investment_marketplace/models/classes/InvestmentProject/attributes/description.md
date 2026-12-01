@@ -1,5 +1,7 @@
 # description
 
+Deskripsi teks mengenai detail campaign pendanaan.
+
 ## Definition
 
 - **Type:** Attribute

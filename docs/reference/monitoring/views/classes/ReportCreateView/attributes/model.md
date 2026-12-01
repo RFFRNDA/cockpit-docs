@@ -1,5 +1,7 @@
 # model
 
+Model target yang dibuat, yaitu `ProgressReport`.
+
 ## Definition
 
 - **Type:** Attribute

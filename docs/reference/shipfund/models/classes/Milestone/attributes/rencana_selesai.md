@@ -1,5 +1,7 @@
 # rencana_selesai
 
+Tanggal rencana selesainya tahap milestone.
+
 ## Definition
 
 - **Type:** Attribute

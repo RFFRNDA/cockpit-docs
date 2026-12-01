@@ -1,5 +1,7 @@
 # from_node
 
+ForeignKey (`CASCADE`) ke `WorkflowNode` asal transisi.
+
 ## Definition
 
 - **Type:** Attribute

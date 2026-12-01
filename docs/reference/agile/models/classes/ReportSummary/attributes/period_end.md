@@ -1,5 +1,7 @@
 # period_end
 
+Tanggal akhir periode ringkasan laporan kerja.
+
 ## Definition
 
 - **Type:** Attribute

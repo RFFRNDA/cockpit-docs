@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [logger](logger.md) | - | - |
+| [logger](logger.md) | - | Instance logger modul `project_finance.views`. |

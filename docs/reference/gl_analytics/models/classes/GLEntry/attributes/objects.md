@@ -1,5 +1,7 @@
 # objects
 
+Manager default `GLEntry` berbasis `GLEntryQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

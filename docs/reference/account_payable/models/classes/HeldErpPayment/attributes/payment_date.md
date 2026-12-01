@@ -1,5 +1,7 @@
 # payment_date
 
+Tanggal penerimaan pembayaran dari ERP.
+
 ## Definition
 
 - **Type:** Attribute

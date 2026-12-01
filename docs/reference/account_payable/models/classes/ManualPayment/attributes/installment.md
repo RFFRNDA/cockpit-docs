@@ -1,5 +1,7 @@
 # installment
 
+Relasi one-to-one ke `Installment` yang dicatat sudah dibayar di luar ERP.
+
 ## Definition
 
 - **Type:** Attribute

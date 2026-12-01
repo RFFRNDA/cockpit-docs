@@ -1,5 +1,7 @@
 # save
 
+Memeriksa validitas `shipment` lewat `_check_shipment()` sebelum menyimpan baris.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # entered_by
 
+Relasi opsional ke akun pengguna yang mengunggah atau memasukkan snapshot bank ini.
+
 ## Definition
 
 - **Type:** Attribute

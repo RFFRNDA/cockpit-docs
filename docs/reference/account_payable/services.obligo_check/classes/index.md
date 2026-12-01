@@ -2,4 +2,4 @@
 
 | Class | Description |
 | :--- | :--- |
-| [Verdict](Verdict/index.md) | - |
+| [Verdict](Verdict/index.md) | NamedTuple hasil evaluasi satu `ObligoLine` terhadap pembayaran pembawa BTD, kecocokan vendor, dan kekosongan kolomnya. |

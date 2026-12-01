@@ -1,5 +1,7 @@
 # shown
 
+Daftar `ErpPayment` awal yang ditampilkan pada ringkasan baris.
+
 ## Definition
 
 - **Type:** Attribute

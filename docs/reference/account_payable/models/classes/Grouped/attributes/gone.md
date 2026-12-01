@@ -1,5 +1,7 @@
 # gone
 
+Nama vendor yang dihapus dan dileburkan ke dalam vendor tujuan.
+
 ## Definition
 
 - **Type:** Attribute

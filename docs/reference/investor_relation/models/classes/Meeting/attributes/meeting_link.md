@@ -1,5 +1,7 @@
 # meeting_link
 
+URL tautan rapat daring yang bersifat opsional.
+
 ## Definition
 
 - **Type:** Attribute

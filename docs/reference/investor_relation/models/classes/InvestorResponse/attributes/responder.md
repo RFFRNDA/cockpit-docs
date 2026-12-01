@@ -1,5 +1,7 @@
 # responder
 
+Relasi ForeignKey opsional ke akun pengguna yang memberikan balasan.
+
 ## Definition
 
 - **Type:** Attribute

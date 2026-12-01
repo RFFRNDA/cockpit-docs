@@ -16,9 +16,9 @@ class PaymentPreview
 
 | Attribute | Description |
 | :--- | :--- |
-| [more](attributes/more.md) | - |
-| [shown](attributes/shown.md) | - |
-| [total](attributes/total.md) | - |
+| [more](attributes/more.md) | Properti yang menghitung jumlah pembayaran tambahan yang tidak termuat pada `shown` (`total - len(shown)`). |
+| [shown](attributes/shown.md) | Daftar `ErpPayment` awal yang ditampilkan pada ringkasan baris. |
+| [total](attributes/total.md) | Jumlah total `ErpPayment` yang dimiliki AP terkait. |
 
 ## Methods
 

@@ -1,5 +1,7 @@
 # model
 
+Model UserStory yang diperbarui oleh view ini.
+
 ## Definition
 
 - **Type:** Attribute

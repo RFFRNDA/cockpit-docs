@@ -1,5 +1,7 @@
 # end_date
 
+Tanggal berakhirnya sprint.
+
 ## Definition
 
 - **Type:** Attribute

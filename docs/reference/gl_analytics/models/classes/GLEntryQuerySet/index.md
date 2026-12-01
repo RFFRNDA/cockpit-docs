@@ -1,5 +1,7 @@
 # GLEntryQuerySet
 
+QuerySet khusus `GLEntry` untuk menganotasi kolom turunan saldo (`debit - credit`).
+
 ## Definition
 
 - **Type:** Class

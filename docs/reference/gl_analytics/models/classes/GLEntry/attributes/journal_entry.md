@@ -1,5 +1,7 @@
 # journal_entry
 
+CharField nomor entri jurnal (`Journal Entry`) pada baris GL.
+
 ## Definition
 
 - **Type:** Attribute

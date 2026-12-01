@@ -1,5 +1,7 @@
 # LONGEST_NAME
 
+Panjang karakter maksimum nama penerima manfaat mengikuti field `Vendor.name`.
+
 ## Definition
 
 - **Type:** Attribute

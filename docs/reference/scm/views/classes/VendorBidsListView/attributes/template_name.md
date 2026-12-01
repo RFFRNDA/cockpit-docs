@@ -1,5 +1,7 @@
 # template_name
 
+Path template HTML yang dirender oleh `VendorBidsListView` (`'scm/bids_list.html'`).
+
 ## Definition
 
 - **Type:** Attribute

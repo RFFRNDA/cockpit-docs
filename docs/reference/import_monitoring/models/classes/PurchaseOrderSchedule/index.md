@@ -16,11 +16,11 @@ class PurchaseOrderSchedule
 
 | Attribute | Description |
 | :--- | :--- |
-| [actual_date](attributes/actual_date.md) | - |
-| [planned_date](attributes/planned_date.md) | - |
-| [po](attributes/po.md) | - |
-| [remark](attributes/remark.md) | - |
-| [stage_index](attributes/stage_index.md) | - |
+| [actual_date](attributes/actual_date.md) | Tanggal penyelesaian aktual tahap workflow PO yang bersifat opsional. |
+| [planned_date](attributes/planned_date.md) | Tanggal target penyelesaian tahap workflow PO. |
+| [po](attributes/po.md) | Relasi ForeignKey ke `PurchaseOrder` pemilik jadwal tahapan. |
+| [remark](attributes/remark.md) | Catatan atau komentar terkait milestone jadwal tahap PO. |
+| [stage_index](attributes/stage_index.md) | Indeks tahapan workflow pada jadwal yang dibatasi pada rentang `STAGES`. |
 | [stage_name](attributes/stage_name.md) | Name of the stage this schedule is for, read from `stage_index` like `PurchaseOrder.stage`. |
 
 ## Nested Classes

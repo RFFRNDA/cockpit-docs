@@ -1,5 +1,7 @@
 # settlement_amount
 
+Nominal pelunasan tahap UPAS dari kolom `Nominal Settlement`, jika ada.
+
 ## Definition
 
 - **Type:** Attribute

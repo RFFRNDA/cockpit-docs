@@ -1,5 +1,7 @@
 # model
 
+Model target yang dikelola mixin ini, yaitu `PaymentInstallment`.
+
 ## Definition
 
 - **Type:** Attribute

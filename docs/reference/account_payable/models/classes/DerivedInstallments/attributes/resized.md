@@ -1,5 +1,7 @@
 # resized
 
+Jumlah `Installment` cerminan pembayaran ERP yang ukurannya diubah mengikuti nominal baru pembayarannya.
+
 ## Definition
 
 - **Type:** Attribute

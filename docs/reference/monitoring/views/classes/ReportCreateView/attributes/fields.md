@@ -1,5 +1,7 @@
 # fields
 
+Daftar field form yang diisi, yaitu `['progress_increment', 'notes']`.
+
 ## Definition
 
 - **Type:** Attribute

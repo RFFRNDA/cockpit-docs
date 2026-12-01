@@ -1,5 +1,7 @@
 # rules
 
+View halaman daftar seluruh aturan Fraud Detection beserta jumlah alert terbuka, status aktif, dan catatan evaluasinya.
+
 ## Definition
 
 - **Type:** Function

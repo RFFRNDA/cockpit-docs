@@ -25,16 +25,16 @@ itu, dan view-nya tinggal memanggil `is_valid()` dan `simpan()`.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
-| [judul_halaman](attributes/judul_halaman.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.CAMPAIGNS yang mensyaratkan hak penyusunan campaign. |
+| [judul_halaman](attributes/judul_halaman.md) | Judul bawaan 'New Campaign' untuk template formulir campaign. |
+| [template_name](attributes/template_name.md) | Path template HTML 'shipfund/campaign_form.html' yang merender PaketCampaignForm. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
 | [boleh_status](methods/boleh_status.md) | Status campaign-nya boleh dipilih sendiri di form ini? |
-| [get](methods/get.md) | - |
+| [get](methods/get.md) | Memeriksa hak sunting melalui _refuse_if_closed lalu merender PaketCampaignForm untuk membuat atau menyunting campaign. |
 | [objek](methods/objek.md) | Campaign yang sedang disunting, atau `None` untuk yang baru. |
-| [post](methods/post.md) | - |
-| [render](methods/render.md) | - |
+| [post](methods/post.md) | Memvalidasi hak sunting dan PaketCampaignForm, menetapkan owner saat pembuatan baru, menyimpan campaign beserta skema dan rekening escrow secara atomik, lalu mengarahkan ke halaman detail. |
+| [render](methods/render.md) | Mengembalikan TemplateResponse berisi PaketCampaignForm, objek campaign bila sudah ada, flag boleh_ajukan, dan profil investor aktif. |

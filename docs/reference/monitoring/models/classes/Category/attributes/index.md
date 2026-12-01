@@ -2,5 +2,5 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [description](description.md) | - | - |
-| [name](name.md) | - | - |
+| [description](description.md) | - | Deskripsi teks tambahan mengenai kategori elemen. |
+| [name](name.md) | - | Nama unik kategori elemen kapal. |

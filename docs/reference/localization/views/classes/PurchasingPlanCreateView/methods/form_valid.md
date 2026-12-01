@@ -1,5 +1,7 @@
 # form_valid
 
+Mengisi `status` rencana baru dengan `PurchasingPlan.STARTING_STATUS` sebelum menyimpan form.
+
 ## Definition
 
 - **Type:** Method

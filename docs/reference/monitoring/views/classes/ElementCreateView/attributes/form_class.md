@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form pendaftaran elemen (`ShipElementCreateForm`).
+
 ## Definition
 
 - **Type:** Attribute

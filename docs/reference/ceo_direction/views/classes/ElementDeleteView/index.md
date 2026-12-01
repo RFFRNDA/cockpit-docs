@@ -1,5 +1,7 @@
 # ElementDeleteView
 
+DeleteView untuk menghapus satu instance StrategicDirection.
+
 ## Definition
 
 - **Type:** Class
@@ -14,6 +16,6 @@ class ElementDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
-| [success_url](attributes/success_url.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [model](attributes/model.md) | Model StrategicDirection yang dihapus oleh view ini. |
+| [success_url](attributes/success_url.md) | URL tujuan pengalihan ke halaman dashboard setelah penghapusan berhasil. |
+| [template_name](attributes/template_name.md) | Path template HTML ceo_direction/element_confirm_delete.html untuk konfirmasi penghapusan. |

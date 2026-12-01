@@ -1,5 +1,7 @@
 # AssessmentValue
 
+Model skor penilaian per Criterion di dalam satu Assessment.
+
 ## Definition
 
 - **Type:** Class
@@ -14,12 +16,12 @@ class AssessmentValue
 
 | Attribute | Description |
 | :--- | :--- |
-| [assessment](attributes/assessment.md) | - |
-| [criterion](attributes/criterion.md) | - |
-| [score](attributes/score.md) | - |
+| [assessment](attributes/assessment.md) | Relasi ForeignKey ke Assessment induk. |
+| [criterion](attributes/criterion.md) | Relasi ForeignKey ke Criterion yang diberi skor. |
+| [score](attributes/score.md) | Skor bilangan bulat antara 1 hingga 5 untuk kriteria terkait. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata AssessmentValue yang menetapkan UniqueConstraint pada kombinasi (assessment, criterion). |

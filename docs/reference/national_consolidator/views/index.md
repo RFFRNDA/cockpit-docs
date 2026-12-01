@@ -1,5 +1,7 @@
 # national_consolidator.views
 
+View dashboard konsolidasi nasional, Gantt chart, pembaruan wilayah proyek, serta CRUD task terpadu.
+
 ## Definition
 
 - **Type:** Module
@@ -10,9 +12,9 @@
 
 | Class | Description |
 | :--- | :--- |
-| [NationalDashboardView](classes/NationalDashboardView/index.md) | - |
-| [NationalGanttChartView](classes/NationalGanttChartView/index.md) | - |
-| [ProjectRegionUpdateView](classes/ProjectRegionUpdateView/index.md) | - |
+| [NationalDashboardView](classes/NationalDashboardView/index.md) | TemplateView dashboard konsolidasi nasional yang menampilkan KPI proyek, kurva S rata-rata, kendala, permintaan BoD, dan milestone pembelian. |
+| [NationalGanttChartView](classes/NationalGanttChartView/index.md) | TemplateView yang menampilkan jadwal task seluruh proyek terkonsolidasi berdasarkan filter yang dipilih. |
+| [ProjectRegionUpdateView](classes/ProjectRegionUpdateView/index.md) | UpdateView untuk memperbarui wilayah, tingkat prioritas, dan catatan pada satu NationalConsolidatedProject. |
 
 ## Functions
 

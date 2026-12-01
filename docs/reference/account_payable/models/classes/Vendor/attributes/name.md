@@ -1,5 +1,7 @@
 # name
 
+Nama entitas legal utama milik vendor.
+
 ## Definition
 
 - **Type:** Attribute

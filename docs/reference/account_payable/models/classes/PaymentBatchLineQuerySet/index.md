@@ -1,5 +1,7 @@
 # PaymentBatchLineQuerySet
 
+GuardedQuerySet kustom untuk `PaymentBatchLine` yang menyediakan filter baris dengan keputusan berbeda antar penilai.
+
 ## Definition
 
 - **Type:** Class

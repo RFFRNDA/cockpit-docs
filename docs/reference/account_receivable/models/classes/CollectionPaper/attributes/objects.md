@@ -1,5 +1,7 @@
 # objects
 
+Manager default `CollectionPaper` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

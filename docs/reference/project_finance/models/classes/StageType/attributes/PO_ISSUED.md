@@ -1,5 +1,7 @@
 # PO_ISSUED
 
+Pilihan tahap pengadaan `'PO Issued'`.
+
 ## Definition
 
 - **Type:** Attribute

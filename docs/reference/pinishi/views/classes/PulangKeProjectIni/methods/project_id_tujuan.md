@@ -1,5 +1,7 @@
 # project_id_tujuan
 
+Mengembalikan primary key (`self.object.pk`) dari proyek itu sendiri sebagai tujuan kembali.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # detected_at
 
+DateTimeField (`auto_now_add=True`) waktu pertama kali alert dideteksi.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # promised_amount
 
+DecimalField opsional nominal pembayaran yang dijanjikan oleh pelanggan.
+
 ## Definition
 
 - **Type:** Attribute

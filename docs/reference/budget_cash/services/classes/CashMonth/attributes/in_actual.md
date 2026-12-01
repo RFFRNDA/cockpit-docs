@@ -1,5 +1,7 @@
 # in_actual
 
+Total arus kas masuk aktual pada bulan ini dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

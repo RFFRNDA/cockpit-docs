@@ -1,5 +1,7 @@
 # resolve_obstacle
 
+View POST untuk menandai sebuah `Obstacle` sebagai selesai (`is_resolved=True`) lalu kembali ke halaman asal atau tab issues.
+
 ## Definition
 
 - **Type:** Function

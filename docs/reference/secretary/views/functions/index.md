@@ -2,7 +2,7 @@
 
 | Function | Description |
 | :--- | :--- |
-| [ask](ask.md) | - |
+| [ask](ask.md) | Menerima payload JSON pertanyaan dari portal modul maupun Executive, memvalidasi inputnya, meneruskannya ke pipeline.answer, dan mengembalikan balasan JSON. |
 | [history](history.md) | The asker's running session in this module, so the panel picks up where it was left. |
 | [llm_calls](llm_calls.md) | `?after=<exchange id>`: every LLM call of the exchanges after it, oldest first, with real token counts. |
 | [new_chat](new_chat.md) | End the running conversation: the next question starts a session with no earlier turns. |

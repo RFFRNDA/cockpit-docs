@@ -29,11 +29,11 @@ pemeriksaan akses mana pun.
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
-| [description](attributes/description.md) | - |
-| [name](attributes/name.md) | - |
-| [parent](attributes/parent.md) | - |
-| [position](attributes/position.md) | - |
+| [code](attributes/code.md) | Kode slug unik huruf kecil dengan garis bawah tanpa tanda hubung sebagai pengenal role bagi environment dan script. |
+| [description](attributes/description.md) | Keterangan peruntukan role sebagai panduan bagi pengelola saat menetapkan role kepada pengguna. |
+| [name](attributes/name.md) | Nama label role yang ditampilkan kepada pengguna pada daftar akun dan panel Access Control. |
+| [parent](attributes/parent.md) | Relasi ForeignKey rekursif ke Role induk yang kebijakan izinnya diwarisi oleh role ini. |
+| [position](attributes/position.md) | Relasi ForeignKey opsional ke Position yang disematkan pada sapaan pemegang role ini. |
 
 ## Methods
 
@@ -62,7 +62,7 @@ pemeriksaan akses mana pun.
 | [rantai](methods/rantai.md) | This role, then its parent, then that one's parent, and so on: most specific first. |
 | [resync_holders](methods/resync_holders.md) | Re-derive `is_staff`/`is_superuser` of everyone this role's rows reach. |
 | [rewriting](methods/rewriting.md) | Rewrite several cells of this role and re-derive its holders' columns once, at the end. |
-| [save](methods/save.md) | - |
+| [save](methods/save.md) | Menjalankan validasi anti-siklus clean() bila parent berubah sebelum menyimpan instance Role ke database. |
 | [set_level](methods/set_level.md) | Rewrite this role's rows for `app_name` as the fewest that resolve to `level`. |
 | [with_descendants](methods/with_descendants.md) | The primary key of each role in `pks` that exists, and of every role below them, at any depth. |
 
@@ -70,4 +70,4 @@ pemeriksaan akses mana pun.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model Role untuk mengurutkan daftar role berdasarkan name. |

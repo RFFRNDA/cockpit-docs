@@ -1,5 +1,7 @@
 # METHOD_CHOICES
 
+Daftar pilihan metode pembayaran meliputi Virtual Account, QRIS, kartu kredit, SWIFT, BI-FAST, dan e-wallet.
+
 ## Definition
 
 - **Type:** Attribute

@@ -25,6 +25,6 @@ Menambah divisi baru nanti cuma AlterField choices, no-op di Postgres.
 
 | Attribute | Description |
 | :--- | :--- |
-| [DESIGN](attributes/DESIGN.md) | - |
-| [RANTAI_PASOK](attributes/RANTAI_PASOK.md) | - |
-| [TREASURY](attributes/TREASURY.md) | - |
+| [DESIGN](attributes/DESIGN.md) | Pilihan divisi Design sebagai pemilik batch material. |
+| [RANTAI_PASOK](attributes/RANTAI_PASOK.md) | Pilihan divisi Rantai pasok sebagai pemilik batch material. |
+| [TREASURY](attributes/TREASURY.md) | Pilihan divisi Treasury sebagai pemilik batch material. |

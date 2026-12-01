@@ -1,5 +1,7 @@
 # HIGH
 
+Pilihan tingkat keparahan risiko tinggi (`'high'`, label `'Tinggi'`).
+
 ## Definition
 
 - **Type:** Attribute

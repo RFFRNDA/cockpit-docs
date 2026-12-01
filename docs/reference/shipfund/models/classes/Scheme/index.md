@@ -33,14 +33,14 @@ tidak mengimpor Django sama sekali. Yang disediakan tiap turunan cuma`perhitunga
 
 | Attribute | Description |
 | :--- | :--- |
-| [dibuat_pada](attributes/dibuat_pada.md) | - |
-| [HITUNG](attributes/HITUNG.md) | - |
+| [dibuat_pada](attributes/dibuat_pada.md) | Waktu pencatatan baris skema imbal hasil secara otomatis. |
+| [HITUNG](attributes/HITUNG.md) | Atribut kelas yang menunjuk kelas perhitungan di modul calculations pada setiap turunan konkret Scheme. |
 | [konkret](attributes/konkret.md) | Baris turunannya. Query pada `Scheme` mengembalikan baris basis, dan basis tidak tahu parameter apa pun -- semuanya tinggal di tabel anak. |
 | [perhitungan](attributes/perhitungan.md) | Kembaran baris ini di `calculations`, terisi parameternya. |
-| [tipe](attributes/tipe.md) | - |
+| [tipe](attributes/tipe.md) | Kode tipe skema yang disetel otomatis dari HITUNG.TIPE saat penyimpanan dan bersifat tidak dapat disunting. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [save](methods/save.md) | - |
+| [save](methods/save.md) | Mengisi kolom tipe dari HITUNG.TIPE apabila HITUNG terdefinisi sebelum menyimpan baris skema ke database. |

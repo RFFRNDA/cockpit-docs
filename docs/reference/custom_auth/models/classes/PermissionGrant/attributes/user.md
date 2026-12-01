@@ -1,5 +1,7 @@
 # user
 
+Relasi ForeignKey ke pengguna penerima pemberian atau pencabutan akses.
+
 ## Definition
 
 - **Type:** Attribute

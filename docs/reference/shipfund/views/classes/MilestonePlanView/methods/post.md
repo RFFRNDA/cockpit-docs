@@ -1,5 +1,7 @@
 # post
 
+Memeriksa izin perencana lewat refuse_unless_planner sebelum memproses pengiriman formulir milestone.
+
 ## Definition
 
 - **Type:** Method

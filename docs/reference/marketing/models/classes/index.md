@@ -3,19 +3,19 @@
 | Class | Description |
 | :--- | :--- |
 | [BodComment](BodComment/index.md) | A BoD comment on a request to the BoD. |
-| [BodRequest](BodRequest/index.md) | - |
-| [DocumentComment](DocumentComment/index.md) | - |
-| [MoM](MoM/index.md) | - |
-| [MoMAgenda](MoMAgenda/index.md) | - |
-| [Obstacle](Obstacle/index.md) | - |
+| [BodRequest](BodRequest/index.md) | Model permintaan persetujuan atau keputusan kepada Board of Directors (BoD) yang terkait dengan proyek Marketing. |
+| [DocumentComment](DocumentComment/index.md) | Model komentar pada dokumen terkait (RelatedDocument) proyek Marketing. |
+| [MoM](MoM/index.md) | Model Minutes of Meeting (MoM) yang mencatat judul, tanggal, lokasi, dan peserta rapat proyek Marketing. |
+| [MoMAgenda](MoMAgenda/index.md) | Model butir agenda 5W1H (what, why, who, when, how, how_much) di dalam satu MoM. |
+| [Obstacle](Obstacle/index.md) | Model kendala atau isu proyek Marketing beserta akar masalah, PIC, dampak, mitigasi, risiko biaya, dan status penyelesaiannya. |
 | [ObstacleComment](ObstacleComment/index.md) | A comment on an issue, from the team or from the BoD (`channel`), in the same shape as pinishi's. |
 | [Pic](Pic/index.md) | A team, division, or person without an account that can own an issue. |
-| [Project](Project/index.md) | - |
+| [Project](Project/index.md) | Model data utama proyek Marketing beserta kode, pelanggan, jadwal, nilai kontrak, tipe kapal, yard, dan chat Telegram. |
 | [ProjectAiReport](ProjectAiReport/index.md) | First app to subclass ai_core.AiReportBase (abstract) directly -- unlike localization.ProjectAiReport, which was kept standalone to avoid touching an existing table (see AI_AGENT_TARGET_ARCHITECTURE.md §5a), this is a brand new table so there's no migration risk. `payload` from the abstract base is left unused here in favor of the explicit warnings_data/insights_data columns, to keep the same query/admin ergonomics as localization.ProjectAiReport (e.g. filtering/searching a real JSONField column by name rather than reaching into a generic blob). |
 | [ProjectDiscussionMessage](ProjectDiscussionMessage/index.md) | Obrolan tim satu project di kartu Diskusi dashboard. |
-| [PurchasingPlan](PurchasingPlan/index.md) | - |
+| [PurchasingPlan](PurchasingPlan/index.md) | Model rencana pengadaan material proyek Marketing beserta urutan, tanggal mulai pengadaan, lead time, target, dan statusnya. |
 | [RelatedDocument](RelatedDocument/index.md) | A project document: an uploaded file, or a link when there is no file. |
 | [ShipType](ShipType/index.md) | What a project builds, e.g. "Floating Dock". |
-| [TaskPhase](TaskPhase/index.md) | - |
-| [TaskRegister](TaskRegister/index.md) | - |
+| [TaskPhase](TaskPhase/index.md) | Pilihan enum fase produksi warisan (PHASE1 hingga PHASE5) pada model TaskRegister. |
+| [TaskRegister](TaskRegister/index.md) | Model jadwal tugas dan milestone proyek Marketing beserta langkah flow pra-kontrak, PIC, tanggal rencana, dan tanggal aktual. |
 | [Yard](Yard/index.md) | A yard or site where a project's work happens; one project may use several. |

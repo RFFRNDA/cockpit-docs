@@ -1,5 +1,7 @@
 # entry_gone
 
+Penanda boolean apakah `APEntry` ikut terhapus karena tidak tersisa pembayaran apa pun di dalamnya.
+
 ## Definition
 
 - **Type:** Attribute

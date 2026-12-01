@@ -1,5 +1,7 @@
 # model
 
+Kelas model Campaign yang ditampilkan di katalog.
+
 ## Definition
 
 - **Type:** Attribute

@@ -21,13 +21,13 @@ What happened when is in the follow-ups; this holds only where things stand.
 
 | Attribute | Description |
 | :--- | :--- |
-| [expected_amount](attributes/expected_amount.md) | - |
-| [expected_on](attributes/expected_on.md) | - |
-| [invoice](attributes/invoice.md) | - |
-| [objects](attributes/objects.md) | - |
+| [expected_amount](attributes/expected_amount.md) | DecimalField opsional perkiraan nominal kas masuk menurut Treasury. |
+| [expected_on](attributes/expected_on.md) | DateField opsional perkiraan tanggal kas masuk menurut Treasury. |
+| [invoice](attributes/invoice.md) | OneToOneField (`DO_NOTHING`, `db_constraint=False`) ke `Invoice` melalui `move_id` ERP. |
+| [objects](attributes/objects.md) | Manager default `Collection` berbasis `GuardedQuerySet`. |
 | [paper_dates](attributes/paper_dates.md) | `[(paper key, label, date or None)]` for every paper of `CollectionPaper.PAPERS`, in that order. |
-| [person_in_charge](attributes/person_in_charge.md) | - |
-| [risk](attributes/risk.md) | - |
+| [person_in_charge](attributes/person_in_charge.md) | ForeignKey opsional (`SET_NULL`) ke model user penanggung jawab penagihan dokumen. |
+| [risk](attributes/risk.md) | CharField opsional pilihan `Collection.Risk` untuk tingkat risiko ketertagihan piutang. |
 
 ## Methods
 
@@ -39,5 +39,5 @@ What happened when is in the follow-ups; this holds only where things stand.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
-| `Risk` | - |
+| `Meta` | Konfigurasi check constraint agar `expected_on` wajib terisi jika `expected_amount` tidak kosong. |
+| `Risk` | Kelas `TextChoices` kategori risiko penagihan piutang (`PERFORMING`, `WATCH`, `DOUBTFUL`, `LOSS`). |

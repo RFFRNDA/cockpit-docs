@@ -1,5 +1,7 @@
 # sensitive
 
+BooleanField penanda akun sensitif yang dicentang peninjau dan dipertahankan lintas sinkronisasi.
+
 ## Definition
 
 - **Type:** Attribute

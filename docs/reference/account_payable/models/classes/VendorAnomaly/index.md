@@ -21,14 +21,14 @@ for, so it has no kinds yet. The vendor is the opening review's.
 
 | Attribute | Description |
 | :--- | :--- |
-| [closed_in](attributes/closed_in.md) | - |
-| [finding](attributes/finding.md) | - |
-| [objects](attributes/objects.md) | - |
-| [opened_in](attributes/opened_in.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [closed_in](attributes/closed_in.md) | Relasi opsional ke `VendorReview` yang menutup anomali, atau null selama anomali masih terbuka. |
+| [finding](attributes/finding.md) | Teks deskripsi temuan anomali vendor yang dicatat Treasury. |
+| [objects](attributes/objects.md) | Manager bawaan `VendorAnomaly` yang menggunakan `VendorAnomalyQuerySet`. |
+| [opened_in](attributes/opened_in.md) | Relasi foreign key ke `VendorReview` saat temuan anomali ini pertama kali dibuka. |
+| [vendor](attributes/vendor.md) | Properti yang mengembalikan `Vendor` pemilik anomali melalui `opened_in.vendor`. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `VendorAnomaly` untuk urutan `pk` dan constraint agar `finding` tidak kosong. |

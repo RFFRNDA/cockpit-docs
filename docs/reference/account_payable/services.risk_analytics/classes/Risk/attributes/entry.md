@@ -1,5 +1,7 @@
 # entry
 
+Instance `APEntry` yang dinilai skor risikonya.
+
 ## Definition
 
 - **Type:** Attribute

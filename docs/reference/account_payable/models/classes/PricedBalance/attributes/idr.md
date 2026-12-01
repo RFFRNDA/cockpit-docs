@@ -1,5 +1,7 @@
 # idr
 
+Nominal saldo dalam IDR setelah dikalikan kurs pada pin atau hari acuan, atau None jika kurs tidak tersedia.
+
 ## Definition
 
 - **Type:** Attribute

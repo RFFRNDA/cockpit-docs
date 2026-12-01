@@ -1,5 +1,7 @@
 # lines
 
+Tuple `PaymentBatchLine` yang akan dikeluarkan dari proposal saat AP terkait dihapus.
+
 ## Definition
 
 - **Type:** Attribute

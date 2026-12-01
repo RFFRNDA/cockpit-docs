@@ -1,5 +1,7 @@
 # MEDIUM
 
+Pilihan tingkat keparahan risiko sedang (`'medium'`, label `'Sedang'`).
+
 ## Definition
 
 - **Type:** Attribute

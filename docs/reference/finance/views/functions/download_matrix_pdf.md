@@ -1,5 +1,7 @@
 # download_matrix_pdf
 
+View untuk menyusun dan mengunduh Cost Center Financing Matrix terfilter dalam format PDF lanskap A4 (dalam miliar Rp).
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # port_name
 
+Nama pelabuhan keberangkatan standar milik supplier.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # TaskUpdateView
 
+UpdateView dengan TaskEvidenceMixin untuk memperbarui Task dan menambahkan berkas bukti.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class TaskUpdateView
 
 | Attribute | Description |
 | :--- | :--- |
-| [form_class](attributes/form_class.md) | - |
-| [model](attributes/model.md) | - |
+| [form_class](attributes/form_class.md) | Kelas form TaskForm yang digunakan untuk menyunting task dan mengunggah bukti. |
+| [model](attributes/model.md) | Model Task yang diperbarui oleh view ini. |

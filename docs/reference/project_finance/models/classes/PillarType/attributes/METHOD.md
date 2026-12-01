@@ -1,5 +1,7 @@
 # METHOD
 
+Pilihan pilar biaya `'METHOD'` dengan label `'Method'`.
+
 ## Definition
 
 - **Type:** Attribute

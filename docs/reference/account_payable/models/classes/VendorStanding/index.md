@@ -21,9 +21,9 @@ many of the invoices have no rate to rupiah and are in none of the three.
 
 | Attribute | Description |
 | :--- | :--- |
-| [no_rate](attributes/no_rate.md) | - |
-| [open_count](attributes/open_count.md) | - |
-| [paid](attributes/paid.md) | - |
-| [paid_count](attributes/paid_count.md) | - |
-| [remaining](attributes/remaining.md) | - |
-| [total](attributes/total.md) | - |
+| [no_rate](attributes/no_rate.md) | Jumlah AP vendor berstatus open atau paid yang tidak memiliki kurs ke rupiah dan tidak masuk ketiga total. |
+| [open_count](attributes/open_count.md) | Jumlah `APEntry` berstatus open milik vendor. |
+| [paid](attributes/paid.md) | Total nominal dalam rupiah yang sudah dibayarkan atas AP berstatus open dan paid milik vendor. |
+| [paid_count](attributes/paid_count.md) | Jumlah `APEntry` berstatus paid milik vendor. |
+| [remaining](attributes/remaining.md) | Total sisa nominal dalam rupiah yang masih harus dibayar atas AP open dan paid milik vendor. |
+| [total](attributes/total.md) | Total nilai tagihan awal dalam rupiah dari seluruh AP berstatus open dan paid milik vendor. |

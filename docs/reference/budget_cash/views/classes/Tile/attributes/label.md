@@ -1,5 +1,7 @@
 # label
 
+Judul label kotak KPI yang dibaca pengguna.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # project
 
+Relasi opsional ke Project tempat kendala tercatat.
+
 ## Definition
 
 - **Type:** Attribute

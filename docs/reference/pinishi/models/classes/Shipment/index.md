@@ -30,20 +30,20 @@ pengiriman dari dua, bukan separuh volumenya.
 
 | Attribute | Description |
 | :--- | :--- |
-| [actual_date](attributes/actual_date.md) | - |
-| [chain_percent](attributes/chain_percent.md) | - |
-| [has_arrived](attributes/has_arrived.md) | - |
-| [is_overdue](attributes/is_overdue.md) | - |
-| [note](attributes/note.md) | - |
-| [planned_date](attributes/planned_date.md) | - |
-| [procurement_path](attributes/procurement_path.md) | - |
-| [project_id](attributes/project_id.md) | - |
-| [purchasing_plan](attributes/purchasing_plan.md) | - |
-| [seq](attributes/seq.md) | - |
-| [stage_now](attributes/stage_now.md) | - |
+| [actual_date](attributes/actual_date.md) | Tanggal aktual kedatangan pengiriman material di galangan PT PAL. |
+| [chain_percent](attributes/chain_percent.md) | Properti yang menghitung persentase posisi progres rantai tahap pengiriman ini. |
+| [has_arrived](attributes/has_arrived.md) | Properti boolean yang bernilai benar apabila `actual_date` sudah terisi. |
+| [is_overdue](attributes/is_overdue.md) | Properti boolean yang menandakan pengiriman melewati tanggal pakai dan belum tiba. |
+| [note](attributes/note.md) | Catatan tambahan opsional mengenai pengiriman ini. |
+| [planned_date](attributes/planned_date.md) | Tanggal rencana perkiraan kedatangan (`ETA PAL`) pengiriman. |
+| [procurement_path](attributes/procurement_path.md) | Properti yang memanggil `purchasing_plan.shipment_path(self)` untuk merangkai status seluruh tahap pengiriman ini. |
+| [project_id](attributes/project_id.md) | Properti yang mengembalikan `project_id` dari `purchasing_plan` induknya. |
+| [purchasing_plan](attributes/purchasing_plan.md) | FK ke batch `PurchasingPlan` yang memiliki pengiriman ini. |
+| [seq](attributes/seq.md) | Nomor urut pengiriman di dalam satu batch material. |
+| [stage_now](attributes/stage_now.md) | Properti yang mengembalikan label tahap `BusinessProcess` yang sedang berjalan pada pengiriman ini. |
 | [use_label](attributes/use_label.md) | How the line under a batch target and the AI comparison name this shipment's own use date. |
-| [used_date](attributes/used_date.md) | - |
-| [used_target_date](attributes/used_target_date.md) | - |
+| [used_date](attributes/used_date.md) | Properti yang mengembalikan `used_target_date` pengiriman, atau `sequence_used_target_date` milik batch bila kosong. |
+| [used_target_date](attributes/used_target_date.md) | Tanggal target pemakaian khusus untuk pengiriman ini secara opsional. |
 
 ## Methods
 
@@ -55,4 +55,4 @@ pengiriman dari dua, bukan separuh volumenya.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang mengurutkan pengiriman menurut `seq` dan mewajibkan keunikan pasangan `purchasing_plan` dan `seq`. |

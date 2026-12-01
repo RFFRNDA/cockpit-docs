@@ -1,5 +1,7 @@
 # objects
 
+Manager default `Collection` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

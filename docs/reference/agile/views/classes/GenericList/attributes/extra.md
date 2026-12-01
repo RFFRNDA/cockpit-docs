@@ -1,5 +1,7 @@
 # extra
 
+Tuple deklarasi Column tambahan khusus milik model di antara identifier dan created_at.
+
 ## Definition
 
 - **Type:** Attribute

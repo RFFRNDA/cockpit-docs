@@ -1,5 +1,7 @@
 # what_isu
 
+Ringkasan pokok permasalahan atau isu kendala.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # replied_at
 
+Waktu pengiriman balasan yang dicatat otomatis.
+
 ## Definition
 
 - **Type:** Attribute

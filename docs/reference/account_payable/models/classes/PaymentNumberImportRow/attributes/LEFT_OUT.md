@@ -1,5 +1,7 @@
 # LEFT_OUT
 
+Tuple kode hasil bagi nomor yang dilewati (`SKIPPED`, `SAME_INSTALLMENT`, `REPEATED`).
+
 ## Definition
 
 - **Type:** Attribute

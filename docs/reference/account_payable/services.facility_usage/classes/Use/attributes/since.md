@@ -1,5 +1,7 @@
 # since
 
+Tanggal terbit dokumen atau pencairan BTD, atau None jika dianggap berlaku sejak awal.
+
 ## Definition
 
 - **Type:** Attribute

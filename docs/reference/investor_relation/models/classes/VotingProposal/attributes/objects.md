@@ -1,5 +1,7 @@
 # objects
 
+Manajer queryset kustom yang dibangun dari VotingProposalQuerySet.
+
 ## Definition
 
 - **Type:** Attribute

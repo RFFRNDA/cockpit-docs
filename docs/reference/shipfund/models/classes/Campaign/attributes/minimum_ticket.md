@@ -1,5 +1,7 @@
 # minimum_ticket
 
+Nominal penempatan dana minimum per transaksi order investor.
+
 ## Definition
 
 - **Type:** Attribute

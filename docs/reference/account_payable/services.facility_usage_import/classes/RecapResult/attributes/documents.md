@@ -1,5 +1,7 @@
 # documents
 
+Jumlah `FacilityUsageDocument` yang berhasil disimpan ke database.
+
 ## Definition
 
 - **Type:** Attribute

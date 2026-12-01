@@ -1,5 +1,7 @@
 # person
 
+Objek User pemilik atau penanggung jawab pekerjaan, atau None.
+
 ## Definition
 
 - **Type:** Attribute

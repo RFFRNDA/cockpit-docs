@@ -31,4 +31,4 @@ chip lain di panel yang sama.
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `CenterData` untuk center yang memiliki entri kas pada sisi `cost` atau `revenue` dengan logika OR. |

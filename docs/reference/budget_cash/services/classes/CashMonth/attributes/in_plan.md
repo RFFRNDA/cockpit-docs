@@ -1,5 +1,7 @@
 # in_plan
 
+Total rencana arus kas masuk pada bulan ini dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

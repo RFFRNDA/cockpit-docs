@@ -1,5 +1,7 @@
 # actual_date
 
+Tanggal penyelesaian aktual tahap workflow PO yang bersifat opsional.
+
 ## Definition
 
 - **Type:** Attribute

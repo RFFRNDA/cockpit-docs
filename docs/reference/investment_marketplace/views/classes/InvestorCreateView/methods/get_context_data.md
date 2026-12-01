@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan judul halaman `'Add New Investor Profile'` dan `mock_investor` ke context template.
+
 ## Definition
 
 - **Type:** Method

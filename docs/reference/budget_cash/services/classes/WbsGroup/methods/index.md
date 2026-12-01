@@ -2,4 +2,4 @@
 
 | Method | Description |
 | :--- | :--- |
-| [etc_by_month](etc_by_month.md) | - |
+| [etc_by_month](etc_by_month.md) | Menggabungkan sebaran `etc` bulanan dari seluruh `AccountRow` dalam kelompok WBS ini. |

@@ -1,5 +1,7 @@
 # dibuat_pada
 
+Waktu pembuatan catatan milestone secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

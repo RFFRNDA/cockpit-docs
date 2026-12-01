@@ -1,5 +1,7 @@
 # get_form_kwargs
 
+Menyisipkan campaign terkait ke argumen form untuk validasi bobot dan urutan.
+
 ## Definition
 
 - **Type:** Method

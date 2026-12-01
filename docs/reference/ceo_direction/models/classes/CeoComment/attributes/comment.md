@@ -1,5 +1,7 @@
 # comment
 
+Isi teks komentar CEO.
+
 ## Definition
 
 - **Type:** Attribute

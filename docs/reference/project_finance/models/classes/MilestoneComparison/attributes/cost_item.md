@@ -1,5 +1,7 @@
 # cost_item
 
+Instance `CostItem` yang dievaluasi perbandingannya.
+
 ## Definition
 
 - **Type:** Attribute

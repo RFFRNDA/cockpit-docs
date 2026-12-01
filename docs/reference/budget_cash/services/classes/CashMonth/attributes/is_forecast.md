@@ -1,5 +1,7 @@
 # is_forecast
 
+Penanda boolean apakah bulan ini termasuk bulan berjalan dan horizon prakiraan (`True`) atau histori aktual (`False`).
+
 ## Definition
 
 - **Type:** Attribute

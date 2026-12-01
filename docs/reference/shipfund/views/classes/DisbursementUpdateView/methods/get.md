@@ -1,5 +1,7 @@
 # get
 
+Memeriksa keterbukaan penyuntingan lewat _tertutup sebelum menampilkan formulir penyuntingan pencairan.
+
 ## Definition
 
 - **Type:** Method

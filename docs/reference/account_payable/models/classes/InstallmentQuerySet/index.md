@@ -1,5 +1,7 @@
 # InstallmentQuerySet
 
+QuerySet kustom untuk `Installment` yang menyaring status persetujuan, pembayaran, keterlibatan batch, dan anotasi status ERP maupun standing.
+
 ## Definition
 
 - **Type:** Class

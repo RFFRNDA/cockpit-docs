@@ -1,5 +1,7 @@
 # remainders
 
+Jumlah installment sisa baru yang dibuat saat penautan pembayaran posted.
+
 ## Definition
 
 - **Type:** Attribute

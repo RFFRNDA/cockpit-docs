@@ -1,5 +1,7 @@
 # BIDDING
 
+Tahap proses pelelangan atau bidding pengadaan.
+
 ## Definition
 
 - **Type:** Attribute

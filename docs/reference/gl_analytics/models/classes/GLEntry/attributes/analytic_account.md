@@ -1,5 +1,7 @@
 # analytic_account
 
+CharField opsional nama akun analitik dari ekspor GL.
+
 ## Definition
 
 - **Type:** Attribute

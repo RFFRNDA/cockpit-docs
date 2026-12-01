@@ -1,5 +1,7 @@
 # facility_start_date
 
+Tanggal mulai berlakunya fasilitas kredit proyek.
+
 ## Definition
 
 - **Type:** Attribute

@@ -21,14 +21,14 @@ its own takes a column here. `paper` is a key of `PAPERS`, checked by the form a
 
 | Attribute | Description |
 | :--- | :--- |
-| [collection](attributes/collection.md) | - |
-| [happened_on](attributes/happened_on.md) | - |
-| [objects](attributes/objects.md) | - |
-| [paper](attributes/paper.md) | - |
-| [PAPERS](attributes/PAPERS.md) | - |
+| [collection](attributes/collection.md) | ForeignKey (`CASCADE`) ke `Collection` pemilik catatan kelengkapan berkas penagihan. |
+| [happened_on](attributes/happened_on.md) | DateField tanggal berkas penagihan mencapai tahapan tersebut. |
+| [objects](attributes/objects.md) | Manager default `CollectionPaper` berbasis `GuardedQuerySet`. |
+| [paper](attributes/paper.md) | CharField kunci jenis berkas penagihan sesuai daftar `CollectionPaper.PAPERS`. |
+| [PAPERS](attributes/PAPERS.md) | Tuple pasangan `(key, label)` jenis berkas penagihan pelanggan (`tax_invoice`, `handover`, `received`). |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi urutan berdasarkan `collection` dan `paper` serta unique constraint per pasangan keduanya. |

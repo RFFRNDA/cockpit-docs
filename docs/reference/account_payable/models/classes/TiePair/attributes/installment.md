@@ -1,5 +1,7 @@
 # installment
 
+Instance `Installment` tujuan pada pasangan tautan yang disarankan.
+
 ## Definition
 
 - **Type:** Attribute

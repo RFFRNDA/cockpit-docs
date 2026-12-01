@@ -1,5 +1,7 @@
 # mitigation_action
 
+Teks tindakan mitigasi yang direkomendasikan untuk menindaklanjuti risiko proyek.
+
 ## Definition
 
 - **Type:** Attribute

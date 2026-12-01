@@ -1,5 +1,7 @@
 # kind
 
+CharField pilihan `Settlement.Kind` untuk jenis sumber penyelesaian atau pelunasan.
+
 ## Definition
 
 - **Type:** Attribute

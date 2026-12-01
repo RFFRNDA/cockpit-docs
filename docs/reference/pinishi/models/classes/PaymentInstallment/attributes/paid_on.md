@@ -1,5 +1,7 @@
 # paid_on
 
+Tanggal dilakukannya pembayaran cicilan.
+
 ## Definition
 
 - **Type:** Attribute

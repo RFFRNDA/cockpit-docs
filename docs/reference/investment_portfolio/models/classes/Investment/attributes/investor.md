@@ -1,5 +1,7 @@
 # investor
 
+Relasi ForeignKey ke `Investor` pemilik investasi.
+
 ## Definition
 
 - **Type:** Attribute

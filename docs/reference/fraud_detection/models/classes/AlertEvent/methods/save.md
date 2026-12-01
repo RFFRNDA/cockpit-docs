@@ -1,5 +1,7 @@
 # save
 
+Menolak penyimpanan ulang baris `AlertEvent` yang sudah ada (`ValidationError`) agar riwayat bersifat append-only.
+
 ## Definition
 
 - **Type:** Method

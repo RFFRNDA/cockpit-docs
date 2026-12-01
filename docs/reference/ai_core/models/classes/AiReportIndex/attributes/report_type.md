@@ -1,5 +1,7 @@
 # report_type
 
+Jenis laporan AI dengan nilai bawaan 'analysis'.
+
 ## Definition
 
 - **Type:** Attribute

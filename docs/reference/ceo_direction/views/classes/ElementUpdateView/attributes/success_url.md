@@ -1,5 +1,7 @@
 # success_url
 
+URL tujuan pengalihan ke halaman dashboard setelah pembaruan berhasil.
+
 ## Definition
 
 - **Type:** Attribute

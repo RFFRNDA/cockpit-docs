@@ -1,5 +1,7 @@
 # ElementDeleteView
 
+View berbasis kelas untuk menghapus `ShipElement`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,6 +16,6 @@ class ElementDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
-| [success_url](attributes/success_url.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [model](attributes/model.md) | Model target yang dihapus, yaitu `ShipElement`. |
+| [success_url](attributes/success_url.md) | URL tujuan setelah penghapusan, yaitu `monitoring:dashboard`. |
+| [template_name](attributes/template_name.md) | Template konfirmasi hapus elemen ('monitoring/element_confirm_delete.html'). |

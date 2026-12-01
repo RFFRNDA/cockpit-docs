@@ -1,5 +1,7 @@
 # response_text
 
+Isi teks jawaban terhadap pertanyaan investor.
+
 ## Definition
 
 - **Type:** Attribute

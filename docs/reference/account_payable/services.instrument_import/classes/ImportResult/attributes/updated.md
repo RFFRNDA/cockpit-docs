@@ -1,5 +1,7 @@
 # updated
 
+Jumlah `APEntry` yang diperbarui atau diadopsi dari sync ERP selama impor.
+
 ## Definition
 
 - **Type:** Attribute

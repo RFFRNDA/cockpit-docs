@@ -1,5 +1,7 @@
 # facility
 
+Relasi foreign key ke `finance.Facility` yang digunakan oleh metode pembayaran ini.
+
 ## Definition
 
 - **Type:** Attribute

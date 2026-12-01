@@ -1,5 +1,7 @@
 # MatrixDeleteView
 
+View endpoint untuk menghapus satu entri `VendorCandidateMatrix`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class MatrixDeleteView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Mengambil `VendorCandidateMatrix` berdasarkan `pk` lalu menghapusnya dari database. |

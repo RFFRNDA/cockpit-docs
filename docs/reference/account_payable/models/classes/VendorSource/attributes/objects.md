@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `VendorSource` yang menggunakan `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

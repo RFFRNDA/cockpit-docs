@@ -1,5 +1,7 @@
 # pillar
 
+CharField pilihan `PillarType` yang ditangani oleh template workflow ini.
+
 ## Definition
 
 - **Type:** Attribute

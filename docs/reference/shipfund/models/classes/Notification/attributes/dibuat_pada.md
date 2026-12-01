@@ -1,5 +1,7 @@
 # dibuat_pada
 
+Waktu pembuatan notifikasi secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

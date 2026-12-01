@@ -1,5 +1,7 @@
 # invoice_number
 
+Nomor unik identifikasi invoice vendor.
+
 ## Definition
 
 - **Type:** Attribute

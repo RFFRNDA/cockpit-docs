@@ -1,5 +1,7 @@
 # account
 
+Instance `ControlAccount` yang diwakili oleh baris ringkasan ini.
+
 ## Definition
 
 - **Type:** Attribute

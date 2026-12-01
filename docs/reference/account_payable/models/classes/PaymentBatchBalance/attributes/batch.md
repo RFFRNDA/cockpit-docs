@@ -1,5 +1,7 @@
 # batch
 
+Relasi foreign key ke `PaymentBatch` yang bersandar pada saldo ini.
+
 ## Definition
 
 - **Type:** Attribute

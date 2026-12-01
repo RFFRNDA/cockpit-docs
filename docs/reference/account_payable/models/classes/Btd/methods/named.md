@@ -1,5 +1,7 @@
 # named
 
+Method kelas untuk mencari atau membuat baris `Btd` dari teks nomor BTD yang dinormalisasi via `btd_key`.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # control_account
 
+ForeignKey (`CASCADE`) ke `ControlAccount` pemilik agregat bulanan ini.
+
 ## Definition
 
 - **Type:** Attribute

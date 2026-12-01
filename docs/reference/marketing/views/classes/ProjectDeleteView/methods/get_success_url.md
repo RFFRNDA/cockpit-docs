@@ -1,5 +1,7 @@
 # get_success_url
 
+Mengembalikan URL halaman utama dashboard Marketing karena proyek tujuannya telah dihapus.
+
 ## Definition
 
 - **Type:** Method

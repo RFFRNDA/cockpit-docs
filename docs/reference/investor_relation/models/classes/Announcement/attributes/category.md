@@ -1,5 +1,7 @@
 # category
 
+Kategori pengumuman sesuai pilihan pada CATEGORY_CHOICES.
+
 ## Definition
 
 - **Type:** Attribute

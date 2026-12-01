@@ -1,5 +1,7 @@
 # laba_rencana
 
+Proyeksi laba proyek yang menjadi dasar seluruh perhitungan skenario pada halaman investor.
+
 ## Definition
 
 - **Type:** Attribute

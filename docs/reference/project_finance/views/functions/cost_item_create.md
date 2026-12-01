@@ -1,5 +1,7 @@
 # cost_item_create
 
+View CRUD untuk menambahkan `CostItem` baru ke suatu proyek melalui `CostItemForm`.
+
 ## Definition
 
 - **Type:** Function

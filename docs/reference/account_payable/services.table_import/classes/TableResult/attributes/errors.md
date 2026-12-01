@@ -1,5 +1,7 @@
 # errors
 
+Daftar tuple `(nomor baris Excel atau None, pesan error)` selama pembacaan atau validasi.
+
 ## Definition
 
 - **Type:** Attribute

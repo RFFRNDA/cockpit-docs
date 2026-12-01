@@ -1,5 +1,7 @@
 # group
 
+Nama project Scrum atau nama papan Kanban tempat item berada.
+
 ## Definition
 
 - **Type:** Attribute

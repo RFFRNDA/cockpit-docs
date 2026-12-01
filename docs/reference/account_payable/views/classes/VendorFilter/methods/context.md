@@ -1,5 +1,7 @@
 # context
 
+Menyertakan nama vendor terpilih dan pesan kosong ke konteks tampilan chip filter vendor.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # po
 
+Relasi ForeignKey ke `PurchaseOrder` yang dirujuk dokumen ini.
+
 ## Definition
 
 - **Type:** Attribute

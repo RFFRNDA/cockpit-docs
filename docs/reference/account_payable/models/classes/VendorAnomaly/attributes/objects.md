@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `VendorAnomaly` yang menggunakan `VendorAnomalyQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

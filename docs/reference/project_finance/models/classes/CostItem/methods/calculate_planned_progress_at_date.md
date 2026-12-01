@@ -1,5 +1,7 @@
 # calculate_planned_progress_at_date
 
+Menghitung persentase progres rencana kumulatif (0.0 sampai 100.0) pada `target_date` berdasarkan distribusi bobot node workflow.
+
 ## Definition
 
 - **Type:** Method

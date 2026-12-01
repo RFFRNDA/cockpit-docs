@@ -16,12 +16,12 @@ class CardEvidence
 
 | Attribute | Description |
 | :--- | :--- |
-| [author](attributes/author.md) | - |
-| [body](attributes/body.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [issue](attributes/issue.md) | - |
-| [mentor](attributes/mentor.md) | - |
-| [reply_to](attributes/reply_to.md) | - |
+| [author](attributes/author.md) | Relasi ke pengguna yang menulis pos bukti kerja atau balasan. |
+| [body](attributes/body.md) | Isi teks keterangan bukti kerja atau balasan. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan pos bukti kerja yang diisi otomatis. |
+| [issue](attributes/issue.md) | Relasi ke Issue Kanban tempat bukti kerja ditulis. |
+| [mentor](attributes/mentor.md) | Relasi opsional ke pengguna mentor yang dimintai bantuan pada pos ini. |
+| [reply_to](attributes/reply_to.md) | Relasi opsional ke pos CardEvidence utama jika entri ini merupakan balasan. |
 
 ## Methods
 
@@ -33,4 +33,4 @@ class CardEvidence
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model untuk mengurutkan pos bukti berdasarkan created_at dan id. |

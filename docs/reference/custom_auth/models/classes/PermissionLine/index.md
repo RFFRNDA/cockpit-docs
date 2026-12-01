@@ -31,22 +31,22 @@ basi.
 
 | Attribute | Description |
 | :--- | :--- |
-| [action](attributes/action.md) | - |
-| [app](attributes/app.md) | - |
-| [effect](attributes/effect.md) | - |
+| [action](attributes/action.md) | Jenis aksi RBAC pada baris izin (view, add, change, delete, atau edit). |
+| [app](attributes/app.md) | Nama modul aplikasi yang diatur baris izin, atau '*' untuk mencakup seluruh modul. |
+| [effect](attributes/effect.md) | Efek baris izin berupa allow untuk membuka akses atau deny untuk menutup akses. |
 | [key](attributes/key.md) | The row's key as code names it: 'pinishi.issues', or 'pinishi' for the whole module. |
-| [scope](attributes/scope.md) | - |
+| [scope](attributes/scope.md) | Nama sub-bagian atau tab di dalam modul, atau string kosong untuk berlaku bagi seluruh modul. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
 | [by_key](methods/by_key.md) | `lines` as a map from key to the lines on it, in the order given: the shape `can()` reads. |
-| [clean](methods/clean.md) | - |
+| [clean](methods/clean.md) | Memvalidasi bahwa kombinasi app dan scope terdaftar di custom_auth.scopes apabila scope diisi. |
 | [key_fields](methods/key_fields.md) | Lookup kwargs for the rows on exactly `key`: `rows.filter(**PermissionLine.key_fields(key))`. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model abstrak PermissionLine dengan abstract = True agar tidak membentuk tabel database sendiri. |

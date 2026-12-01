@@ -1,5 +1,7 @@
 # searched_at
 
+Timestamp waktu dilakukannya pencarian.
+
 ## Definition
 
 - **Type:** Attribute

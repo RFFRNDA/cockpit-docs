@@ -1,5 +1,7 @@
 # import_monitoring.models
 
+Model pemantauan impor yang meliputi master supplier, PO impor dan jadwal tahapannya, progres fabrikasi, kontrol dokumen, deklarasi PIB, log penerimaan gudang, dan antrean notifikasi.
+
 ## Definition
 
 - **Type:** Module
@@ -23,5 +25,5 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| [LAST_STAGE](attributes/LAST_STAGE.md) | - |
-| [STAGES](attributes/STAGES.md) | - |
+| [LAST_STAGE](attributes/LAST_STAGE.md) | Indeks tahap terakhir pada tuple `STAGES`. |
+| [STAGES](attributes/STAGES.md) | Tuple urutan nama tahapan workflow yang dilalui setiap `PurchaseOrder` impor. |

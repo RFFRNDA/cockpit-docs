@@ -1,5 +1,7 @@
 # code
 
+Kode unik identifikasi proyek pada kamus proyek `account_payable`.
+
 ## Definition
 
 - **Type:** Attribute

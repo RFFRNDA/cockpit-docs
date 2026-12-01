@@ -1,5 +1,7 @@
 # post
 
+Memvalidasi input nominal PO dan pengajuan, mencari Project serta CreditFacility opsional, lalu menyimpan PurchaseOrderFinance berstatus REQUESTED.
+
 ## Definition
 
 - **Type:** Method

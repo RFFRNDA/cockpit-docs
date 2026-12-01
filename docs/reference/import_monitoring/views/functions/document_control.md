@@ -1,5 +1,7 @@
 # document_control
 
+Merender halaman kontrol dokumen impor pada template `import_monitoring/document_control.html`.
+
 ## Definition
 
 - **Type:** Function

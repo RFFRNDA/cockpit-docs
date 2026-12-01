@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan `mock_investor` dari sesi aktif ke dalam context template daftar admin campaign.
+
 ## Definition
 
 - **Type:** Method

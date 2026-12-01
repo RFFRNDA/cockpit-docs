@@ -1,5 +1,7 @@
 # facts
 
+Kamus data pelengkap yang disubstitusikan ke template `WHY[result]`.
+
 ## Definition
 
 - **Type:** Attribute

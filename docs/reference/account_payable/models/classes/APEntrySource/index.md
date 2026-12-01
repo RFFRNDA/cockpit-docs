@@ -32,10 +32,10 @@ APs it could not key, which keep theirs (`APEntryQuerySet.imported`).
 
 | Attribute | Description |
 | :--- | :--- |
-| [entry](attributes/entry.md) | - |
+| [entry](attributes/entry.md) | Relasi foreign key ke `APEntry` yang memegang klaim sumber tagihan vendor atau penanda impor lama. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `APEntrySource` yang menjaga keunikan pasangan `source_table` dan `source_id`. |

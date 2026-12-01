@@ -1,5 +1,7 @@
 # triggered_by
 
+Identitas pemicu eksekusi proses sinkronisasi.
+
 ## Definition
 
 - **Type:** Attribute

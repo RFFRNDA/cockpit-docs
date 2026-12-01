@@ -1,5 +1,7 @@
 # BugDeleteView
 
+DeleteView untuk menghapus satu instance Bug.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class BugDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
+| [model](attributes/model.md) | Model Bug yang dihapus oleh view ini. |

@@ -1,5 +1,7 @@
 # uploaded_at
 
+Waktu pengunggahan dokumen secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

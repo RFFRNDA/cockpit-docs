@@ -1,5 +1,7 @@
 # SPEC_LOCK
 
+Pilihan tahap pengadaan `'Spec Lock'`.
+
 ## Definition
 
 - **Type:** Attribute

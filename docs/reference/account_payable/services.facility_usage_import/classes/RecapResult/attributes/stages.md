@@ -1,5 +1,7 @@
 # stages
 
+Jumlah `UpasStage` yang berhasil disimpan ke database.
+
 ## Definition
 
 - **Type:** Attribute

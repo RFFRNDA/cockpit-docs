@@ -1,5 +1,7 @@
 # add_workflow_node
 
+Endpoint POST JSON untuk menambah atau memperbarui `WorkflowNode` beserta `WorkflowTask`-nya pada workflow milik satu `CostItem`.
+
 ## Definition
 
 - **Type:** Function

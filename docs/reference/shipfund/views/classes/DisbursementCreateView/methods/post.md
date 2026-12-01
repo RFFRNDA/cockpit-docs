@@ -1,5 +1,7 @@
 # post
 
+Mengarahkan keluar lewat _sudah_diajukan bila pencairan sudah pernah dibuat, atau memproses pengiriman form pengajuan pencairan.
+
 ## Definition
 
 - **Type:** Method

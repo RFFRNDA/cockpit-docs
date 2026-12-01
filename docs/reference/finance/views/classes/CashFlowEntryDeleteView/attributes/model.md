@@ -1,5 +1,7 @@
 # model
 
+Model Django target yang dihapus oleh `CashFlowEntryDeleteView` (`CashFlowEntry`).
+
 ## Definition
 
 - **Type:** Attribute

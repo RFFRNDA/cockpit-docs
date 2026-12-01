@@ -16,4 +16,4 @@ class ConsolidatedTask
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi proxy model terhadap TaskRegister dengan app_label national_consolidator. |

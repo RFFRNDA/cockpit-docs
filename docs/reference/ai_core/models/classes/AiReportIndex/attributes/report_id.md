@@ -1,5 +1,7 @@
 # report_id
 
+Primary key laporan pada tabel model laporan masing-masing aplikasi.
+
 ## Definition
 
 - **Type:** Attribute

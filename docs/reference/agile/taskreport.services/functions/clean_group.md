@@ -1,5 +1,7 @@
 # clean_group
 
+Menormalisasi parameter group agar tetap valid dalam GROUPS dengan bawaan EVERYONE.
+
 ## Definition
 
 - **Type:** Function

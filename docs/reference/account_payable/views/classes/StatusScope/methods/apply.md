@@ -1,5 +1,7 @@
 # apply
 
+Menyaring queryset `APEntry` berdasarkan `payment_status` yang dipetakan oleh pilihan `STATUS_PICKS`.
+
 ## Definition
 
 - **Type:** Method

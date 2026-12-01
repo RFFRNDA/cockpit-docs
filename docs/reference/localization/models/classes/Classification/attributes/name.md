@@ -1,5 +1,7 @@
 # name
 
+Nama badan klasifikasi kapal.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # get_context_data
 
+Menyetel list_url pada konteks ke rute agile:story_list.
+
 ## Definition
 
 - **Type:** Method

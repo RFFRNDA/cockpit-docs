@@ -1,5 +1,7 @@
 # stage
 
+Tahapan pengadaan (`ProcurementStage`) yang diwakili oleh grup ini.
+
 ## Definition
 
 - **Type:** Attribute

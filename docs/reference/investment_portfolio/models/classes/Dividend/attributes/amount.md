@@ -1,5 +1,7 @@
 # amount
 
+Nominal dividen yang dicatat untuk investor.
+
 ## Definition
 
 - **Type:** Attribute

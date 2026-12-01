@@ -22,11 +22,11 @@ out; this is the counterpart of an `ErpPayment` in a paid state. Made by`Install
 
 | Attribute | Description |
 | :--- | :--- |
-| [created_at](attributes/created_at.md) | - |
-| [installment](attributes/installment.md) | - |
-| [note](attributes/note.md) | - |
-| [paid_on](attributes/paid_on.md) | - |
-| [recorded_by](attributes/recorded_by.md) | - |
+| [created_at](attributes/created_at.md) | Timestamp saat catatan pembayaran manual ini dibuat. |
+| [installment](attributes/installment.md) | Relasi one-to-one ke `Installment` yang dicatat sudah dibayar di luar ERP. |
+| [note](attributes/note.md) | Catatan keterangan opsional untuk pembayaran manual di luar ERP. |
+| [paid_on](attributes/paid_on.md) | Tanggal pembayaran aktual dilakukan menurut pencatatan Treasury. |
+| [recorded_by](attributes/recorded_by.md) | Relasi foreign key ke pengguna Treasury yang mencatat pembayaran manual. |
 
 ## Methods
 

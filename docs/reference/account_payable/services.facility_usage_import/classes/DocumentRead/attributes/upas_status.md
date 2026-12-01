@@ -1,5 +1,7 @@
 # upas_status
 
+Teks status UPAS dokumen dari kolom `Status UPAS`.
+
 ## Definition
 
 - **Type:** Attribute

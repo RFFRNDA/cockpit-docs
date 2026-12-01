@@ -1,5 +1,7 @@
 # how_mitigasi
 
+Rencana mitigasi atau penyelesaian kendala.
+
 ## Definition
 
 - **Type:** Attribute

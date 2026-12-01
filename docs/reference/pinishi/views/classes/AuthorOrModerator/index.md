@@ -22,4 +22,4 @@ the module through, and the issue tracker drew delete for `can_delete`.
 
 | Method | Description |
 | :--- | :--- |
-| [moderates](methods/moderates.md) | - |
+| [moderates](methods/moderates.md) | Mengembalikan kebenaran apakah `user` memiliki izin hapus pada scope rute komentar yang sedang diakses. |

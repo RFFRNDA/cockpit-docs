@@ -1,5 +1,7 @@
 # displaces
 
+Tuple `ErpPayment` belum posted yang tautan otomatisnya ke `installment` akan digantikan oleh pembayaran posted ini.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `HeldErpPayment` yang menggunakan `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

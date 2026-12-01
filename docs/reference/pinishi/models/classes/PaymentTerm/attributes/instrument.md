@@ -1,5 +1,7 @@
 # instrument
 
+Instrumen pembayaran yang digunakan pada bagian termin ini berdasarkan `PaymentInstrument`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # is_bank_vendor
 
+Memeriksa apakah nama vendor tergolong bank berdasarkan kata `BANK`/`BANKS` atau daftar singkatan bank tertentu.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # concentration_dashboard
 
+Mengembalikan data analisis konsentrasi Pareto vendor dari `VendorAnalyticsService.vendor_concentration()`.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # level_6_vendors
 
+View analitik GL Level 6 untuk mengurutkan vendor berdasarkan total pembayaran debit, frekuensi entri, dan rata-rata nilai transaksi.
+
 ## Definition
 
 - **Type:** Function

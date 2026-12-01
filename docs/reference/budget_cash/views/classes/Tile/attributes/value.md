@@ -1,5 +1,7 @@
 # value
 
+Nilai utama terformat yang ditampilkan pada kotak KPI.
+
 ## Definition
 
 - **Type:** Attribute

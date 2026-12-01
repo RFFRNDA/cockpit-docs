@@ -1,5 +1,7 @@
 # desc
 
+Deskripsi ringkas yang ditampilkan di kepala halaman daftar generik.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # dashboard
 
+View dashboard CEO Direction yang menginisialisasi lifecycle, mempaginasi elemen, serta menghitung total anggaran dan rasio status kesehatan.
+
 ## Definition
 
 - **Type:** Function

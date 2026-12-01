@@ -1,5 +1,7 @@
 # is_paid
 
+Properti boolean yang bernilai benar ketika `state` pembayaran ini berstatus `PAID_STATE`.
+
 ## Definition
 
 - **Type:** Attribute

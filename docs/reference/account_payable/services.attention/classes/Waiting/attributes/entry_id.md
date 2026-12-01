@@ -1,5 +1,7 @@
 # entry_id
 
+ID `APEntry` tujuan tautan halaman AP, atau None jika belum memiliki AP.
+
 ## Definition
 
 - **Type:** Attribute

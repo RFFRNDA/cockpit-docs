@@ -1,5 +1,7 @@
 # is_completed
 
+Penanda boolean apakah task sudah selesai dengan bawaan False.
+
 ## Definition
 
 - **Type:** Attribute

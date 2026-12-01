@@ -1,5 +1,7 @@
 # tanggal
 
+Tanggal dibuatnya penempatan dana order.
+
 ## Definition
 
 - **Type:** Attribute

@@ -16,7 +16,7 @@ class DerivedInstallments
 
 | Attribute | Description |
 | :--- | :--- |
-| [created](attributes/created.md) | - |
-| [linked](attributes/linked.md) | - |
-| [resized](attributes/resized.md) | - |
-| [skipped](attributes/skipped.md) | - |
+| [created](attributes/created.md) | Jumlah `Installment` baru yang dibuat otomatis dari pembayaran ERP aktif. |
+| [linked](attributes/linked.md) | Jumlah `ErpPayment` yang berhasil ditautkan ke `Installment` bebas bernominal sama. |
+| [resized](attributes/resized.md) | Jumlah `Installment` cerminan pembayaran ERP yang ukurannya diubah mengikuti nominal baru pembayarannya. |
+| [skipped](attributes/skipped.md) | Jumlah `ErpPayment` yang dilewati karena tidak ada ruang atau sudah dibuatkan cerminan sebelumnya. |

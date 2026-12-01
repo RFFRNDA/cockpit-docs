@@ -1,5 +1,7 @@
 # groups
 
+Daftar `WbsGroup` yang mengelompokkan baris IPP dan wadah `unallocated_wbs` per WBS.
+
 ## Definition
 
 - **Type:** Attribute

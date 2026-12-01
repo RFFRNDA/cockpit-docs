@@ -1,5 +1,7 @@
 # count
 
+Jumlah dokumen `ErpPayment` pada status `state`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -21,9 +21,9 @@ proposals that rest on the same row.
 
 | Attribute | Description |
 | :--- | :--- |
-| [carried](attributes/carried.md) | - |
-| [idr](attributes/idr.md) | - |
-| [rate](attributes/rate.md) | - |
-| [rate_day](attributes/rate_day.md) | - |
-| [row](attributes/row.md) | - |
-| [shared](attributes/shared.md) | - |
+| [carried](attributes/carried.md) | Penanda boolean apakah saldo berasal dari tanggal penulisan yang berbeda dari hari acuan proposal. |
+| [idr](attributes/idr.md) | Nominal saldo dalam IDR setelah dikalikan kurs pada pin atau hari acuan, atau None jika kurs tidak tersedia. |
+| [rate](attributes/rate.md) | Nilai kurs IDR per unit mata uang asing yang digunakan, atau None untuk IDR maupun mata uang tanpa kurs. |
+| [rate_day](attributes/rate_day.md) | Tanggal kurs yang dipakai pada saldo draft, atau None untuk IDR, mata uang tanpa kurs, atau saldo yang sudah dipin. |
+| [row](attributes/row.md) | Instance `finance.OpeningBalance` sumber saldo kas yang dinilai. |
+| [shared](attributes/shared.md) | Daftar label proposal lain yang juga memakai baris `OpeningBalance` yang sama. |

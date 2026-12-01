@@ -1,5 +1,7 @@
 # IN_PRODUCTION
 
+Pilihan tahap pengadaan `'In Production'`.
+
 ## Definition
 
 - **Type:** Attribute

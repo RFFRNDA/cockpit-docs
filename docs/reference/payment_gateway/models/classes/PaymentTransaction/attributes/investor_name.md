@@ -1,5 +1,7 @@
 # investor_name
 
+Nama investor yang terlibat dalam transaksi apabila ada.
+
 ## Definition
 
 - **Type:** Attribute

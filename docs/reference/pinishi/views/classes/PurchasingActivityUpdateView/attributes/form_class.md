@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form pembaruan aktivitas pengadaan (`PurchasingActivityForm`).
+
 ## Definition
 
 - **Type:** Attribute

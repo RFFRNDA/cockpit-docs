@@ -1,5 +1,7 @@
 # user
 
+Relasi OneToOne opsional ke model user autentikasi Django.
+
 ## Definition
 
 - **Type:** Attribute

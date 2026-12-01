@@ -22,13 +22,13 @@ society codes inside the text read "COLREGs" as a Lloyd's Register rule.
 
 | Attribute | Description |
 | :--- | :--- |
-| [category](attributes/category.md) | - |
-| [CATEGORY_CHOICES](attributes/CATEGORY_CHOICES.md) | - |
-| [name](attributes/name.md) | - |
-| [part_no](attributes/part_no.md) | - |
-| [required_societies](attributes/required_societies.md) | - |
-| [specification](attributes/specification.md) | - |
-| [unit_of_measure](attributes/unit_of_measure.md) | - |
+| [category](attributes/category.md) | Kode kategori komponen sesuai `CATEGORY_CHOICES` dengan bawaan `'HULL'`. |
+| [CATEGORY_CHOICES](attributes/CATEGORY_CHOICES.md) | Daftar pilihan kategori rekayasa komponen pada `MaterialCatalog`. |
+| [name](attributes/name.md) | Nama standar komponen atau material pada katalog teknik. |
+| [part_no](attributes/part_no.md) | Nomor komponen atau kode unik IMPA/ISSA maupun ID galangan. |
+| [required_societies](attributes/required_societies.md) | Relasi many-to-many ke `ClassSociety` melalui `MaterialClassRequirement`. |
+| [specification](attributes/specification.md) | Uraian spesifikasi teknis bebas seperti dimensi, bobot, dan grade material. |
+| [unit_of_measure](attributes/unit_of_measure.md) | Satuan pengukuran komponen pada katalog dengan bawaan `'pcs'`. |
 
 ## Nested Classes
 

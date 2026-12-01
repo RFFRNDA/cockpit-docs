@@ -1,5 +1,7 @@
 # event
 
+Jenis peristiwa pemicu notifikasi berdasarkan Notification.Event.
+
 ## Definition
 
 - **Type:** Attribute

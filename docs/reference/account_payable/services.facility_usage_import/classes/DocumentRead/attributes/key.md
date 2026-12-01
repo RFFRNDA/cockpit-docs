@@ -1,5 +1,7 @@
 # key
 
+Properti yang mengembalikan pasangan `(product, document_key(number))` sebagai identitas unik dokumen dalam satu impor.
+
 ## Definition
 
 - **Type:** Attribute

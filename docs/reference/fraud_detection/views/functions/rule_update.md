@@ -1,5 +1,7 @@
 # rule_update
 
+View POST untuk memvalidasi `RuleSettingsForm`, menyimpan perubahan `RuleSetting`, dan mencatat jejaknya di `SettingChange`.
+
 ## Definition
 
 - **Type:** Function

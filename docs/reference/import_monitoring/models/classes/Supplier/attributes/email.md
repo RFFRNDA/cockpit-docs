@@ -1,5 +1,7 @@
 # email
 
+Alamat email kontak utama supplier.
+
 ## Definition
 
 - **Type:** Attribute

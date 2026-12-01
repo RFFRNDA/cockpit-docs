@@ -1,5 +1,7 @@
 # kyc
 
+Status verifikasi KYC investor sesuai pilihan pada KYC_CHOICES.
+
 ## Definition
 
 - **Type:** Attribute

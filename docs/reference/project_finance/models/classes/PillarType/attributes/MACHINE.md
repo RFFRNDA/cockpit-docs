@@ -1,5 +1,7 @@
 # MACHINE
 
+Pilihan pilar biaya `'MACHINE'` dengan label `'Machine'`.
+
 ## Definition
 
 - **Type:** Attribute

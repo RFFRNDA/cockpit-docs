@@ -1,5 +1,7 @@
 # kind
 
+Kode jenis langkah riwayat (`CREATED`, `FINALIZED`, `ANSWERED`, atau jenis `PaymentBatchEvent`).
+
 ## Definition
 
 - **Type:** Attribute

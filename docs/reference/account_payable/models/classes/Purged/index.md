@@ -16,5 +16,5 @@ class Purged
 
 | Attribute | Description |
 | :--- | :--- |
-| [entry_gone](attributes/entry_gone.md) | - |
-| [payments](attributes/payments.md) | - |
+| [entry_gone](attributes/entry_gone.md) | Penanda boolean apakah `APEntry` ikut terhapus karena tidak tersisa pembayaran apa pun di dalamnya. |
+| [payments](attributes/payments.md) | Frozenset berisi ERP `payment_id` dari seluruh pembayaran yang dikeluarkan dari ledger oleh `purge_unpayable`. |

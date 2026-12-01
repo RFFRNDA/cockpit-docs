@@ -21,17 +21,17 @@ the work groups, and a name met again on the next ship is classed already.`sourc
 
 | Attribute | Description |
 | :--- | :--- |
-| [component](attributes/component.md) | - |
-| [confirmed](attributes/confirmed.md) | - |
-| [key](attributes/key.md) | - |
-| [lead_class](attributes/lead_class.md) | - |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
-| [source](attributes/source.md) | - |
-| [SOURCE_CHOICES](attributes/SOURCE_CHOICES.md) | - |
-| [SOURCE_LLM](attributes/SOURCE_LLM.md) | - |
-| [SOURCE_SCM](attributes/SOURCE_SCM.md) | - |
-| [updated_at](attributes/updated_at.md) | - |
+| [component](attributes/component.md) | Jenis komponen kapal sesuai `ComponentType` untuk nama work group ini. |
+| [confirmed](attributes/confirmed.md) | Properti boolean yang bernilai True jika `source` sama dengan `SOURCE_SCM`. |
+| [key](attributes/key.md) | Kunci ternormalisasi unik hasil `key_of(name)` sebagai identitas nama work group. |
+| [lead_class](attributes/lead_class.md) | Kelas lead time dari `LeadClass` yang ditetapkan untuk nama work group ini. |
+| [name](attributes/name.md) | Nama work group asli saat pertama kali dicatat. |
+| [objects](attributes/objects.md) | Manager model berbasis `GuardedQuerySet` untuk kueri `WorkGroupClass`. |
+| [source](attributes/source.md) | Asal klasifikasi aktif saat ini sesuai `SOURCE_CHOICES`. |
+| [SOURCE_CHOICES](attributes/SOURCE_CHOICES.md) | Daftar pilihan asal klasifikasi work group antara usulan LLM dan pengesahan SCM. |
+| [SOURCE_LLM](attributes/SOURCE_LLM.md) | Konstanta nilai sumber `'llm'` untuk klasifikasi usulan model bahasa. |
+| [SOURCE_SCM](attributes/SOURCE_SCM.md) | Konstanta nilai sumber `'scm'` untuk klasifikasi yang disahkan SCM. |
+| [updated_at](attributes/updated_at.md) | Timestamp pembaruan terakhir klasifikasi nama work group. |
 
 ## Methods
 

@@ -1,5 +1,7 @@
 # comments
 
+Catatan atau komentar opsional dari pihak yang menyetujui pembayaran.
+
 ## Definition
 
 - **Type:** Attribute

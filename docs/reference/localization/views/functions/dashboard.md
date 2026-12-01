@@ -1,5 +1,7 @@
 # dashboard
 
+View utama dashboard proyek Localization yang memuat task register, purchasing plan, obstacle dengan pencarian/filter PIC, dan permintaan BoD.
+
 ## Definition
 
 - **Type:** Function

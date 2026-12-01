@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp waktu dibuatnya catatan progres supplier.
+
 ## Definition
 
 - **Type:** Attribute

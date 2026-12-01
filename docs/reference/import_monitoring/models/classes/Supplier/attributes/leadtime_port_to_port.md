@@ -1,5 +1,7 @@
 # leadtime_port_to_port
 
+Estimasi lead time pengiriman antar-pelabuhan dalam satuan hari.
+
 ## Definition
 
 - **Type:** Attribute

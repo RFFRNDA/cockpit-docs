@@ -1,5 +1,7 @@
 # decided_at
 
+Timestamp saat keputusan pemisahan pasangan vendor dicatat.
+
 ## Definition
 
 - **Type:** Attribute

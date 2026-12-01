@@ -2,5 +2,5 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [IMPORT](IMPORT.md) | - | - |
-| [LOCAL](LOCAL.md) | - | - |
+| [IMPORT](IMPORT.md) | - | Pilihan asal pengadaan impor (`Impor`). |
+| [LOCAL](LOCAL.md) | - | Pilihan asal pengadaan dalam negeri (`Lokal`). |

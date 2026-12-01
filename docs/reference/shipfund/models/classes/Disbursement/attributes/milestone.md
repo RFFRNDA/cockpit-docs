@@ -1,5 +1,7 @@
 # milestone
 
+Relasi OneToOneField ke Milestone terverifikasi yang menjadi dasar pengajuan pencairan.
+
 ## Definition
 
 - **Type:** Attribute

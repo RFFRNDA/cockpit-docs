@@ -1,5 +1,7 @@
 # carried
 
+Penanda boolean apakah saldo berasal dari tanggal penulisan yang berbeda dari hari acuan proposal.
+
 ## Definition
 
 - **Type:** Attribute

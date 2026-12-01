@@ -1,5 +1,7 @@
 # process_type
 
+Tahap proses pengadaan berdasarkan pilihan `BusinessProcess`.
+
 ## Definition
 
 - **Type:** Attribute

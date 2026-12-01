@@ -1,5 +1,7 @@
 # get
 
+Memeriksa hak sunting melalui _refuse_if_closed lalu merender PaketCampaignForm untuk membuat atau menyunting campaign.
+
 ## Definition
 
 - **Type:** Method

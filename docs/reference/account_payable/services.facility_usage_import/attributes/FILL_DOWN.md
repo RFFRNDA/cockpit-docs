@@ -1,5 +1,7 @@
 # FILL_DOWN
 
+Daftar nama kolom header untuk `DOCUMENT_FIELDS` yang diisi turun saat membaca sel gabungan.
+
 ## Definition
 
 - **Type:** Attribute

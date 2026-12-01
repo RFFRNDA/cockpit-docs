@@ -1,5 +1,7 @@
 # month
 
+Objek `date` tanggal 1 bulan yang diwakili entri kas bulanan ini.
+
 ## Definition
 
 - **Type:** Attribute

@@ -25,11 +25,11 @@ The answer "two" does not outlive a tax number the two share: when ERP gives the
 
 | Attribute | Description |
 | :--- | :--- |
-| [decided_at](attributes/decided_at.md) | - |
-| [decided_by](attributes/decided_by.md) | - |
-| [objects](attributes/objects.md) | - |
-| [vendor_a](attributes/vendor_a.md) | - |
-| [vendor_b](attributes/vendor_b.md) | - |
+| [decided_at](attributes/decided_at.md) | Timestamp saat keputusan pemisahan pasangan vendor dicatat. |
+| [decided_by](attributes/decided_by.md) | Relasi opsional ke pengguna yang menyatakan kedua vendor bukan entitas yang sama. |
+| [objects](attributes/objects.md) | Manager bawaan `VendorDistinct` yang menggunakan `GuardedQuerySet`. |
+| [vendor_a](attributes/vendor_a.md) | Relasi foreign key ke `Vendor` dengan ID lebih kecil pada pasangan. |
+| [vendor_b](attributes/vendor_b.md) | Relasi foreign key ke `Vendor` dengan ID lebih besar pada pasangan. |
 
 ## Methods
 
@@ -43,4 +43,4 @@ The answer "two" does not outlive a tax number the two share: when ERP gives the
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `VendorDistinct` untuk constraint pasangan unik serta urutan `vendor_a < vendor_b`. |

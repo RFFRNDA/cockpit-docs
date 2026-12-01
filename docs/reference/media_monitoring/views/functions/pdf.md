@@ -1,5 +1,7 @@
 # pdf
 
+Menghasilkan dan mengunduh laporan Media Monitoring dalam format PDF berdasarkan filter serta bagian yang dipilih sambil mencatat log unduhan.
+
 ## Definition
 
 - **Type:** Function

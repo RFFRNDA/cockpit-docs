@@ -1,5 +1,7 @@
 # project
 
+Relasi ForeignKey ke Project pemilik dokumen investasi.
+
 ## Definition
 
 - **Type:** Attribute

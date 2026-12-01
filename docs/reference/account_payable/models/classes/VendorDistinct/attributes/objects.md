@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `VendorDistinct` yang menggunakan `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

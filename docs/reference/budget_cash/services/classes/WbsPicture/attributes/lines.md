@@ -1,5 +1,7 @@
 # lines
 
+Daftar seluruh `IppWbsLine` milik proyek.
+
 ## Definition
 
 - **Type:** Attribute

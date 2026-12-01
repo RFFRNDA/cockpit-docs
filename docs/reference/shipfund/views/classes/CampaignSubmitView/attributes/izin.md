@@ -1,5 +1,7 @@
 # izin
 
+Tuple scope izin kemampuan.CAMPAIGNS yang membatasi pengajuan campaign kepada penyusun campaign.
+
 ## Definition
 
 - **Type:** Attribute

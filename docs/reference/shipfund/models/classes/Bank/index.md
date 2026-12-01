@@ -35,8 +35,8 @@ yang terlanjur menunjuknya.
 
 | Attribute | Description |
 | :--- | :--- |
-| [aktif](attributes/aktif.md) | - |
-| [nama](attributes/nama.md) | - |
+| [aktif](attributes/aktif.md) | Menandai apakah bank masih ditawarkan di dropdown pilihan atau hanya dipertahankan pada catatan historis. |
+| [nama](attributes/nama.md) | Nama unik bank yang dapat dipilih investor atau dipakai sebagai bank rekening escrow. |
 
 ## Methods
 

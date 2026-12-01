@@ -1,5 +1,7 @@
 # fresh
 
+Jumlah baris dalam cakupan yang belum memiliki jawaban sama sekali.
+
 ## Definition
 
 - **Type:** Attribute

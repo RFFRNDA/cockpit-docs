@@ -1,5 +1,7 @@
 # amount
 
+Nominal nilai tagihan pada invoice.
+
 ## Definition
 
 - **Type:** Attribute

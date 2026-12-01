@@ -1,5 +1,7 @@
 # is_manual
 
+Properti boolean yang bernilai True jika `source_table` bernilai `SOURCE_MANUAL`.
+
 ## Definition
 
 - **Type:** Attribute

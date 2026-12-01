@@ -21,14 +21,14 @@ ia tidak butuh penanda baris import.
 
 | Attribute | Description |
 | :--- | :--- |
-| [created_at](attributes/created_at.md) | - |
-| [file](attributes/file.md) | - |
-| [filename](attributes/filename.md) | - |
-| [task](attributes/task.md) | - |
-| [uploaded_by](attributes/uploaded_by.md) | - |
+| [created_at](attributes/created_at.md) | Waktu pengunggahan lampiran task yang diisi otomatis. |
+| [file](attributes/file.md) | Berkas bukti pengerjaan task yang disimpan pada agile_task_attachments dengan validator dokumen bukti. |
+| [filename](attributes/filename.md) | Properti yang mengembalikan nama berkas dasar dari path file lampiran. |
+| [task](attributes/task.md) | Relasi ke Task pemilik lampiran. |
+| [uploaded_by](attributes/uploaded_by.md) | Relasi ke pengguna yang mengunggah berkas bukti. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model untuk mengurutkan lampiran berdasarkan created_at dan id. |

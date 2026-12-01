@@ -1,5 +1,7 @@
 # first_column
 
+Mengembalikan kolom pertama pada papan setelah memastikan kolom bawaan tersedia.
+
 ## Definition
 
 - **Type:** Method

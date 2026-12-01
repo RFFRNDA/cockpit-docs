@@ -1,5 +1,7 @@
 # result
 
+Kode string jenis temuan yang nilainya merupakan salah satu anggota `RESULTS`.
+
 ## Definition
 
 - **Type:** Attribute

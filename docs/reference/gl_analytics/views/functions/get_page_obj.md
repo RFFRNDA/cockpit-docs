@@ -1,5 +1,7 @@
 # get_page_obj
 
+Helper paginasi untuk memotong queryset atau list menjadi objek halaman `Paginator` dengan opsi reuse `count`.
+
 ## Definition
 
 - **Type:** Function

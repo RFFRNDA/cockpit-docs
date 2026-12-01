@@ -23,14 +23,14 @@ ETL jalan, karena dokumen bisa berpindah bulan atau baris IPP.
 
 | Attribute | Description |
 | :--- | :--- |
-| [actual_idr](attributes/actual_idr.md) | - |
-| [committed_idr](attributes/committed_idr.md) | - |
-| [control_account](attributes/control_account.md) | - |
-| [month](attributes/month.md) | - |
-| [objects](attributes/objects.md) | - |
+| [actual_idr](attributes/actual_idr.md) | DecimalField total nilai realisasi vendor bill ter-posting (dikurangi refund) pada bulan terkait dalam IDR. |
+| [committed_idr](attributes/committed_idr.md) | DecimalField total nilai komitmen baris PO yang disetujui pada bulan terkait dalam IDR. |
+| [control_account](attributes/control_account.md) | ForeignKey (`CASCADE`) ke `ControlAccount` pemilik agregat bulanan ini. |
+| [month](attributes/month.md) | DateField tanggal hari pertama bulan agregasi komitmen dan realisasi. |
+| [objects](attributes/objects.md) | Manager default `ControlAccountMonth` berbasis `GuardedQuerySet`. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi unique constraint pada pasangan `control_account` dan `month` serta urutan kronologisnya. |

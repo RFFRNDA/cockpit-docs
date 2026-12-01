@@ -1,5 +1,7 @@
 # summary
 
+Keterangan atau ringkasan dokumen pendukung isu.
+
 ## Definition
 
 - **Type:** Attribute

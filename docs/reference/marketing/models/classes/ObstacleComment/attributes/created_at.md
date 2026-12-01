@@ -1,5 +1,7 @@
 # created_at
 
+Waktu pembuatan komentar secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # used
 
+Instance `Used` yang merangkum pemakaian limit fasilitas pada tanggal acuan.
+
 ## Definition
 
 - **Type:** Attribute

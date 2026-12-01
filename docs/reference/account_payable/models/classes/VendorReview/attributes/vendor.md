@@ -1,5 +1,7 @@
 # vendor
 
+Relasi foreign key ke `Vendor` yang diverifikasi.
+
 ## Definition
 
 - **Type:** Attribute

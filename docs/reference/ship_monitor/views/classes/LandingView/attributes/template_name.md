@@ -1,5 +1,7 @@
 # template_name
 
+Nama template HTML (landing.html) yang dirender oleh LandingView.
+
 ## Definition
 
 - **Type:** Attribute

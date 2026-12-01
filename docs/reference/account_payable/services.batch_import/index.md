@@ -43,7 +43,7 @@ pasted after ERP posted needs no click on the draft first.
 
 | Class | Description |
 | :--- | :--- |
-| [BatchImportResult](classes/BatchImportResult/index.md) | - |
+| [BatchImportResult](classes/BatchImportResult/index.md) | Dataclass turunan `TableResult` yang menampung hasil pemrosesan daftar nomor pembayaran beserta batch tujuan, hitungan penautan, dan log impor. |
 | [Outcome](classes/Outcome/index.md) | What one number of the list became: `kind` is an outcome code, `batch` the proposal when it went into one. |
 | [Problem](classes/Problem/index.md) | One reason a number was not added (a race for an installment, or a list that is empty or too long, has no row). |
 | [UploadedNumbers](classes/UploadedNumbers/index.md) | What an upload lists, read and not imported: `numbers` is `[(row, number)]`, empty when `errors` say why not. |
@@ -62,11 +62,11 @@ pasted after ERP posted needs no click on the draft first.
 
 | Attribute | Description |
 | :--- | :--- |
-| [ASKED_NOT_FOUND](attributes/ASKED_NOT_FOUND.md) | - |
-| [COLUMN](attributes/COLUMN.md) | - |
-| [HELD_GONE](attributes/HELD_GONE.md) | - |
-| [MAX_ROWS](attributes/MAX_ROWS.md) | - |
-| [MESSAGES](attributes/MESSAGES.md) | - |
-| [OUTCOME_LABELS](attributes/OUTCOME_LABELS.md) | - |
-| [SEPARATORS](attributes/SEPARATORS.md) | - |
-| [TEMPLATE_HEADER](attributes/TEMPLATE_HEADER.md) | - |
+| [ASKED_NOT_FOUND](attributes/ASKED_NOT_FOUND.md) | Pesan status ketika nomor pembayaran sudah ditanyakan ke ERP namun tetap tidak ditemukan di AP mana pun. |
+| [COLUMN](attributes/COLUMN.md) | Nama header kolom wajib (`'Number Payment'`) untuk template impor daftar nomor pembayaran. |
+| [HELD_GONE](attributes/HELD_GONE.md) | Pesan status ketika nomor pembayaran yang sempat ditahan sync saat impor sudah tidak berada dalam tahanan lagi. |
+| [MAX_ROWS](attributes/MAX_ROWS.md) | Batas maksimum jumlah nomor pembayaran (`1000`) yang diterima dalam satu kali impor batch. |
+| [MESSAGES](attributes/MESSAGES.md) | Pemetaan kode masalah impor nomor pembayaran ke pesan penjelas bagi Treasury. |
+| [OUTCOME_LABELS](attributes/OUTCOME_LABELS.md) | Pemetaan kode hasil non-masalah pada `PaymentNumberImportRow` ke label statusnya. |
+| [SEPARATORS](attributes/SEPARATORS.md) | Pola regex terkompilasi untuk memisahkan daftar nomor pembayaran berdasarkan koma atau tab. |
+| [TEMPLATE_HEADER](attributes/TEMPLATE_HEADER.md) | Daftar header kolom (`['Number Payment']`) untuk berkas template Excel impor nomor pembayaran. |

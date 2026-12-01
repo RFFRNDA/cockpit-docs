@@ -1,5 +1,7 @@
 # question
 
+Relasi ForeignKey ke InvestorQuestion yang dijawab.
+
 ## Definition
 
 - **Type:** Attribute

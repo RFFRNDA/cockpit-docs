@@ -1,5 +1,7 @@
 # model
 
+Menentukan model PurchasingPlan untuk view penghapusan.
+
 ## Definition
 
 - **Type:** Attribute

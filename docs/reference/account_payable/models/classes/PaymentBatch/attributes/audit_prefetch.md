@@ -1,5 +1,7 @@
 # audit_prefetch
 
+Tuple relasi (`events`,) yang di-prefetch oleh `audit.batch` sebelum penghapusan proposal.
+
 ## Definition
 
 - **Type:** Attribute

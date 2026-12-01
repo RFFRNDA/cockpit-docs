@@ -1,5 +1,7 @@
 # source_label
 
+Properti label asal sumber data komponen berdasarkan `SOURCE_LABELS`.
+
 ## Definition
 
 - **Type:** Attribute

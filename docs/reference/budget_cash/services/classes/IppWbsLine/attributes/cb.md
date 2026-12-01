@@ -1,5 +1,7 @@
 # cb
 
+Nilai current budget baris IPP ini dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # href
 
+Tautan URL tujuan (beserta query tab dan anchor bagian) saat tile KPI diklik.
+
 ## Definition
 
 - **Type:** Attribute

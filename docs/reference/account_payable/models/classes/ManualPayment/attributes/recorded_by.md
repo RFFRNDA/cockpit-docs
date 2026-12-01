@@ -1,5 +1,7 @@
 # recorded_by
 
+Relasi foreign key ke pengguna Treasury yang mencatat pembayaran manual.
+
 ## Definition
 
 - **Type:** Attribute

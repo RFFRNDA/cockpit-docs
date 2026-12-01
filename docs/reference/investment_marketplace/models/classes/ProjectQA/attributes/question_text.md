@@ -1,5 +1,7 @@
 # question_text
 
+Teks pertanyaan yang diajukan pada halaman campaign.
+
 ## Definition
 
 - **Type:** Attribute

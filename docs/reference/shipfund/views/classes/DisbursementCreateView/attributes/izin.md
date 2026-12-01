@@ -1,5 +1,7 @@
 # izin
 
+Tuple scope izin kemampuan.DISBURSEMENT_REQUEST yang membatasi pengajuan pencairan dana.
+
 ## Definition
 
 - **Type:** Attribute

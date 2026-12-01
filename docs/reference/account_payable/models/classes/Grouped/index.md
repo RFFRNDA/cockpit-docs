@@ -16,6 +16,6 @@ class Grouped
 
 | Attribute | Description |
 | :--- | :--- |
-| [gone](attributes/gone.md) | - |
-| [kept](attributes/kept.md) | - |
-| [moved](attributes/moved.md) | - |
+| [gone](attributes/gone.md) | Nama vendor yang dihapus dan dileburkan ke dalam vendor tujuan. |
+| [kept](attributes/kept.md) | Nama vendor yang dipertahankan setelah pengelompokan. |
+| [moved](attributes/moved.md) | Jumlah `APEntry` yang dipindahkan dari vendor yang dihapus ke vendor tujuan. |

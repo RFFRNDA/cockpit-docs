@@ -1,5 +1,7 @@
 # code
 
+Kode WBS kelompok atau ID fallback jika node WBS belum tersinkronisasi.
+
 ## Definition
 
 - **Type:** Attribute

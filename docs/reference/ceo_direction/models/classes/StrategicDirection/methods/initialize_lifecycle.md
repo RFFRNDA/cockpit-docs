@@ -1,5 +1,7 @@
 # initialize_lifecycle
 
+Membuat tahapan ProcessStage awal untuk objek ini melalui fungsi initialize_lifecycles.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # pic
 
+Penanggung jawab (`PIC`) langkah milestone.
+
 ## Definition
 
 - **Type:** Attribute

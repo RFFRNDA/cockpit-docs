@@ -1,5 +1,7 @@
 # name
 
+CharField opsional nama proyek dari ERP.
+
 ## Definition
 
 - **Type:** Attribute

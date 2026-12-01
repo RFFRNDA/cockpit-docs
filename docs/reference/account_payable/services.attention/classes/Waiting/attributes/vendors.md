@@ -1,5 +1,7 @@
 # vendors
 
+Pasangan objek `(Vendor, Vendor)` untuk baris vendor mirip guna menjalankan aksi pengelompokan atau pemisahan.
+
 ## Definition
 
 - **Type:** Attribute

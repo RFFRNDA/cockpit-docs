@@ -16,4 +16,4 @@ class ApproveMilestonePaymentView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Menjalankan pencairan dana melalui `escrow_account.release(milestone)` dan mencatat `PaymentApproval` dalam transaksi atomik, lalu mengalihkan ke dashboard Escrow. |

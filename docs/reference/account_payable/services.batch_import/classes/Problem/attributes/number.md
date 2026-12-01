@@ -1,5 +1,7 @@
 # number
 
+Nomor pembayaran yang mengalami kendala (kosong untuk error keseluruhan daftar).
+
 ## Definition
 
 - **Type:** Attribute

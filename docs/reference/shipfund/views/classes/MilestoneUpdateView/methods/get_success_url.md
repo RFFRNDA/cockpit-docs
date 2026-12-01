@@ -1,5 +1,7 @@
 # get_success_url
 
+Mengembalikan URL detail campaign dengan akhiran JANGKAR_MILESTONE setelah penyimpanan berhasil.
+
 ## Definition
 
 - **Type:** Method

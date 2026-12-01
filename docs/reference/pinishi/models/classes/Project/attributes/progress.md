@@ -1,5 +1,7 @@
 # progress
 
+Persentase kemajuan keseluruhan proyek secara opsional.
+
 ## Definition
 
 - **Type:** Attribute

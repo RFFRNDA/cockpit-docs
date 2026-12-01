@@ -1,5 +1,7 @@
 # without_materials
 
+Daftar `AccountRow` beranggaran yang tidak memiliki catatan kebutuhan material.
+
 ## Definition
 
 - **Type:** Attribute

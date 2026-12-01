@@ -1,5 +1,7 @@
 # objects
 
+Manager default `ControlAccountMonth` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

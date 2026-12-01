@@ -1,5 +1,7 @@
 # MINGGU
 
+Pilihan satuan lead time dalam minggu.
+
 ## Definition
 
 - **Type:** Attribute

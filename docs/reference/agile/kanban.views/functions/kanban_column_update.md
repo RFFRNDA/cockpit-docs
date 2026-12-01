@@ -1,5 +1,7 @@
 # kanban_column_update
 
+View GET/POST untuk mengubah nama, posisi, kategori, atau batas WIP satu kolom Kanban.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # account_payable.services.commitment_analytics
 
+Menyediakan `CommitmentAnalyticsService` dan fungsi agregasi untuk menghitung komitmen pembayaran `Installment` berstatus pending dalam berbagai rentang waktu.
+
 ## Definition
 
 - **Type:** Module

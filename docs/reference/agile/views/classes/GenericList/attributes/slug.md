@@ -1,5 +1,7 @@
 # slug
 
+Properti yang mengembalikan nama kelas model dalam huruf kecil sebagai pengenal URL.
+
 ## Definition
 
 - **Type:** Attribute

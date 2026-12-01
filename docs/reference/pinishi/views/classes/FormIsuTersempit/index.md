@@ -27,6 +27,6 @@ disimpan. Nilai yang salah kiriman tidak lolos jadi data, karena`Obstacle.clean(
 
 | Method | Description |
 | :--- | :--- |
-| [get_form_kwargs](methods/get_form_kwargs.md) | - |
-| [get_initial](methods/get_initial.md) | - |
-| [project_form](methods/project_form.md) | - |
+| [get_form_kwargs](methods/get_form_kwargs.md) | Menyuntikkan argumen `project` dari `project_form()` ke kwargs form isu. |
+| [get_initial](methods/get_initial.md) | Mengisi nilai awal `project`, `purchasing_plan` (dari `?plan_id=`), dan `process_type` (dari `?stage=` yang valid) pada form isu. |
+| [project_form](methods/project_form.md) | Mengambil objek `Project` dari instance isu yang sedang diedit atau dari query parameter `?project_id=`. |

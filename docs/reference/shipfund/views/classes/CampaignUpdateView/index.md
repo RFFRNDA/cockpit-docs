@@ -1,5 +1,7 @@
 # CampaignUpdateView
 
+Turunan CampaignFormView untuk menyunting data campaign dan skema imbal hasil yang sudah ada.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class CampaignUpdateView
 
 | Attribute | Description |
 | :--- | :--- |
-| [judul_halaman](attributes/judul_halaman.md) | - |
+| [judul_halaman](attributes/judul_halaman.md) | Judul halaman 'Edit Campaign' yang dirender pada formulir penyuntingan campaign. |

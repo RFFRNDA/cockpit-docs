@@ -1,5 +1,7 @@
 # nama
 
+Nama tahap fisik pembangunan kapal pada milestone.
+
 ## Definition
 
 - **Type:** Attribute

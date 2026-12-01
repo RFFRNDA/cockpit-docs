@@ -1,5 +1,7 @@
 # save
 
+Menyimpan log impor baru dan menolak pembaruan log yang sudah ada agar bersifat append-only.
+
 ## Definition
 
 - **Type:** Method

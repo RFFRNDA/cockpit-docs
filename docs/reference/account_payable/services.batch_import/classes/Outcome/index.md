@@ -15,7 +15,7 @@ class Outcome(row: int, number: str, kind: str, batch: int | None = None)
 
 | Attribute | Description |
 | :--- | :--- |
-| [batch](attributes/batch.md) | - |
-| [kind](attributes/kind.md) | - |
-| [number](attributes/number.md) | - |
-| [row](attributes/row.md) | - |
+| [batch](attributes/batch.md) | ID `PaymentBatch` tempat nomor pembayaran masuk atau sudah berada. |
+| [kind](attributes/kind.md) | Kode hasil penempatan atau masalah untuk nomor pembayaran terkait. |
+| [number](attributes/number.md) | Teks nomor pembayaran dari baris daftar masukan. |
+| [row](attributes/row.md) | Nomor baris 1-based posisi nomor ini dalam daftar masukan. |

@@ -1,5 +1,7 @@
 # last
 
+Instance `VendorReview` verifikasi terbaru milik vendor, atau None jika belum pernah diverifikasi.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # batch
 
+ID `PaymentBatch` tempat nomor pembayaran masuk atau sudah berada.
+
 ## Definition
 
 - **Type:** Attribute

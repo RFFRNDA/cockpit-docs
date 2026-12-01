@@ -1,5 +1,7 @@
 # Alert
 
+Dataclass pill peringatan proyek (`severity` dan `title`) yang ditampilkan pada daftar portfolio.
+
 ## Definition
 
 - **Type:** Class
@@ -13,5 +15,5 @@ class Alert(severity: str, title: str)
 
 | Attribute | Description |
 | :--- | :--- |
-| [severity](attributes/severity.md) | - |
-| [title](attributes/title.md) | - |
+| [severity](attributes/severity.md) | Tingkat keparahan pill peringatan pada portfolio (`'danger'` atau `'warn'`). |
+| [title](attributes/title.md) | Teks judul ringkas peringatan yang ditampilkan pada pill portfolio. |

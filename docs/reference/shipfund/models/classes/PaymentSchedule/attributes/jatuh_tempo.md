@@ -1,5 +1,7 @@
 # jatuh_tempo
 
+Tanggal jatuh tempo pembayaran baris jadwal kepada investor.
+
 ## Definition
 
 - **Type:** Attribute

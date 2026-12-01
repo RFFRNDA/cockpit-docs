@@ -1,5 +1,7 @@
 # render
 
+Mengembalikan TemplateResponse berisi objek form pendaftaran investor.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # get_success_url
 
+Mengembalikan URL rute `finance:cash_flow_timeline`.
+
 ## Definition
 
 - **Type:** Method

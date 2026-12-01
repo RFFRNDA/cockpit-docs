@@ -1,5 +1,7 @@
 # author
 
+Relasi opsional ke pengguna penulis komentar.
+
 ## Definition
 
 - **Type:** Attribute

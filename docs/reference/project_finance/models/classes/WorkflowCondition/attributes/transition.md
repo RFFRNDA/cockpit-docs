@@ -1,5 +1,7 @@
 # transition
 
+ForeignKey (`CASCADE`) ke `WorkflowTransition` pemilik syarat kondisi ini.
+
 ## Definition
 
 - **Type:** Attribute

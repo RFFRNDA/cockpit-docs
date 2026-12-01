@@ -1,5 +1,7 @@
 # add_purchasing_activity_comment
 
+View POST untuk menyimpan komentar baru pada sebuah `PurchasingActivity` lalu mengarahkan kembali ke tab Materials.
+
 ## Definition
 
 - **Type:** Function

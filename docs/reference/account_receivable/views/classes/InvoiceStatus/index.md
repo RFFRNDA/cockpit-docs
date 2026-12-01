@@ -21,4 +21,4 @@ the watchlist's flags open those.
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `Invoice` berdasarkan status `open`, `overdue`, `due_soon`, atau `paid`. |

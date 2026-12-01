@@ -16,4 +16,4 @@ class InstrumentChoice(param, *, choices=None, related_model=None, max_options=N
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `APEntry` berdasarkan nama instrumen terpilih, termasuk nilai `'none'` untuk AP tanpa instrumen. |

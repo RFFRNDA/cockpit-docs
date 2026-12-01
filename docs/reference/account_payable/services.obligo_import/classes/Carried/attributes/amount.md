@@ -1,5 +1,7 @@
 # amount
 
+Nominal Tagihan yang diwarisi dari baris BTD sama pada daftar Obligo sebelumnya.
+
 ## Definition
 
 - **Type:** Attribute

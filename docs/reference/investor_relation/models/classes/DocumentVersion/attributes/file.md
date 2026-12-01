@@ -1,5 +1,7 @@
 # file
 
+Berkas dokumen untuk versi tertentu yang divalidasi dengan validate_document.
+
 ## Definition
 
 - **Type:** Attribute

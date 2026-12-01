@@ -1,5 +1,7 @@
 # judul
 
+Judul notifikasi sepanjang maksimal 255 karakter.
+
 ## Definition
 
 - **Type:** Attribute

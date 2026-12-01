@@ -1,5 +1,7 @@
 # RESULTS
 
+Tuple terurut delapan kode temuan pemeriksaan dokumen rekap penggunaan fasilitas.
+
 ## Definition
 
 - **Type:** Attribute

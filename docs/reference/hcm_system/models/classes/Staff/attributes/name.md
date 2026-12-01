@@ -1,5 +1,7 @@
 # name
 
+Nama lengkap karyawan.
+
 ## Definition
 
 - **Type:** Attribute

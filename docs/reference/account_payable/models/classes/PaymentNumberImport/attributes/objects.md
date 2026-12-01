@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `PaymentNumberImport` yang menggunakan `PaymentNumberImportQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

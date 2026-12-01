@@ -1,5 +1,7 @@
 # sppb
 
+Referensi dokumen atau status pelepasan SPPB kepabeanan.
+
 ## Definition
 
 - **Type:** Attribute

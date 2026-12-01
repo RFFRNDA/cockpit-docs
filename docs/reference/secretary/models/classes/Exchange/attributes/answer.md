@@ -1,5 +1,7 @@
 # answer
 
+Teks jawaban yang diberikan oleh Secretary.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # TableResult
 
+Dataclass dasar hasil pembacaan atau impor tabel yang menampung daftar pasangan `(baris, pesan error)`.
+
 ## Definition
 
 - **Type:** Class
@@ -13,5 +15,5 @@ class TableResult(errors: list[tuple[int | None, str]] = list())
 
 | Attribute | Description |
 | :--- | :--- |
-| [errors](attributes/errors.md) | - |
-| [ok](attributes/ok.md) | - |
+| [errors](attributes/errors.md) | Daftar tuple `(nomor baris Excel atau None, pesan error)` selama pembacaan atau validasi. |
+| [ok](attributes/ok.md) | Properti boolean yang bernilai benar ketika daftar `errors` kosong. |

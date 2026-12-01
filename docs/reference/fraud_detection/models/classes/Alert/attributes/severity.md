@@ -1,5 +1,7 @@
 # severity
 
+CharField pilihan `Severity` yang menyatakan tingkat keparahan risiko alert.
+
 ## Definition
 
 - **Type:** Attribute

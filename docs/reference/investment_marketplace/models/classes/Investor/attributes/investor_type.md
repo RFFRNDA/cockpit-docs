@@ -1,5 +1,7 @@
 # investor_type
 
+Kategori investor berdasarkan `INVESTOR_TYPES` dengan nilai bawaan 'RETAIL'.
+
 ## Definition
 
 - **Type:** Attribute

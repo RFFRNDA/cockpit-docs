@@ -1,5 +1,7 @@
 # stored
 
+Jumlah baris insight baru yang berhasil disimpan ke database Cockpit.
+
 ## Definition
 
 - **Type:** Attribute

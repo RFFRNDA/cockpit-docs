@@ -1,5 +1,7 @@
 # status
 
+Status antrean pengiriman notifikasi dengan bawaan `'QUEUED'`.
+
 ## Definition
 
 - **Type:** Attribute

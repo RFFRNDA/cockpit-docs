@@ -1,5 +1,7 @@
 # ended_at
 
+Waktu selesainya proses penarikan insight.
+
 ## Definition
 
 - **Type:** Attribute

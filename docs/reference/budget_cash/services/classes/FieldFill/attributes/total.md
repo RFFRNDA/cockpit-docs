@@ -1,5 +1,7 @@
 # total
 
+Jumlah seluruh node WBS yang dievaluasi pada kelompok ini.
+
 ## Definition
 
 - **Type:** Attribute

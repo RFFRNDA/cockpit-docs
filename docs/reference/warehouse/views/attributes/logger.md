@@ -1,5 +1,7 @@
 # logger
 
+Instance logger modul `warehouse.views`.
+
 ## Definition
 
 - **Type:** Attribute

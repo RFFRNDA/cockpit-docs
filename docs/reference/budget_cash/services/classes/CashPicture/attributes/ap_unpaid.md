@@ -1,5 +1,7 @@
 # ap_unpaid
 
+Total sisa utang AP proyek yang belum dibayar dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

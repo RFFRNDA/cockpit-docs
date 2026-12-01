@@ -1,5 +1,7 @@
 # save
 
+Menyelaraskan `completed_on` dengan `status` lalu menyimpan baris ke database.
+
 ## Definition
 
 - **Type:** Method

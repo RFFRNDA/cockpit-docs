@@ -21,11 +21,11 @@ projects of an AP, which no one column holds, and a join to them would show an A
 
 | Attribute | Description |
 | :--- | :--- |
-| [kind](attributes/kind.md) | - |
+| [kind](attributes/kind.md) | Penanda jenis kontrol filter (`'search'`) agar komponen tabel merendernya sebagai kotak pencarian teks. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
-| [read](methods/read.md) | - |
+| [apply](methods/apply.md) | Menerapkan filter pencarian teks bebas `q` ke queryset `APEntry` melalui `_filter_entries`. |
+| [read](methods/read.md) | Membaca nilai teks pencarian dari parameter query request dengan memangkas spasi ujungnya. |

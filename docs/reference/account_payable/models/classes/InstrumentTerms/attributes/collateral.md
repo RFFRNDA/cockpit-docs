@@ -1,5 +1,7 @@
 # collateral
 
+Nominal dana jaminan yang diblokir bank dalam mata uang AP, jika diisi.
+
 ## Definition
 
 - **Type:** Attribute

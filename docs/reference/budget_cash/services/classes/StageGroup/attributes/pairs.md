@@ -1,5 +1,7 @@
 # pairs
 
+Daftar pasangan `(AccountRow, MaterialNeed)` yang berada pada tahapan pengadaan ini.
+
 ## Definition
 
 - **Type:** Attribute

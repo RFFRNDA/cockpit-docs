@@ -1,5 +1,7 @@
 # amount
 
+Total pemakaian limit fasilitas pada hari acuan, atau None jika belum dapat dihitung.
+
 ## Definition
 
 - **Type:** Attribute

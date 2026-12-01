@@ -1,5 +1,7 @@
 # document
 
+Relasi ForeignKey ke InvestmentDocument induk pemilik versi.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp waktu pencatatan baris riwayat harga vendor.
+
 ## Definition
 
 - **Type:** Attribute

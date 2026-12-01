@@ -1,5 +1,7 @@
 # currency
 
+CharField kode mata uang baris entri GL (default `'IDR'`).
+
 ## Definition
 
 - **Type:** Attribute

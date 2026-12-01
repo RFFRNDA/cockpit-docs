@@ -1,5 +1,7 @@
 # name
 
+Nama atau keterangan proyek yang bersifat opsional.
+
 ## Definition
 
 - **Type:** Attribute

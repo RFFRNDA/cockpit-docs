@@ -28,7 +28,7 @@ list and each document. Nothing here matches a document to an AP: that is read w
 | :--- | :--- |
 | [DocumentRead](classes/DocumentRead/index.md) | A document as its rows say it: the cells of its block, the stages of every row of it, and where it first stands. |
 | [RecapResult](classes/RecapResult/index.md) | What `import_recap` did: the list it wrote (None when it wrote nothing), the counts, and what it did not read. |
-| [StageRead](classes/StageRead/index.md) | - |
+| [StageRead](classes/StageRead/index.md) | Dataclass yang menampung data satu baris tahap UPAS hasil pembacaan sheet rekap bank sebelum disimpan. |
 
 ## Functions
 
@@ -41,16 +41,16 @@ list and each document. Nothing here matches a document to an AP: that is read w
 
 | Attribute | Description |
 | :--- | :--- |
-| [COLUMNS](attributes/COLUMNS.md) | - |
-| [COUNTED](attributes/COUNTED.md) | - |
-| [DOCUMENT_FIELDS](attributes/DOCUMENT_FIELDS.md) | - |
-| [EMPTY_COST](attributes/EMPTY_COST.md) | - |
-| [FILL_DOWN](attributes/FILL_DOWN.md) | - |
-| [GUARANTEES](attributes/GUARANTEES.md) | - |
-| [HEADINGS](attributes/HEADINGS.md) | - |
-| [LONGEST_NAME](attributes/LONGEST_NAME.md) | - |
-| [LONGEST_NUMBER](attributes/LONGEST_NUMBER.md) | - |
-| [LONGEST_PRODUCT](attributes/LONGEST_PRODUCT.md) | - |
-| [LONGEST_STATUS](attributes/LONGEST_STATUS.md) | - |
-| [RUPIAH](attributes/RUPIAH.md) | - |
-| [SHAPES](attributes/SHAPES.md) | - |
+| [COLUMNS](attributes/COLUMNS.md) | Daftar seluruh nama kolom yang dibaca dari sheet rekap fasilitas bank termasuk kolom hitungan `COUNTED`. |
+| [COUNTED](attributes/COUNTED.md) | Tuple nama kolom hitungan tanggal bank (`Jangka Waktu SKBDN`, `Jumlah Hari UPAS`, `Day left`) yang tidak disimpan melainkan hanya dihitung sel terisinya. |
+| [DOCUMENT_FIELDS](attributes/DOCUMENT_FIELDS.md) | Tuple nama field tingkat dokumen yang selnya di-merge di Excel dan disalin turun ke tiap baris tahapnya. |
+| [EMPTY_COST](attributes/EMPTY_COST.md) | Frozenset penanda sel biaya kosong (`{'-'}`) sebagaimana tertulis pada sheet bank. |
+| [FILL_DOWN](attributes/FILL_DOWN.md) | Daftar nama kolom header untuk `DOCUMENT_FIELDS` yang diisi turun saat membaca sel gabungan. |
+| [GUARANTEES](attributes/GUARANTEES.md) | Frozenset nama produk kanonik garansi bank (`'BANK GARANSI'`, `'BG'`) yang tidak dibuatkan `Vendor` saat impor. |
+| [HEADINGS](attributes/HEADINGS.md) | Pemetaan nama field internal ke tuple kemungkinan judul kolom di workbook rekap bank. |
+| [LONGEST_NAME](attributes/LONGEST_NAME.md) | Panjang karakter maksimum nama penerima manfaat mengikuti field `Vendor.name`. |
+| [LONGEST_NUMBER](attributes/LONGEST_NUMBER.md) | Panjang karakter maksimum nomor dokumen mengikuti field `FacilityUsageDocument.number`. |
+| [LONGEST_PRODUCT](attributes/LONGEST_PRODUCT.md) | Panjang karakter maksimum nama produk mengikuti field `PaymentInstrument.name`. |
+| [LONGEST_STATUS](attributes/LONGEST_STATUS.md) | Panjang karakter maksimum teks status mengikuti field `InstrumentStatus.name`. |
+| [RUPIAH](attributes/RUPIAH.md) | Frozenset judul kolom nominal bertanda `(Rp)` untuk memvalidasi kesesuaian mata uang dengan fasilitas non-IDR. |
+| [SHAPES](attributes/SHAPES.md) | Pemetaan jenis sheet (`outstanding`, `settled`) ke header kolom penentu struktur sheet outstanding atau pelunasan. |

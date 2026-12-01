@@ -1,5 +1,7 @@
 # headroom
 
+Sisa anggaran (`cb - committed`) dalam IDR, atau `None` untuk wadah unallocated.
+
 ## Definition
 
 - **Type:** Attribute

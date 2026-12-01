@@ -1,5 +1,7 @@
 # PurchasingPlanDeleteView
 
+View berbasis kelas untuk menghapus batch rencana pengadaan (`PurchasingPlan`).
+
 ## Definition
 
 - **Type:** Class
@@ -14,6 +16,6 @@ class PurchasingPlanDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
-| [tab_tujuan](attributes/tab_tujuan.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [model](attributes/model.md) | Model target yang dihapus, yaitu `PurchasingPlan`. |
+| [tab_tujuan](attributes/tab_tujuan.md) | Tab dashboard tujuan setelah penghapusan ('materials'). |
+| [template_name](attributes/template_name.md) | Template konfirmasi hapus generik ('pinishi/generic_confirm_delete.html'). |

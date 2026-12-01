@@ -1,5 +1,7 @@
 # RECORDED
 
+Konstanta kode hasil `'recorded'` ketika nomor pembayaran masuk ke batch `recorded`.
+
 ## Definition
 
 - **Type:** Attribute

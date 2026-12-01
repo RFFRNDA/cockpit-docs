@@ -1,5 +1,7 @@
 # unrecognised
 
+Memfilter `APEntry` yang memiliki `ErpPayment` berstatus di luar `KNOWN_STATES`.
+
 ## Definition
 
 - **Type:** Method

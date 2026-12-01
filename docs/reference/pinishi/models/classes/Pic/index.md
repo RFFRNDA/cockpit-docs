@@ -21,10 +21,10 @@ renamed account keeps its issues), and the batch owner divisions through`Obstacl
 
 | Method | Description |
 | :--- | :--- |
-| [clean](methods/clean.md) | - |
+| [clean](methods/clean.md) | Menolak nama PIC yang sama dengan pilihan divisi `BatchOwner` agar divisi dipilih lewat `Obstacle.pic_team`. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang mewarisi `NamedLookup.Meta` dan menetapkan `verbose_name` menjadi 'PIC'. |

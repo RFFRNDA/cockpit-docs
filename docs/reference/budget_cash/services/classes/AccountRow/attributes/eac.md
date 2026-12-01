@@ -1,5 +1,7 @@
 # eac
 
+Batas bawah Estimate at Completion dalam IDR, atau `None` untuk wadah unallocated.
+
 ## Definition
 
 - **Type:** Attribute

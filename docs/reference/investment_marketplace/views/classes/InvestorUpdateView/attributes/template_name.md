@@ -1,5 +1,7 @@
 # template_name
 
+Path template HTML yang digunakan untuk form penyuntingan profil investor.
+
 ## Definition
 
 - **Type:** Attribute

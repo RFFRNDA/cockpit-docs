@@ -1,5 +1,7 @@
 # cb
 
+Total current budget baris IPP beranggaran dalam kelompok WBS ini dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

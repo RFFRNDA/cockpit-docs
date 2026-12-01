@@ -1,5 +1,7 @@
 # status
 
+Status akhir proses penarikan insight ('selesai' atau 'gagal').
+
 ## Definition
 
 - **Type:** Attribute

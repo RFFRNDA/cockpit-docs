@@ -1,5 +1,7 @@
 # status
 
+Teks status tahapan pengadaan material.
+
 ## Definition
 
 - **Type:** Attribute

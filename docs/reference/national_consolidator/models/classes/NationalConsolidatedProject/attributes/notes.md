@@ -1,5 +1,7 @@
 # notes
 
+Catatan opsional untuk proyek terkonsolidasi.
+
 ## Definition
 
 - **Type:** Attribute

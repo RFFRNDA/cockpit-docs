@@ -1,5 +1,7 @@
 # IDR
 
+Pilihan mata uang Rupiah Indonesia (`IDR`).
+
 ## Definition
 
 - **Type:** Attribute

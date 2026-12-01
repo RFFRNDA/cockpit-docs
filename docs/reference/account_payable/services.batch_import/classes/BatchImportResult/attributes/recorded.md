@@ -1,5 +1,7 @@
 # recorded
 
+Instance `PaymentBatch` berstatus recorded yang mencatat pembayaran posted, atau None bila tidak ada.
+
 ## Definition
 
 - **Type:** Attribute

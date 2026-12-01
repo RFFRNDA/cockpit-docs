@@ -1,5 +1,7 @@
 # contract_value
 
+Nilai kontrak proyek secara opsional.
+
 ## Definition
 
 - **Type:** Attribute

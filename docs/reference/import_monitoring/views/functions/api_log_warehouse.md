@@ -1,5 +1,7 @@
 # api_log_warehouse
 
+Endpoint POST untuk mencatat `WarehouseReceivingLog` dan membuat `NotificationAlert` sesuai hasil `qc_status`.
+
 ## Definition
 
 - **Type:** Function

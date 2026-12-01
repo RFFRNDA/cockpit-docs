@@ -1,5 +1,7 @@
 # aktual_mulai
 
+Tanggal aktual dimulainya pengerjaan fisik milestone.
+
 ## Definition
 
 - **Type:** Attribute

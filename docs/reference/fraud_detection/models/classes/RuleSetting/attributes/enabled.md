@@ -1,5 +1,7 @@
 # enabled
 
+BooleanField penanda apakah aturan deteksi aktif dijalankan saat pemindaian (default `True`).
+
 ## Definition
 
 - **Type:** Attribute

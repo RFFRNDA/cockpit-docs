@@ -1,5 +1,7 @@
 # line_id
 
+IntegerField unik ID baris piutang di ERP.
+
 ## Definition
 
 - **Type:** Attribute

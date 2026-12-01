@@ -1,5 +1,7 @@
 # rule
 
+View untuk menampilkan halaman pengaturan satu aturan deteksi, riwayat perubahan, dan pemilih akun untuk `GL-MAN-007`.
+
 ## Definition
 
 - **Type:** Function

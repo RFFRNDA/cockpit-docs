@@ -1,5 +1,7 @@
 # covers
 
+Tuple `Installment` tambahan yang ikut dilunasi oleh kelebihan pembayaran berstatus posted.
+
 ## Definition
 
 - **Type:** Attribute

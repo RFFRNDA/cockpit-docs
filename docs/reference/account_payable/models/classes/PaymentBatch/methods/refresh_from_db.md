@@ -1,5 +1,7 @@
 # refresh_from_db
 
+Memuat ulang field `PaymentBatch` dari database sekaligus menghapus cache internal pembacaan saldo pembukaan.
+
 ## Definition
 
 - **Type:** Method

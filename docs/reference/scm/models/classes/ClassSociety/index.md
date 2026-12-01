@@ -16,7 +16,7 @@ class ClassSociety
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
+| [code](attributes/code.md) | Kode unik badan klasifikasi maritim dengan panjang maksimal 20 karakter. |
 
 ## Nested Classes
 

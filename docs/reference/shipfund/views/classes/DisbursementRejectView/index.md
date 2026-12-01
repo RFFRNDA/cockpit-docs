@@ -23,10 +23,10 @@ before `DISETUJUI`.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.DISBURSEMENT_APPROVE yang membatasi penolakan pengajuan pencairan. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi alasan penolakan melalui DisbursementRejectForm, memperbarui status pencairan dari DIAJUKAN ke DITOLAK beserta catatan_review, dan mengirim notifikasi. |

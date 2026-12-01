@@ -1,5 +1,7 @@
 # wallet_balance
 
+Properti yang menghitung saldo wallet investor dari penjumlahan seluruh baris `wallet_entries` terkait.
+
 ## Definition
 
 - **Type:** Attribute

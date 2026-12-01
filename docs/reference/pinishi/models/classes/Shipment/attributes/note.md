@@ -1,5 +1,7 @@
 # note
 
+Catatan tambahan opsional mengenai pengiriman ini.
+
 ## Definition
 
 - **Type:** Attribute

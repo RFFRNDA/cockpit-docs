@@ -1,5 +1,7 @@
 # post
 
+Memeriksa status pengajuan milestone, memvalidasi MilestoneVerifikasiForm sesuai keputusan lulus atau tolak, menyimpan status TERVERIFIKASI atau DITOLAK beserta jejak surveyor, lalu mengirim notifikasi.
+
 ## Definition
 
 - **Type:** Method

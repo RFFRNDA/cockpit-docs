@@ -1,5 +1,7 @@
 # resolve_obstacle
 
+View POST untuk menandai `Obstacle` sebagai selesai (`is_resolved=True`) lalu mengarahkan kembali ke dashboard proyek terkait.
+
 ## Definition
 
 - **Type:** Function

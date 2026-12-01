@@ -18,4 +18,4 @@ Models of the Reporting Task sub.
 
 | Attribute | Description |
 | :--- | :--- |
-| [User](attributes/User.md) | - |
+| [User](attributes/User.md) | Model user aktif Django yang diperoleh melalui get_user_model(). |

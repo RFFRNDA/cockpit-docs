@@ -1,5 +1,7 @@
 # entry2
 
+ID `APEntry` lain dalam grup yang terindikasi sebagai duplikat dari `entry1`.
+
 ## Definition
 
 - **Type:** Attribute

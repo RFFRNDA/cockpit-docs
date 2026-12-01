@@ -1,5 +1,7 @@
 # apply
 
+Menyaring queryset `Invoice` berdasarkan kelompok rentang hari keterlambatan dari termin yang masih terbuka.
+
 ## Definition
 
 - **Type:** Method

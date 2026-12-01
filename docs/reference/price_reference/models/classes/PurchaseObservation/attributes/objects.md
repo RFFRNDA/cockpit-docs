@@ -1,5 +1,7 @@
 # objects
 
+Manager model berbasis `GuardedQuerySet` untuk kueri `PurchaseObservation`.
+
 ## Definition
 
 - **Type:** Attribute

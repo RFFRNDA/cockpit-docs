@@ -1,5 +1,7 @@
 # api_delete_po_schedule
 
+Endpoint POST atau DELETE untuk menghapus baris `PurchaseOrderSchedule` berdasarkan ID-nya.
+
 ## Definition
 
 - **Type:** Function

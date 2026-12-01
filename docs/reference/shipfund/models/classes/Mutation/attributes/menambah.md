@@ -1,5 +1,7 @@
 # menambah
 
+Properti yang mengembalikan True apabila jenis mutasi termasuk dalam himpunan MASUK.
+
 ## Definition
 
 - **Type:** Attribute

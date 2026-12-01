@@ -1,5 +1,7 @@
 # po
 
+Relasi ForeignKey ke `PurchaseOrder` yang dilaporkan progresnya.
+
 ## Definition
 
 - **Type:** Attribute

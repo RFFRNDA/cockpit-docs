@@ -16,12 +16,12 @@ class RepositoryLink
 
 | Attribute | Description |
 | :--- | :--- |
-| [board](attributes/board.md) | - |
-| [host](attributes/host.md) | - |
-| [path](attributes/path.md) | - |
+| [board](attributes/board.md) | Relasi ke Board Kanban yang terhubung dengan repositori ini. |
+| [host](attributes/host.md) | URL dasar host GitLab repositori. |
+| [path](attributes/path.md) | Path grup dan nama repositori seperti team/app. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model untuk pengurutan path serta unique constraint kombinasi host dan path. |

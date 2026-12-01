@@ -1,5 +1,7 @@
 # actual_step
 
+Node workflow aktual yang dicapai pada tanggal target, atau `None`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -35,25 +35,25 @@ asked of the user each method receives; the batch keeps no list of seats.
 
 | Attribute | Description |
 | :--- | :--- |
-| [ANY_STATUS](attributes/ANY_STATUS.md) | - |
-| [audit_prefetch](attributes/audit_prefetch.md) | - |
+| [ANY_STATUS](attributes/ANY_STATUS.md) | Tuple seluruh kode status proposal termasuk `'recorded'` untuk penguncian baris di segala fase. |
+| [audit_prefetch](attributes/audit_prefetch.md) | Tuple relasi (`events`,) yang di-prefetch oleh `audit.batch` sebelum penghapusan proposal. |
 | [balance_day](attributes/balance_day.md) | The day this proposal is priced at: today for a draft, the day it was submitted. The day of the balances it rests on is `opening_balance_day`. |
-| [created_at](attributes/created_at.md) | - |
-| [created_by](attributes/created_by.md) | - |
+| [created_at](attributes/created_at.md) | Timestamp pembuatan proposal pembayaran. |
+| [created_by](attributes/created_by.md) | Relasi foreign key ke pengguna pembuat proposal pembayaran. |
 | [default_title](attributes/default_title.md) | The name a proposal has before anyone titles it: the week it was submitted in, and which of that week's it was from the second on. |
-| [finalized_at](attributes/finalized_at.md) | - |
-| [finalized_by](attributes/finalized_by.md) | - |
+| [finalized_at](attributes/finalized_at.md) | Timestamp penutupan akhir proposal oleh finalizer atau pencatatan batch `recorded`. |
+| [finalized_by](attributes/finalized_by.md) | Relasi opsional ke pengguna finalizer yang menutup proposal (null untuk batch `recorded` atau yang belum final). |
 | [has_matrix](attributes/has_matrix.md) | Whether this proposal's page draws the approval matrix (`MATRIX_STAGES`); the one rule the page, the answers panel of a line and the workbook read. |
 | [is_in_review](attributes/is_in_review.md) | Submitted and not finalized (`status` 'in_review'), read off the two columns: unlike `status`, never the events of a draft. |
-| [is_recorded](attributes/is_recorded.md) | - |
+| [is_recorded](attributes/is_recorded.md) | Properti boolean yang bernilai benar jika `finalized_at` terisi sementara `finalized_by_id` bernilai null. |
 | [label](attributes/label.md) | `title (#pk)`: how a proposal is named where two of them can share a title (`_shared_with`, the allocation calendar). |
 | [label_suffix](attributes/label_suffix.md) | The part of `label` after the title: the number, which no retitling changes. |
-| [LIFECYCLE](attributes/LIFECYCLE.md) | - |
+| [LIFECYCLE](attributes/LIFECYCLE.md) | Tuple urutan fase hidup proposal pembayaran dari `'draft'` sampai `'finalized'`. |
 | [lifecycle](attributes/lifecycle_2.md) | `LIFECYCLE` as (status, 'done' \| 'now' \| 'next') pairs for the path drawn in the page header; empty when recorded. |
-| [MATRIX_STAGES](attributes/MATRIX_STAGES.md) | - |
-| [note](attributes/note.md) | - |
-| [NOTE_LENGTH](attributes/NOTE_LENGTH.md) | - |
-| [objects](attributes/objects.md) | - |
+| [MATRIX_STAGES](attributes/MATRIX_STAGES.md) | Tuple status proposal (`'reviewing'`, `'in_review'`, `'finalized'`) yang menampilkan approval matrix per penilai. |
+| [note](attributes/note.md) | Judul teks proposal pembayaran yang ditampilkan dan dapat disunting. |
+| [NOTE_LENGTH](attributes/NOTE_LENGTH.md) | Batas maksimum panjang karakter (`200`) untuk judul proposal pada `clean_title`. |
+| [objects](attributes/objects.md) | Manager bawaan `PaymentBatch` yang menggunakan `PaymentBatchQuerySet`. |
 | [opening_balance](attributes/opening_balance.md) | IDR cash on hand the decision is made against, or None: no balance written for the day, or one without a rate. |
 | [opening_balance_day](attributes/opening_balance_day.md) | The day of the balances this proposal reads, the latest day any of its rows was written; None without rows. |
 | [opening_balance_lines](attributes/opening_balance_lines.md) | `[(finance.OpeningBalance row, its IDR)]`, IDR first; empty when none was chosen or taken. |
@@ -64,11 +64,11 @@ asked of the user each method receives; the batch keeps no list of seats.
 | [reviewed_by_id](attributes/reviewed_by_id.md) | The id of whoever started the review this batch went through, from the draft's lock on: also once it is submitted. |
 | [reviewer](attributes/reviewer.md) | The user who started the review the batch is under now, or None unless its `status` is 'reviewing'. |
 | [status](attributes/status.md) | 'draft' \| 'reviewing' \| 'in_review' \| 'finalized' \| 'recorded'. |
-| [STATUS_LABELS](attributes/STATUS_LABELS.md) | - |
-| [submitted_at](attributes/submitted_at.md) | - |
+| [STATUS_LABELS](attributes/STATUS_LABELS.md) | Pemetaan kode status proposal ke label tampilannya di antarmuka, PDF, dan metrik. |
+| [submitted_at](attributes/submitted_at.md) | Timestamp saat proposal diajukan ke approval matrix atau dicatat. |
 | [title](attributes/title.md) | What people call the proposal: its title (`note`), or `default_title` when there is none. |
-| [UNFINALIZED](attributes/UNFINALIZED.md) | - |
-| [UNSUBMITTED_STAGES](attributes/UNSUBMITTED_STAGES.md) | - |
+| [UNFINALIZED](attributes/UNFINALIZED.md) | Tuple status proposal sebelum finalisasi (`'draft'`, `'reviewing'`, `'in_review'`) ketika saldo alokasi masih dapat dipilih. |
+| [UNSUBMITTED_STAGES](attributes/UNSUBMITTED_STAGES.md) | Tuple status proposal sebelum pengajuan (`'draft'`, `'reviewing'`) yang barisnya masih dapat dicabut oleh sync. |
 | [week_ordinal](attributes/week_ordinal.md) | 1 for the first batch submitted in its week, 2 for the next, and so on; None for a draft and a recorded batch. |
 
 ## Methods
@@ -118,7 +118,7 @@ asked of the user each method receives; the batch keeps no list of seats.
 | [prime_opening_balances](methods/prime_opening_balances.md) | Read what the drafts among `batches` take for today once, so a list costs a few queries and not a few per draft. The caller prefetches `balance_pins`. With two drafts nothing is taken, so nothing is read for them. |
 | [prime_week_ordinals](methods/prime_week_ordinals.md) | Work out `week_ordinal` of every submitted batch in `batches` with no query. |
 | [record](methods/record.md) | A recorded batch of `installments`, made by `by`, who proposes payments (Treasury); returns it. |
-| [refresh_from_db](methods/refresh_from_db.md) | - |
+| [refresh_from_db](methods/refresh_from_db.md) | Memuat ulang field `PaymentBatch` dari database sekaligus menghapus cache internal pembacaan saldo pembukaan. |
 | [remove_line](methods/remove_line.md) | Take one line out of the draft. The installment stays, free to reuse. |
 | [remove_lines](methods/remove_lines.md) | Take lines out of the proposal under one lock, while it is at one of `stages`. The installments stay, free to reuse. |
 | [return_to_draft](methods/return_to_draft.md) | Unlock a proposal under review, so Treasury may change its lines again. Any `SUBMIT` holder may, a stand-in included. |
@@ -145,4 +145,4 @@ asked of the user each method receives; the batch keeps no list of seats.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `PaymentBatch` yang menetapkan `verbose_name` sebagai `'payment proposal'`. |

@@ -1,5 +1,7 @@
 # dimension_list
 
+Menampilkan daftar Dimension dan kriterianya secara berpaginasi dengan dukungan pencarian nama.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # post
 
+Memeriksa status lewat _tertutup sebelum memproses pembaruan pengajuan pencairan.
+
 ## Definition
 
 - **Type:** Method

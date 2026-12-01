@@ -1,5 +1,7 @@
 # badge
 
+Tuple `(label, tone)` untuk rendering badge status dari `ErpPayment.badge_for`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # criterion
 
+Relasi ForeignKey ke Criterion yang diberi skor.
+
 ## Definition
 
 - **Type:** Attribute

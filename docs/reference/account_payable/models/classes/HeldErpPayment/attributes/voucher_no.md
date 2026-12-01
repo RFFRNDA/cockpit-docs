@@ -1,5 +1,7 @@
 # voucher_no
 
+Salinan teks voucher pembayaran ERP (maksimal 255 karakter) sebagai acuan perbaikan.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # forwarder
 
+Nama penyedia jasa forwarder logistik utama bagi supplier.
+
 ## Definition
 
 - **Type:** Attribute

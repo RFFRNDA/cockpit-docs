@@ -1,5 +1,7 @@
 # noun
 
+Kata benda jamak untuk label jumlah baris pada TableSpec.
+
 ## Definition
 
 - **Type:** Attribute

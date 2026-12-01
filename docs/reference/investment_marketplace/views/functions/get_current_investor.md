@@ -1,5 +1,7 @@
 # get_current_investor
 
+Mengambil profil `Investor` dari session `simulated_investor_id`, atau fallback ke user `alice_investor` maupun record `Investor` pertama.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # investor
 
+Relasi ForeignKey ke `Investor` penerima dividen.
+
 ## Definition
 
 - **Type:** Attribute

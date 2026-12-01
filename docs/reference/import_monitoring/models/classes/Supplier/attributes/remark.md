@@ -1,5 +1,7 @@
 # remark
 
+Catatan umum tambahan mengenai supplier.
+
 ## Definition
 
 - **Type:** Attribute

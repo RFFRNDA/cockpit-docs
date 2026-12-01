@@ -16,4 +16,4 @@ class InvoiceFlag(param, *, choices=None, related_model=None, max_options=None, 
 
 | Method | Description |
 | :--- | :--- |
-| [apply](methods/apply.md) | - |
+| [apply](methods/apply.md) | Menyaring queryset `Invoice` menggunakan aturan watchlist `watchlist.flagged` untuk tanggal hari ini. |

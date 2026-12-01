@@ -1,5 +1,7 @@
 # amount
 
+Nominal dana yang ditempatkan dalam investasi.
+
 ## Definition
 
 - **Type:** Attribute

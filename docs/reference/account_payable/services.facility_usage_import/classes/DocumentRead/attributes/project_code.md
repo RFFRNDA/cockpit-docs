@@ -1,5 +1,7 @@
 # project_code
 
+Teks kode proyek dari kolom `Proyek`.
+
 ## Definition
 
 - **Type:** Attribute

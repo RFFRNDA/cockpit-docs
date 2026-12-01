@@ -1,5 +1,7 @@
 # post
 
+Menjalankan command `seed_gl_data` untuk mereset data GL lalu mengalihkan kembali ke dashboard GL.
+
 ## Definition
 
 - **Type:** Method

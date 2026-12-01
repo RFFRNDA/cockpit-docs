@@ -1,5 +1,7 @@
 # INVESTMENT
 
+Konstanta string `'INVESTMENT'` untuk baris mutasi debit akibat investasi.
+
 ## Definition
 
 - **Type:** Attribute

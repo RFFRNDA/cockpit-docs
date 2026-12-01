@@ -1,5 +1,7 @@
 # terms_and_conditions
 
+Teks syarat dan ketentuan yang dicantumkan pada Purchase Order.
+
 ## Definition
 
 - **Type:** Attribute

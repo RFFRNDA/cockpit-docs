@@ -1,5 +1,7 @@
 # entry1
 
+ID `APEntry` tertua dalam grup duplikat yang menjadi pembanding awal.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # document
 
+Instance `FacilityUsageDocument` yang diperiksa pada temuan ini.
+
 ## Definition
 
 - **Type:** Attribute

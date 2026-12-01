@@ -20,7 +20,7 @@ class AppliedTies
 
 | Attribute | Description |
 | :--- | :--- |
-| [covered](attributes/covered.md) | - |
-| [resize](attributes/resize.md) | - |
-| [resized_to](attributes/resized_to.md) | - |
-| [tied](attributes/tied.md) | - |
+| [covered](attributes/covered.md) | Jumlah installment tambahan yang ikut dilunasi oleh kelebihan nominal pembayaran berstatus posted. |
+| [resize](attributes/resize.md) | Kode status hasil penyesuaian ukuran installment sisa (`RESIZED`, `REMAINDER`, atau salah satu `RESIZE_*`). |
+| [resized_to](attributes/resized_to.md) | Nominal baru installment sisa yang disesuaikan atau dibuat, atau None jika ukuran tidak diubah. |
+| [tied](attributes/tied.md) | Jumlah pasangan pembayaran dan installment baru yang berhasil ditautkan dalam satu pemanggilan `apply_ties`. |

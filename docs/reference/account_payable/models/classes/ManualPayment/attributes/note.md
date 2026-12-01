@@ -1,5 +1,7 @@
 # note
 
+Catatan keterangan opsional untuk pembayaran manual di luar ERP.
+
 ## Definition
 
 - **Type:** Attribute

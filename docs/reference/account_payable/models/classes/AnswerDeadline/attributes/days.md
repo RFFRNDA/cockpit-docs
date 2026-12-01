@@ -1,5 +1,7 @@
 # days
 
+Jumlah hari penuh setelah tanggal pengajuan proposal hingga hari jatuh tempo pemberian jawaban.
+
 ## Definition
 
 - **Type:** Attribute

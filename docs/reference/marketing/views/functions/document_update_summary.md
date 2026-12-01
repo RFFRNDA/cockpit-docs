@@ -1,5 +1,7 @@
 # document_update_summary
 
+Memperbarui teks ringkasan (summary) pada RelatedDocument saat menerima POST dan kembali ke asal aksi dokumen.
+
 ## Definition
 
 - **Type:** Function

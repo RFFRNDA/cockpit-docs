@@ -1,5 +1,7 @@
 # journal
 
+CharField nama jurnal pembukuan baris entri GL.
+
 ## Definition
 
 - **Type:** Attribute

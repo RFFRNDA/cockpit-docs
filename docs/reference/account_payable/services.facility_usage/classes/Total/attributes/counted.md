@@ -1,5 +1,7 @@
 # counted
 
+Jumlah fasilitas dalam mata uang terkait yang penggunaan limitnya berhasil dihitung.
+
 ## Definition
 
 - **Type:** Attribute

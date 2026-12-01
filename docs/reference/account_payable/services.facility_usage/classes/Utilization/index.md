@@ -16,7 +16,7 @@ class Utilization
 
 | Attribute | Description |
 | :--- | :--- |
-| [facility](attributes/facility.md) | - |
+| [facility](attributes/facility.md) | Properti yang mengembalikan instance `finance.Facility` dari baris limit `row`. |
 | [remaining](attributes/remaining.md) | What is left of the limit, as `Used.remaining` says. |
-| [row](attributes/row.md) | - |
-| [used](attributes/used.md) | - |
+| [row](attributes/row.md) | Instance `finance.FacilityLimit` yang sedang berlaku pada tanggal acuan. |
+| [used](attributes/used.md) | Instance `Used` yang merangkum pemakaian limit fasilitas pada tanggal acuan. |

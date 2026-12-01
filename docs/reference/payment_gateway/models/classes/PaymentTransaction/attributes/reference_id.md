@@ -1,5 +1,7 @@
 # reference_id
 
+Kode referensi unik transaksi pada Payment Gateway.
+
 ## Definition
 
 - **Type:** Attribute

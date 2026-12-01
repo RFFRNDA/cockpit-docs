@@ -1,5 +1,7 @@
 # label
 
+Label teks ringkas kolom (kosong untuk kolom satu bulan biasa).
+
 ## Definition
 
 - **Type:** Attribute

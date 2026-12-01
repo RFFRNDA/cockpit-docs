@@ -1,5 +1,7 @@
 # element
 
+Relasi ke StrategicDirection pemilik tahapan proses.
+
 ## Definition
 
 - **Type:** Attribute

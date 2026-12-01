@@ -1,5 +1,7 @@
 # batch_assessment
 
+Menampilkan daftar bawahan berpaginasi beserta ringkasan kuota grade dan memproses penyimpanan skor kriteria serta final_grade secara batch.
+
 ## Definition
 
 - **Type:** Function

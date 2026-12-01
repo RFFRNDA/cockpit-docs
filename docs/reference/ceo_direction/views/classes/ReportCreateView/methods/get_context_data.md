@@ -1,5 +1,7 @@
 # get_context_data
 
+Menambahkan objek element StrategicDirection terkait ke konteks template.
+
 ## Definition
 
 - **Type:** Method

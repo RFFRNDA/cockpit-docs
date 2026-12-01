@@ -1,5 +1,7 @@
 # out_actual
 
+Total arus kas keluar aktual pada bulan ini dalam IDR.
+
 ## Definition
 
 - **Type:** Attribute

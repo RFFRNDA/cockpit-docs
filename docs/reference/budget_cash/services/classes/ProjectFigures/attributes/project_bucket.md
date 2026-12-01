@@ -1,5 +1,7 @@
 # project_bucket
 
+Baris `AccountRow` untuk wadah `unallocated_project`, atau `None` jika tidak ada.
+
 ## Definition
 
 - **Type:** Attribute

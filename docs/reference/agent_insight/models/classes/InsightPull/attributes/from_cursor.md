@@ -1,5 +1,7 @@
 # from_cursor
 
+Nilai kursor awal saat penarikan feed dimulai.
+
 ## Definition
 
 - **Type:** Attribute

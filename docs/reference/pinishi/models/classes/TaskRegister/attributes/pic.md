@@ -1,5 +1,7 @@
 # pic
 
+Nama orang atau divisi penanggung jawab pekerjaan.
+
 ## Definition
 
 - **Type:** Attribute

@@ -41,6 +41,6 @@ every vendor); a change to `SCORE` or `MIN_LETTERS` gives the kept pairs another
 
 | Attribute | Description |
 | :--- | :--- |
-| [CACHE_KEY](attributes/CACHE_KEY.md) | - |
-| [MIN_LETTERS](attributes/MIN_LETTERS.md) | - |
-| [SCORE](attributes/SCORE.md) | - |
+| [CACHE_KEY](attributes/CACHE_KEY.md) | Kunci cache bersama untuk menyimpan daftar pasangan vendor mirip beserta digest nama vendor. |
+| [MIN_LETTERS](attributes/MIN_LETTERS.md) | Batas minimum jumlah huruf non-spasi (`5`) setelah penghapusan bentuk badan hukum agar nama vendor ikut dibandingkan. |
+| [SCORE](attributes/SCORE.md) | Ambang minimum skor Dice trigram (`Fraction(4, 5)`) agar dua vendor ditawarkan sebagai pasangan bernama mirip. |

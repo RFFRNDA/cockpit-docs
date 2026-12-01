@@ -1,5 +1,7 @@
 # document_comment_delete
 
+View POST untuk menghapus `DocumentComment` dan mengembalikan respons ke halaman daftar dokumen proyek atau global.
+
 ## Definition
 
 - **Type:** Function

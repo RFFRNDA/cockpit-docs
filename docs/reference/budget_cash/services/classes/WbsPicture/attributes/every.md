@@ -1,5 +1,7 @@
 # every
 
+Objek `WbsFill` yang mencatat keterisian kolom pada seluruh node WBS proyek.
+
 ## Definition
 
 - **Type:** Attribute

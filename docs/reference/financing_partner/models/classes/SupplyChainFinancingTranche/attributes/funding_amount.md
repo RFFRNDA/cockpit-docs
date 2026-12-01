@@ -1,5 +1,7 @@
 # funding_amount
 
+Nominal dana tranche dalam nilai desimal non-negatif.
+
 ## Definition
 
 - **Type:** Attribute

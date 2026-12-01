@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [kind](kind.md) | - | - |
+| [kind](kind.md) | - | Penanda jenis kontrol filter (`'search'`) agar komponen tabel merendernya sebagai kotak pencarian teks. |

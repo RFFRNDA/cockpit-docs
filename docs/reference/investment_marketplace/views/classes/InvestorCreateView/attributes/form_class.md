@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form Django yang digunakan untuk pembuatan profil investor, yaitu `InvestorForm`.
+
 ## Definition
 
 - **Type:** Attribute

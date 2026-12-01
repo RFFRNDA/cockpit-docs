@@ -1,5 +1,7 @@
 # severity
 
+Tingkat keparahan pill peringatan pada portfolio (`'danger'` atau `'warn'`).
+
 ## Definition
 
 - **Type:** Attribute

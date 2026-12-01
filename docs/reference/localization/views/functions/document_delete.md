@@ -1,5 +1,7 @@
 # document_delete
 
+View POST untuk menghapus `RelatedDocument` dan mengembalikan respons ke halaman daftar dokumen.
+
 ## Definition
 
 - **Type:** Function

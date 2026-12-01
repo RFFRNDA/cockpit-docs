@@ -16,4 +16,4 @@ class PulangKeProjectIni
 
 | Method | Description |
 | :--- | :--- |
-| [project_id_tujuan](methods/project_id_tujuan.md) | - |
+| [project_id_tujuan](methods/project_id_tujuan.md) | Mengembalikan primary key dari self.object (objek Project itu sendiri) sebagai ID proyek tujuan. |

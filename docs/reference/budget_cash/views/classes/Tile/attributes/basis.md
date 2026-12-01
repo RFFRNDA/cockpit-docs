@@ -1,5 +1,7 @@
 # basis
 
+Teks penjelasan rumus atau sumber angka kotak KPI yang ditampilkan sebagai tooltip.
+
 ## Definition
 
 - **Type:** Attribute

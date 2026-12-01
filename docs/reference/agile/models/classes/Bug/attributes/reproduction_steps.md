@@ -1,5 +1,7 @@
 # reproduction_steps
 
+Langkah-langkah teks untuk mereproduksi bug.
+
 ## Definition
 
 - **Type:** Attribute

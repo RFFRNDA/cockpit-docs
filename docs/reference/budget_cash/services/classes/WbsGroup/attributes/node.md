@@ -1,5 +1,7 @@
 # node
 
+Objek `WBSNode` hasil sinkronisasi untuk kelompok ini, atau `None` jika belum ada.
+
 ## Definition
 
 - **Type:** Attribute

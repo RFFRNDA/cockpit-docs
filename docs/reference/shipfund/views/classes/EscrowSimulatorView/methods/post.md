@@ -1,5 +1,7 @@
 # post
 
+Memastikan backend escrow adalah mode simulasi lalu memicu catat_setoran, catat_eksekusi, atau catat_penolakan sesuai peristiwa pada permintaan POST.
+
 ## Definition
 
 - **Type:** Method

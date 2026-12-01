@@ -1,5 +1,7 @@
 # board
 
+Relasi ke Board Kanban pemilik card.
+
 ## Definition
 
 - **Type:** Attribute

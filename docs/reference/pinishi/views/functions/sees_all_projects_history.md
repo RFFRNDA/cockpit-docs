@@ -1,5 +1,7 @@
 # sees_all_projects_history
 
+Memeriksa apakah pengguna terautentikasi memiliki izin melihat riwayat perubahan seluruh proyek (`rbac.HISTORY`).
+
 ## Definition
 
 - **Type:** Function

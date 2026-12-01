@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form SprintForm yang digunakan untuk menyunting sprint.
+
 ## Definition
 
 - **Type:** Attribute

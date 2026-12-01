@@ -1,5 +1,7 @@
 # issue_tracker
 
+View pelacak isu Pinishi yang menampilkan daftar aktif dan terselesaikan dari `Obstacle` dan `BodRequest` beserta pencarian, filter, dan paginasi.
+
 ## Definition
 
 - **Type:** Function

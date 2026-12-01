@@ -1,5 +1,7 @@
 # note
 
+Judul teks proposal pembayaran yang ditampilkan dan dapat disunting.
+
 ## Definition
 
 - **Type:** Attribute

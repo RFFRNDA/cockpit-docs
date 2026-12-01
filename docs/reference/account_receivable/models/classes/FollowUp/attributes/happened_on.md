@@ -1,5 +1,7 @@
 # happened_on
 
+DateField tanggal dilakukannya kontak pelanggan atau pencatatan catatan internal.
+
 ## Definition
 
 - **Type:** Attribute

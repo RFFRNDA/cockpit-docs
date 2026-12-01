@@ -1,5 +1,7 @@
 # post
 
+Menautkan `PurchasingPlan` ke `MaterialCatalog` serta `TaskRegister` yang sesuai dan membuat `SCMProjectRequirement` baru.
+
 ## Definition
 
 - **Type:** Method

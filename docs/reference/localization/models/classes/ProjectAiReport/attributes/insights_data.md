@@ -1,5 +1,7 @@
 # insights_data
 
+Data JSON terstruktur berupa daftar wawasan strategis.
+
 ## Definition
 
 - **Type:** Attribute

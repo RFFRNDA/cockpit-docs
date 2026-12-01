@@ -1,5 +1,7 @@
 # model
 
+Model target yang dihapus, yaitu `PurchasingActivityComment`.
+
 ## Definition
 
 - **Type:** Attribute

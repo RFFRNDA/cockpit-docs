@@ -22,12 +22,12 @@ ignored at render time rather than raising, as for `NavNodeOverride`.
 
 | Attribute | Description |
 | :--- | :--- |
-| [key](attributes/key.md) | - |
-| [position](attributes/position.md) | - |
-| [role](attributes/role.md) | - |
+| [key](attributes/key.md) | Kunci node statis berhalaman dari landing_nav.TREE yang disematkan pada band Quick Access. |
+| [position](attributes/position.md) | Urutan tampilan pin di dalam band Quick Access dengan 0 sebagai posisi pertama. |
+| [role](attributes/role.md) | Relasi ForeignKey ke custom_auth.Role yang berhak melihat pin Quick Access ini. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata model QuickAccessPin berupa verbose_name dan unique constraint (role, key). |

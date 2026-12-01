@@ -16,8 +16,8 @@ class ProcurementBiddingRound
 
 | Attribute | Description |
 | :--- | :--- |
-| [bid_deadline](attributes/bid_deadline.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [is_published](attributes/is_published.md) | - |
-| [project](attributes/project.md) | - |
-| [title](attributes/title.md) | - |
+| [bid_deadline](attributes/bid_deadline.md) | Tanggal batas akhir pengajuan penawaran harga oleh vendor pada putaran tender. |
+| [created_at](attributes/created_at.md) | Timestamp waktu dibuatnya putaran bidding pengadaan. |
+| [is_published](attributes/is_published.md) | Penanda apakah daftar material putaran tender sudah dipublikasikan ke vendor. |
+| [project](attributes/project.md) | Relasi ForeignKey ke `pinishi.Project` yang memiliki putaran bidding ini. |
+| [title](attributes/title.md) | Judul putaran tender pengadaan material untuk proyek terkait. |

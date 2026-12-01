@@ -1,5 +1,7 @@
 # get
 
+Memeriksa apakah tahap berstatus siap periksa lewat _belum_diajukan lalu merender MilestoneVerifikasiForm kosong.
+
 ## Definition
 
 - **Type:** Method

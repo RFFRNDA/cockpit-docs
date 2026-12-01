@@ -22,14 +22,14 @@ another.
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [currency](attributes/currency.md) | - |
-| [paid_on](attributes/paid_on.md) | - |
-| [payment_term](attributes/payment_term.md) | - |
-| [project_id](attributes/project_id.md) | - |
+| [amount](attributes/amount.md) | Nominal uang yang dibayarkan pada termin cicilan ini. |
+| [currency](attributes/currency.md) | Mata uang pembayaran berdasarkan pilihan `Currency` dengan bawaan `IDR`. |
+| [paid_on](attributes/paid_on.md) | Tanggal dilakukannya pembayaran cicilan. |
+| [payment_term](attributes/payment_term.md) | FK ke `PaymentTerm` tujuan dari pembayaran cicilan ini. |
+| [project_id](attributes/project_id.md) | Properti yang mengembalikan `project_id` melalui `payment_term` induknya. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi `Meta` yang mengurutkan cicilan menurut `paid_on` lalu `id` dan membatasi `amount` harus lebih besar dari nol. |

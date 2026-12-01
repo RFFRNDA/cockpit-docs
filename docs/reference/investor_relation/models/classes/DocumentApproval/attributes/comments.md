@@ -1,5 +1,7 @@
 # comments
 
+Komentar atau catatan opsional dari peninjau atas dokumen.
+
 ## Definition
 
 - **Type:** Attribute

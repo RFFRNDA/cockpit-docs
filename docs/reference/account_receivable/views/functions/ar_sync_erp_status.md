@@ -1,5 +1,7 @@
 # ar_sync_erp_status
 
+View JSON yang mengembalikan status terkini proses sinkronisasi ERP AR via `erp_run.status_view`.
+
 ## Definition
 
 - **Type:** Function

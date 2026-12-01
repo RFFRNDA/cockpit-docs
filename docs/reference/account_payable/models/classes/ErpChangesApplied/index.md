@@ -16,6 +16,6 @@ class ErpChangesApplied
 
 | Attribute | Description |
 | :--- | :--- |
-| [recorded](attributes/recorded.md) | - |
-| [recorded_count](attributes/recorded_count.md) | - |
-| [removed_count](attributes/removed_count.md) | - |
+| [recorded](attributes/recorded.md) | Instance `PaymentBatch` tercatat yang dibuat untuk menampung baris yang sudah dibayar di ERP, atau None bila tidak ada. |
+| [recorded_count](attributes/recorded_count.md) | Jumlah baris draft yang sudah dibayar di ERP dan dipindahkan ke batch tercatat. |
+| [removed_count](attributes/removed_count.md) | Jumlah baris draft yang pembayarannya dibatalkan di ERP sehingga dikeluarkan dari draft. |

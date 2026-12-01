@@ -1,5 +1,7 @@
 # actual_start
 
+DateField opsional tanggal mulainya tugas node secara aktual.
+
 ## Definition
 
 - **Type:** Attribute

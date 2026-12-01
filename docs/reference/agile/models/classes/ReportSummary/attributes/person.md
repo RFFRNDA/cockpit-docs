@@ -1,5 +1,7 @@
 # person
 
+Relasi ke pengguna yang diringkas kinerjanya oleh agen AI.
+
 ## Definition
 
 - **Type:** Attribute

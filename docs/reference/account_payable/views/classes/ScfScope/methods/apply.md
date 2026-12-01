@@ -1,5 +1,7 @@
 # apply
 
+Menyaring queryset `APEntry` berdasarkan status SCF (`scf` atau `non_scf`) menggunakan `services.scf.among()`.
+
 ## Definition
 
 - **Type:** Method

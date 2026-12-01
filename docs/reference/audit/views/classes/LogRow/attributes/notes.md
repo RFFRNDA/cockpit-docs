@@ -1,5 +1,7 @@
 # notes
 
+Daftar tuple (label, teks) berisi catatan tambahan yang dirakit dari additional_data berdasarkan NOTE_LABELS.
+
 ## Definition
 
 - **Type:** Attribute

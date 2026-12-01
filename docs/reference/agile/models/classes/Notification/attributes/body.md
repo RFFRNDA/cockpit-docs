@@ -1,5 +1,7 @@
 # body
 
+Isi teks pesan notifikasi Agile.
+
 ## Definition
 
 - **Type:** Attribute

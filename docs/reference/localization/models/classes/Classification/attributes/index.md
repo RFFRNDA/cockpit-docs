@@ -2,4 +2,4 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [name](name.md) | - | - |
+| [name](name.md) | - | Nama badan klasifikasi kapal. |

@@ -1,5 +1,7 @@
 # document_status
 
+Teks status dokumen dari kolom `Status Dokumen` pada baris tahap UPAS.
+
 ## Definition
 
 - **Type:** Attribute

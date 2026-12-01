@@ -1,5 +1,7 @@
 # catatan_review
 
+Catatan keputusan admin saat menyetujui, menolak, atau membatalkan campaign.
+
 ## Definition
 
 - **Type:** Attribute

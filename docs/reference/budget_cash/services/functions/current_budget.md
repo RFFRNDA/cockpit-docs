@@ -1,5 +1,7 @@
 # current_budget
 
+Menghitung current budget sebagai penjumlahan `ipp`, `addition`, dan `switched`.
+
 ## Definition
 
 - **Type:** Function

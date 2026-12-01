@@ -1,5 +1,7 @@
 # entry
 
+ID `APEntry` pemilik pembayaran terkait apabila nomor ditemukan pada sebuah AP.
+
 ## Definition
 
 - **Type:** Attribute

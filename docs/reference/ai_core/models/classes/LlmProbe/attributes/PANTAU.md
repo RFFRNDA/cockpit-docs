@@ -1,5 +1,7 @@
 # PANTAU
 
+Konstanta penanda sumber pemeriksaan berkala VM-LLM.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # gate_id
 
+ID unik pencatatan penerimaan barang di gerbang yard.
+
 ## Definition
 
 - **Type:** Attribute

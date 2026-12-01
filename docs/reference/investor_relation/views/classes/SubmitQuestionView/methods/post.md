@@ -1,5 +1,7 @@
 # post
 
+Memvalidasi bahwa teks pertanyaan tidak kosong, menyimpan objek InvestorQuestion baru, lalu mengarahkan kembali ke dashboard Investor Relation.
+
 ## Definition
 
 - **Type:** Method

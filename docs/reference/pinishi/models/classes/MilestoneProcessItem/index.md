@@ -21,15 +21,15 @@ edited the same way on the page; only approval steps use `done`.
 
 | Attribute | Description |
 | :--- | :--- |
-| [done](attributes/done.md) | - |
-| [kind](attributes/kind.md) | - |
-| [process](attributes/process.md) | - |
-| [seq](attributes/seq.md) | - |
-| [text](attributes/text.md) | - |
+| [done](attributes/done.md) | Penanda boolean apakah item bertipe `APPROVAL` sudah dicentang selesai. |
+| [kind](attributes/kind.md) | Jenis item pada langkah milestone berdasarkan `MilestoneProcessItem.Kind`. |
+| [process](attributes/process.md) | FK ke `MilestoneProcess` induk tempat item ini berada. |
+| [seq](attributes/seq.md) | Nomor urut tampilan item di dalam proses milestone. |
+| [text](attributes/text.md) | Teks uraian rincian atau langkah approval. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Kind` | - |
-| `Meta` | - |
+| `Kind` | Pilihan `TextChoices` untuk jenis baris item proses milestone (`Rincian` atau `Approval`). |
+| `Meta` | Konfigurasi `Meta` yang mengurutkan item proses menurut `seq` lalu `pk`. |

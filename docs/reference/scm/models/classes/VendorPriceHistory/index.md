@@ -21,11 +21,11 @@ share a date; the one written last is the price of that date.
 
 | Attribute | Description |
 | :--- | :--- |
-| [created_at](attributes/created_at.md) | - |
-| [currency](attributes/currency.md) | - |
-| [effective_date](attributes/effective_date.md) | - |
-| [matrix](attributes/matrix.md) | - |
-| [unit_price](attributes/unit_price.md) | - |
+| [created_at](attributes/created_at.md) | Timestamp waktu pencatatan baris riwayat harga vendor. |
+| [currency](attributes/currency.md) | Kode mata uang tiga huruf untuk harga satuan historis ini. |
+| [effective_date](attributes/effective_date.md) | Tanggal mulai berlakunya harga satuan pada baris riwayat. |
+| [matrix](attributes/matrix.md) | Relasi ForeignKey ke `VendorCandidateMatrix` pemilik riwayat harga ini. |
+| [unit_price](attributes/unit_price.md) | Nilai harga satuan pada tanggal efektif tertentu dengan batas minimal 0. |
 
 ## Nested Classes
 

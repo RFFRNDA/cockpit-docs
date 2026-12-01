@@ -1,5 +1,7 @@
 # who
 
+Penanggung jawab (PIC) butir agenda (`Who`).
+
 ## Definition
 
 - **Type:** Attribute

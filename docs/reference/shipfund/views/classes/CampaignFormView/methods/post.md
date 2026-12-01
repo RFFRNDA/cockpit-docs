@@ -1,5 +1,7 @@
 # post
 
+Memvalidasi hak sunting dan PaketCampaignForm, menetapkan owner saat pembuatan baru, menyimpan campaign beserta skema dan rekening escrow secara atomik, lalu mengarahkan ke halaman detail.
+
 ## Definition
 
 - **Type:** Method

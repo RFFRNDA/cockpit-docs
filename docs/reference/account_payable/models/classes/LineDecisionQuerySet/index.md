@@ -1,5 +1,7 @@
 # LineDecisionQuerySet
 
+QuerySet kustom untuk `LineDecision` yang memfilter sel finalizer, sel tampil di matrix, kolom tersembunyi, serta mencatat jawaban.
+
 ## Definition
 
 - **Type:** Class

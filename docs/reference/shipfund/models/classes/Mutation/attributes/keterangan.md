@@ -1,5 +1,7 @@
 # keterangan
 
+Keterangan ringkas mengenai sebab dan tujuan baris mutasi.
+
 ## Definition
 
 - **Type:** Attribute

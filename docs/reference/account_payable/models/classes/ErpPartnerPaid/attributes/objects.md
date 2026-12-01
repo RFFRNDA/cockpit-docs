@@ -1,5 +1,7 @@
 # objects
 
+Manager bawaan `ErpPartnerPaid` yang menggunakan `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

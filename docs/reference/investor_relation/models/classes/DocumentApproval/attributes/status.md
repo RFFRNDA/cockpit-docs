@@ -1,5 +1,7 @@
 # status
 
+Status keputusan persetujuan dokumen sesuai pilihan pada STATUS_CHOICES.
+
 ## Definition
 
 - **Type:** Attribute

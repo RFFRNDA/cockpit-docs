@@ -26,12 +26,12 @@ stored. A row without a source is one a person typed, or `import_cashflow` or `f
 
 | Attribute | Description |
 | :--- | :--- |
-| [currency](attributes/currency.md) | - |
-| [date](attributes/date.md) | - |
-| [LIMIT](attributes/LIMIT.md) | - |
-| [objects](attributes/objects.md) | - |
-| [QUANTUM](attributes/QUANTUM.md) | - |
-| [value_to_idr](attributes/value_to_idr.md) | - |
+| [currency](attributes/currency.md) | ForeignKey (`CASCADE`) ke `Currency` pemilik catatan nilai tukar ini. |
+| [date](attributes/date.md) | DateField tanggal berlakunya nilai kurs terhadap IDR. |
+| [LIMIT](attributes/LIMIT.md) | Batas atas eksklusif (`Decimal(10) ** 11`) bagi nilai kurs yang dapat disimpan pada `value_to_idr`. |
+| [objects](attributes/objects.md) | Manager default `CurrencyConverter` berbasis `GuardedQuerySet`. |
+| [QUANTUM](attributes/QUANTUM.md) | Konstanta presisi empat angka desimal (`Decimal('0.0001')`) untuk pembulatan kurs `storable`. |
+| [value_to_idr](attributes/value_to_idr.md) | DecimalField nilai tukar 1 unit mata uang ke IDR (`max_digits=15`, `decimal_places=4`). |
 
 ## Methods
 
@@ -46,4 +46,4 @@ stored. A row without a source is one a person typed, or `import_cashflow` or `f
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi nama tabel `finance_currencyconverter` serta unique constraint pada `currency`, `date`, dan `value_to_idr`. |

@@ -1,5 +1,7 @@
 # token_manager.services
 
+Layanan CRUD untuk menyimpan, mengambil, dan menghapus Token pengguna pada tabel Token.
+
 ## Definition
 
 - **Type:** Module

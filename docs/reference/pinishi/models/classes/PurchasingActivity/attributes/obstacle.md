@@ -1,5 +1,7 @@
 # obstacle
 
+Catatan kendala pada tahap pengadaan ini secara opsional.
+
 ## Definition
 
 - **Type:** Attribute

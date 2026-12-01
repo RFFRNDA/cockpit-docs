@@ -1,5 +1,7 @@
 # code
 
+CharField opsional kode baris IPP dari ERP.
+
 ## Definition
 
 - **Type:** Attribute

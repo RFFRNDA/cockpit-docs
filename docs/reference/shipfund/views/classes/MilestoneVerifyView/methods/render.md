@@ -1,5 +1,7 @@
 # render
 
+Mengembalikan TemplateResponse berisi milestone, campaign, form verifikasi, DocumentForm, daftar bukti, dan flag may_upload_report.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # interest_rate
 
+Persentase suku bunga tahunan yang berlaku pada fasilitas kredit.
+
 ## Definition
 
 - **Type:** Attribute

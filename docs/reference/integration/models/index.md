@@ -1,5 +1,7 @@
 # integration.models
 
+Model katalog metadata ClickHouse untuk database, tabel, kolom, profil kolom, serta model dasar penanda asal baris ERP.
+
 ## Definition
 
 - **Type:** Module

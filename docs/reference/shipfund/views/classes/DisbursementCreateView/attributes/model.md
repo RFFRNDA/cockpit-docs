@@ -1,5 +1,7 @@
 # model
 
+Kelas model Disbursement yang dibuat oleh view ini.
+
 ## Definition
 
 - **Type:** Attribute

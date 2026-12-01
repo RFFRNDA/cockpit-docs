@@ -39,13 +39,13 @@ uses, while `CenterData.code` is canonical lower case.
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
-| [is_active](attributes/is_active.md) | - |
-| [is_main_project](attributes/is_main_project.md) | - |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
-| [schedule_end](attributes/schedule_end.md) | - |
-| [schedule_start](attributes/schedule_start.md) | - |
-| [segment](attributes/segment.md) | - |
-| [state](attributes/state.md) | - |
-| [synced_at](attributes/synced_at.md) | - |
+| [code](attributes/code.md) | CharField kode unik proyek sebagaimana tercatat di ERP. |
+| [is_active](attributes/is_active.md) | BooleanField nullable penanda status aktif proyek di ERP (`project_project.active`). |
+| [is_main_project](attributes/is_main_project.md) | BooleanField keputusan Treasury yang menandai proyek termasuk daftar proyek utama. |
+| [name](attributes/name.md) | TextField opsional nama proyek yang disinkronkan dari ERP. |
+| [objects](attributes/objects.md) | Manager default `Project` berbasis `GuardedQuerySet`. |
+| [schedule_end](attributes/schedule_end.md) | DateField opsional tanggal akhir jadwal proyek dari ERP (`ks_project_end`). |
+| [schedule_start](attributes/schedule_start.md) | DateField opsional tanggal mulai jadwal proyek dari ERP (`ks_project_start`). |
+| [segment](attributes/segment.md) | IntegerField opsional ID segmen produk proyek dari ERP (`product_kind_id`). |
+| [state](attributes/state.md) | CharField opsional status siklus proyek di ERP (`project_project.state`). |
+| [synced_at](attributes/synced_at.md) | DateTimeField (`auto_now=True`) waktu sinkronisasi terakhir data proyek dari ERP. |

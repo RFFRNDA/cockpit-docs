@@ -1,5 +1,7 @@
 # get_context_data
 
+Memastikan pemetaan proyek yang belum terdaftar, menerapkan filter, serta menyusun KPI, S-curve, obstacle, BoD request, dan purchasing milestones.
+
 ## Definition
 
 - **Type:** Method

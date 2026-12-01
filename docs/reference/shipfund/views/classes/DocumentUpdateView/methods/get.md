@@ -1,5 +1,7 @@
 # get
 
+Memeriksa izin dan status lewat bukti_yang_boleh_dibereskan lalu merender DocumentForm untuk menyunting dokumen.
+
 ## Definition
 
 - **Type:** Method

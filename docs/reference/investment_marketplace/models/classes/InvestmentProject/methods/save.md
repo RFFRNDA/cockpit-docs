@@ -1,5 +1,7 @@
 # save
 
+Menjalankan `full_clean()` untuk memvalidasi seluruh aturan model sebelum menyimpan instance `InvestmentProject`.
+
 ## Definition
 
 - **Type:** Method

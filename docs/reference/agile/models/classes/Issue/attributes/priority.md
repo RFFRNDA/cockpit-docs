@@ -1,5 +1,7 @@
 # priority
 
+Tingkat prioritas card berdasarkan Issue.Priority dengan bawaan Medium.
+
 ## Definition
 
 - **Type:** Attribute

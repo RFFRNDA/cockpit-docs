@@ -1,5 +1,7 @@
 # status
 
+CharField pilihan `Status` yang ditetapkan oleh event ini.
+
 ## Definition
 
 - **Type:** Attribute

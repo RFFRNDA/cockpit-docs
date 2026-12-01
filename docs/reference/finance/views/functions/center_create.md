@@ -1,5 +1,7 @@
 # center_create
 
+View CRUD untuk membuat baris `CenterData` baru lewat `CenterDataForm` dan kembali ke daftar center.
+
 ## Definition
 
 - **Type:** Function

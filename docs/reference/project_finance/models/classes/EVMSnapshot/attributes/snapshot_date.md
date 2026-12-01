@@ -1,5 +1,7 @@
 # snapshot_date
 
+DateField tanggal penanda periode pencatatan snapshot EVM.
+
 ## Definition
 
 - **Type:** Attribute

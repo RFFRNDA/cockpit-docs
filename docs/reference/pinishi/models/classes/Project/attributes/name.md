@@ -1,5 +1,7 @@
 # name
 
+Nama proyek atau kapal.
+
 ## Definition
 
 - **Type:** Attribute

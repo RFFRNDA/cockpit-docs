@@ -1,5 +1,7 @@
 # date
 
+Tanggal pelaksanaan rapat.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # author
 
+ForeignKey (`PROTECT`) ke model user pencatat entri tindak lanjut ini.
+
 ## Definition
 
 - **Type:** Attribute

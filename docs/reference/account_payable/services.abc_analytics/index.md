@@ -1,5 +1,7 @@
 # account_payable.services.abc_analytics
 
+Menyediakan `ABCAnalyticsService` untuk mengelompokkan vendor ke kelas Pareto A, B, dan C beserta jumlah vendor dan total nominalnya.
+
 ## Definition
 
 - **Type:** Module
@@ -10,4 +12,4 @@
 
 | Class | Description |
 | :--- | :--- |
-| [ABCAnalyticsService](classes/ABCAnalyticsService/index.md) | - |
+| [ABCAnalyticsService](classes/ABCAnalyticsService/index.md) | Layanan analitik yang mengklasifikasikan vendor ke dalam kelas Pareto A, B, dan C berdasarkan hasil konsentrasi vendor. |

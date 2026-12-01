@@ -1,5 +1,7 @@
 # save
 
+Menghitung `planned` dan `actual`, mengisi klasifikasi bawaan, menginisialisasi tanggal milestone, serta mencatat perubahan `actual_step`.
+
 ## Definition
 
 - **Type:** Method

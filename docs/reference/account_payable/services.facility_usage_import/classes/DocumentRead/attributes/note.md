@@ -1,5 +1,7 @@
 # note
 
+Teks keterangan dokumen dari kolom `Keterangan`.
+
 ## Definition
 
 - **Type:** Attribute

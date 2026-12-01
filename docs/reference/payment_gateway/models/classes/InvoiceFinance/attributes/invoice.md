@@ -1,5 +1,7 @@
 # invoice
 
+Relasi ForeignKey ke Invoice yang diajukan untuk pembiayaan.
+
 ## Definition
 
 - **Type:** Attribute

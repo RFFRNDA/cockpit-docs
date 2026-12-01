@@ -1,5 +1,7 @@
 # recorded_count
 
+Jumlah pembayaran posted yang dicatat ke batch `recorded`.
+
 ## Definition
 
 - **Type:** Attribute

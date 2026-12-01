@@ -1,5 +1,7 @@
 # currency
 
+Relasi foreign key ke `Currency` mata uang pembayaran.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # invoice_list
 
+View untuk menampilkan halaman daftar dokumen piutang lengkap dengan toolbar filter, paginasi, dan tautan unduh Excel.
+
 ## Definition
 
 - **Type:** Function

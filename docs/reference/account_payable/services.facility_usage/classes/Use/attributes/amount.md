@@ -1,5 +1,7 @@
 # amount
 
+Nominal penggunaan fasilitas dari dokumen atau BTD ini, atau None jika tidak tercantum di daftar bank.
+
 ## Definition
 
 - **Type:** Attribute

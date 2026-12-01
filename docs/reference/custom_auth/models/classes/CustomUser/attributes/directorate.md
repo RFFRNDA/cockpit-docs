@@ -1,5 +1,7 @@
 # directorate
 
+Keterangan deskriptif direktorat asal pengguna pada struktur organisasi.
+
 ## Definition
 
 - **Type:** Attribute

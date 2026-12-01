@@ -1,5 +1,7 @@
 # project
 
+ForeignKey opsional (`SET_NULL`) ke `Project` tempat baris piutang dibukukan.
+
 ## Definition
 
 - **Type:** Attribute

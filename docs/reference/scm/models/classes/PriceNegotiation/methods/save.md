@@ -1,5 +1,7 @@
 # save
 
+Menyimpan negosiasi serta menyinkronkan status kebutuhan proyek menjadi `'NEGOTIATING'` atau otomatis membuat `PriceDeal` saat `'AGREED'`.
+
 ## Definition
 
 - **Type:** Method

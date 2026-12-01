@@ -1,5 +1,7 @@
 # route
 
+Jalur pemrosesan yang menghasilkan jawaban berdasarkan pilihan ROUTES.
+
 ## Definition
 
 - **Type:** Attribute

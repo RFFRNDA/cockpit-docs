@@ -1,5 +1,7 @@
 # description
 
+Deskripsi singkat keterangan transaksi Escrow.
+
 ## Definition
 
 - **Type:** Attribute

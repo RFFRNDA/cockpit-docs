@@ -1,5 +1,7 @@
 # eac_floor
 
+Menghitung batas bawah EAC sebagai `actual` ditambah nilai terbesar antara sisa anggaran atau sisa komitmen terbuka.
+
 ## Definition
 
 - **Type:** Function

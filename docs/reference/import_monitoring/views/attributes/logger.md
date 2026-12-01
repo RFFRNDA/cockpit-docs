@@ -1,5 +1,7 @@
 # logger
 
+Instance logger modul `import_monitoring.views`.
+
 ## Definition
 
 - **Type:** Attribute

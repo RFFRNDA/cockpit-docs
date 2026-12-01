@@ -1,5 +1,7 @@
 # ProjectDeleteView
 
+DeleteView untuk menghapus satu instance Project.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class ProjectDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
+| [model](attributes/model.md) | Model Project yang dihapus oleh view ini. |

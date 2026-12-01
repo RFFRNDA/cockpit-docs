@@ -1,5 +1,7 @@
 # FILE
 
+Konstanta kode sumber `'file'` untuk impor dari unggahan file `.xlsx`.
+
 ## Definition
 
 - **Type:** Attribute

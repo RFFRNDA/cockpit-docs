@@ -1,5 +1,7 @@
 # model
 
+Menentukan model Obstacle untuk view pembaruan.
+
 ## Definition
 
 - **Type:** Attribute

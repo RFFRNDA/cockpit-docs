@@ -1,5 +1,7 @@
 # title
 
+Judul ringkas bug.
+
 ## Definition
 
 - **Type:** Attribute

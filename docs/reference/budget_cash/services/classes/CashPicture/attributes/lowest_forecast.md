@@ -1,5 +1,7 @@
 # lowest_forecast
 
+Nilai posisi kas bersih terendah selama horizon bulan prakiraan ke depan, atau `None`.
+
 ## Definition
 
 - **Type:** Attribute

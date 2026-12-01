@@ -1,5 +1,7 @@
 # content
 
+Isi teks lengkap pengumuman.
+
 ## Definition
 
 - **Type:** Attribute

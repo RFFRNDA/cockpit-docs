@@ -1,5 +1,7 @@
 # post
 
+Memeriksa izin persona.diizinkan dan keabsahan pilihan persona, memperbarui atau menghapus kunci sesi persona, lalu mengarahkan ke URL dari method tujuan.
+
 ## Definition
 
 - **Type:** Method

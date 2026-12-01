@@ -1,5 +1,7 @@
 # instance
 
+ForeignKey (`CASCADE`) ke `WorkflowInstance` pemilik tugas ini.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # cost_item_delete
 
+View CRUD untuk menghapus satu `CostItem` dengan konfirmasi serta pengalihan ke `next` atau dashboard proyek.
+
 ## Definition
 
 - **Type:** Function

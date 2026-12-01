@@ -39,10 +39,10 @@ dananya dan di halaman campaign-nya sesudahnya.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.REVIEW yang membatasi pembatalan campaign hanya kepada peninjau. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi kelayakan pembatalan campaign, kecukupan dana tersedia di escrow, dan alasan pembatalan, lalu menginstruksikan pengembalian dana, mengubah status ke BATAL, dan mengirim notifikasi. |

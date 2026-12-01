@@ -1,5 +1,7 @@
 # voucher
 
+Teks nomor voucher pembayaran ERP terkait, atau string kosong bila tidak ada.
+
 ## Definition
 
 - **Type:** Attribute

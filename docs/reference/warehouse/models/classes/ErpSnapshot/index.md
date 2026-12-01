@@ -21,6 +21,6 @@ ERP. One row per key; `payload` is the whole read, encoded by `warehouse.snapsho
 
 | Attribute | Description |
 | :--- | :--- |
-| [key](attributes/key.md) | - |
-| [payload](attributes/payload.md) | - |
-| [read_at](attributes/read_at.md) | - |
+| [key](attributes/key.md) | Kunci string unik pengidentifikasi snapshot bacaan ERP pada modul Warehouse. |
+| [payload](attributes/payload.md) | Data JSON berisi hasil pembacaan snapshot ERP yang dikodekan oleh `warehouse.snapshot_store`. |
+| [read_at](attributes/read_at.md) | Timestamp waktu pengambilan snapshot ERP dari sumbernya. |

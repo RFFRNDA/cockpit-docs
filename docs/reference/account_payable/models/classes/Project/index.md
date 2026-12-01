@@ -23,6 +23,6 @@ atau sinkron dari model proyek app lain di kemudian hari.
 
 | Attribute | Description |
 | :--- | :--- |
-| [code](attributes/code.md) | - |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
+| [code](attributes/code.md) | Kode unik identifikasi proyek pada kamus proyek `account_payable`. |
+| [name](attributes/name.md) | Nama atau keterangan proyek yang bersifat opsional. |
+| [objects](attributes/objects.md) | Manager bawaan `Project` yang menggunakan `GuardedQuerySet`. |

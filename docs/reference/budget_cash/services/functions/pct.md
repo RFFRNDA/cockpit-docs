@@ -1,5 +1,7 @@
 # pct
 
+Menghitung persentase `part` terhadap `whole` dengan pembulatan satu desimal, atau `None` jika `whole` nol.
+
 ## Definition
 
 - **Type:** Function

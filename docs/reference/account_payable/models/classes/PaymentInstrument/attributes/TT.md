@@ -1,5 +1,7 @@
 # TT
 
+Konstanta string `'TT'` untuk instrumen pembayaran telegraphic transfer.
+
 ## Definition
 
 - **Type:** Attribute

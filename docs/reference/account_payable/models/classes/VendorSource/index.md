@@ -23,6 +23,6 @@ entity, so their vendors are one: only the sync keeps them on one vendor, since 
 
 | Attribute | Description |
 | :--- | :--- |
-| [objects](attributes/objects.md) | - |
-| [partner](attributes/partner.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [objects](attributes/objects.md) | Manager bawaan `VendorSource` yang menggunakan `GuardedQuerySet`. |
+| [partner](attributes/partner.md) | Relasi one-to-one ke `ErpPartner` yang ditautkan ke vendor. |
+| [vendor](attributes/vendor.md) | Relasi foreign key ke `Vendor` pemilik partner ERP terkait. |

@@ -1,5 +1,7 @@
 # apply
 
+Menyaring queryset `APEntry` berdasarkan nama instrumen terpilih, termasuk nilai `'none'` untuk AP tanpa instrumen.
+
 ## Definition
 
 - **Type:** Method

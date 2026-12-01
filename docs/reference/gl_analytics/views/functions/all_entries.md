@@ -1,5 +1,7 @@
 # all_entries
 
+View GET untuk menampilkan seluruh entri `GLEntry` lengkap dengan pencarian kolom, filter rentang, pengurutan, dan paginasi.
+
 ## Definition
 
 - **Type:** Function

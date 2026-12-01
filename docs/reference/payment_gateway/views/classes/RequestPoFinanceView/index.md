@@ -1,5 +1,7 @@
 # RequestPoFinanceView
 
+View untuk memproses permintaan pengajuan pembiayaan Purchase Order baru oleh vendor.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class RequestPoFinanceView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi input nominal PO dan pengajuan, mencari Project serta CreditFacility opsional, lalu menyimpan PurchaseOrderFinance berstatus REQUESTED. |

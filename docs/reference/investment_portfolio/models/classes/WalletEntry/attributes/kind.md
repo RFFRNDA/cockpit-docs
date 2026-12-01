@@ -1,5 +1,7 @@
 # kind
 
+Jenis mutasi wallet berdasarkan `KIND_CHOICES`.
+
 ## Definition
 
 - **Type:** Attribute

@@ -23,10 +23,10 @@ rutenya sudah dipakai, tapi yang dikerjakannya bukan lagi menandai.
 
 | Attribute | Description |
 | :--- | :--- |
-| [izin](attributes/izin.md) | - |
+| [izin](attributes/izin.md) | Tuple scope izin kemampuan.ISSUER yang membatasi pengiriman instruksi pembayaran kewajiban ke kustodian. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memvalidasi status jadwal dan order, memastikan rekening tujuan investor terisi, memeriksa kecukupan dana tersedia escrow, lalu mengirim instruksi PEMBAYARAN ke kustodian dan menandai DIINSTRUKSIKAN. |

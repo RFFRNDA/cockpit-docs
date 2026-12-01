@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp waktu pembuatan profil investor secara otomatis.
+
 ## Definition
 
 - **Type:** Attribute

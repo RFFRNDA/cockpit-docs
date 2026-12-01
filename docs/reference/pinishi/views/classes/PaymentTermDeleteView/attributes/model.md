@@ -1,5 +1,7 @@
 # model
 
+Model target yang dihapus, yaitu `PaymentTerm`.
+
 ## Definition
 
 - **Type:** Attribute

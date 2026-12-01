@@ -1,5 +1,7 @@
 # milestone_item_delete
 
+View POST untuk menghapus satu `MilestoneProcessItem` dan memperbarui tampilan tab Milestones.
+
 ## Definition
 
 - **Type:** Function

@@ -1,5 +1,7 @@
 # post
 
+Memvalidasi RekeningTujuanForm milik investor aktif, menyimpan rekening tujuan bila valid, lalu mengarahkan kembali ke halaman portofolio dengan pesan status.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # objects
 
+Manager default `Customer` berbasis `GuardedQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

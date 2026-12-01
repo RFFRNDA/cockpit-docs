@@ -22,17 +22,17 @@ spellings the files use. Written by `vendor_matching.resolve_vendor` for every v
 
 | Attribute | Description |
 | :--- | :--- |
-| [key](attributes/key.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [key](attributes/key.md) | Kunci nama unik hasil normalisasi `document_key` untuk menemukan kembali vendor dari variasi penulisan nama. |
+| [vendor](attributes/vendor.md) | Relasi foreign key ke `Vendor` pemilik alias nama ini. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [clean](methods/clean.md) | - |
+| [clean](methods/clean.md) | Menormalisasi `key` dengan `document_key` dan menolak nilai yang tidak memuat huruf maupun angka. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `VendorAlias` untuk plural nama admin dan constraint `key` tidak boleh kosong. |

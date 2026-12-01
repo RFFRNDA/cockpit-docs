@@ -1,5 +1,7 @@
 # paid_count
 
+Jumlah `APEntry` berstatus paid milik vendor.
+
 ## Definition
 
 - **Type:** Attribute

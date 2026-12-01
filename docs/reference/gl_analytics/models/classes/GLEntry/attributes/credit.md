@@ -1,5 +1,7 @@
 # credit
 
+DecimalField nominal sisi kredit dalam IDR (default `0.0`).
+
 ## Definition
 
 - **Type:** Attribute

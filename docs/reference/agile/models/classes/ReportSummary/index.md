@@ -16,6 +16,6 @@ class ReportSummary
 
 | Attribute | Description |
 | :--- | :--- |
-| [period_end](attributes/period_end.md) | - |
-| [period_start](attributes/period_start.md) | - |
-| [person](attributes/person.md) | - |
+| [period_end](attributes/period_end.md) | Tanggal akhir periode ringkasan laporan kerja. |
+| [period_start](attributes/period_start.md) | Tanggal awal periode ringkasan laporan kerja. |
+| [person](attributes/person.md) | Relasi ke pengguna yang diringkas kinerjanya oleh agen AI. |

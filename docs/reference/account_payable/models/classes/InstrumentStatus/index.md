@@ -21,16 +21,16 @@ The list is Treasury's and still growing, so a lookup table rather than choices.
 
 | Attribute | Description |
 | :--- | :--- |
-| [name](attributes/name.md) | - |
+| [name](attributes/name.md) | Kode atau nama status unik dokumen LC/SKBDN dalam huruf kapital. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [named](methods/named.md) | - |
+| [named](methods/named.md) | Method kelas untuk mengambil atau membuat `InstrumentStatus` dari teks nama yang dipangkas dan diubah ke huruf kapital. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `InstrumentStatus` yang mengurutkan baris berdasarkan `name`. |

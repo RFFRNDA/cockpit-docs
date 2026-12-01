@@ -1,5 +1,7 @@
 # row
 
+Nomor baris 1-based asal masalah, atau None jika kendala berlaku untuk seluruh daftar.
+
 ## Definition
 
 - **Type:** Attribute

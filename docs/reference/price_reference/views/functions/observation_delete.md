@@ -1,5 +1,7 @@
 # observation_delete
 
+Endpoint POST yang memeriksa izin tulis, menghapus `PurchaseObservation` bertanda manual, dan menyegarkan `manual_count` komponen.
+
 ## Definition
 
 - **Type:** Function

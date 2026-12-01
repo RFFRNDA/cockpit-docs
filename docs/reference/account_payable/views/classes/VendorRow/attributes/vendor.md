@@ -1,5 +1,7 @@
 # vendor
 
+Instance `Vendor` yang ditampilkan oleh baris daftar vendor ini.
+
 ## Definition
 
 - **Type:** Attribute

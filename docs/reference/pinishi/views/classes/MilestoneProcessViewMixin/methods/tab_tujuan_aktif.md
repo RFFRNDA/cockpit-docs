@@ -1,5 +1,7 @@
 # tab_tujuan_aktif
 
+Mengembalikan tab `'milestones&milestone=<id>'` ketika objek ada, atau `'milestones'`.
+
 ## Definition
 
 - **Type:** Method

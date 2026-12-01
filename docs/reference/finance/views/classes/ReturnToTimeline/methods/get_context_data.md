@@ -1,5 +1,7 @@
 # get_context_data
 
+Menetapkan default `cancel_url` pada konteks template ke `get_success_url()`.
+
 ## Definition
 
 - **Type:** Method

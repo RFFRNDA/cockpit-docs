@@ -16,12 +16,12 @@ class PaymentBatchLine
 
 | Attribute | Description |
 | :--- | :--- |
-| [added_by](attributes/added_by.md) | - |
-| [batch](attributes/batch.md) | - |
-| [installment](attributes/installment.md) | - |
-| [objects](attributes/objects.md) | - |
-| [remark](attributes/remark.md) | - |
-| [REMARK_LENGTH](attributes/REMARK_LENGTH.md) | - |
+| [added_by](attributes/added_by.md) | Relasi opsional ke pengguna yang menambahkan baris installment ke draft proposal. |
+| [batch](attributes/batch.md) | Relasi foreign key ke `PaymentBatch` tempat baris ini diajukan. |
+| [installment](attributes/installment.md) | Relasi foreign key ke `Installment` yang tercakup dalam baris proposal. |
+| [objects](attributes/objects.md) | Manager bawaan `PaymentBatchLine` yang menggunakan `PaymentBatchLineQuerySet`. |
+| [remark](attributes/remark.md) | Catatan keterangan pengusul pada satu baris proposal yang diisi saat draft. |
+| [REMARK_LENGTH](attributes/REMARK_LENGTH.md) | Batas maksimum jumlah karakter (`500`) untuk catatan `remark` baris proposal. |
 
 ## Methods
 
@@ -35,4 +35,4 @@ class PaymentBatchLine
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `PaymentBatchLine` yang memaksa keunikan pasangan `batch` dan `installment`. |

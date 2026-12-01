@@ -21,16 +21,16 @@ Vendor, country and incoterm come from the PO the work group names; they stay em
 
 | Attribute | Description |
 | :--- | :--- |
-| [country](attributes/country.md) | - |
-| [days](attributes/days.md) | - |
-| [erp_id](attributes/erp_id.md) | - |
-| [incoterm](attributes/incoterm.md) | - |
-| [lead_class](attributes/lead_class.md) | - |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
-| [project_code](attributes/project_code.md) | - |
-| [swbs_group](attributes/swbs_group.md) | - |
-| [vendor](attributes/vendor.md) | - |
+| [country](attributes/country.md) | Nama negara asal vendor dari PO terkait, atau kosong jika PO tidak ditemukan. |
+| [days](attributes/days.md) | Durasi dalam hari dari tanggal PO hingga material tiba di PAL. |
+| [erp_id](attributes/erp_id.md) | ID baris Material Progress pada sistem ERP sumber. |
+| [incoterm](attributes/incoterm.md) | Kode incoterm dari PO terkait, atau kosong jika PO tidak ditemukan. |
+| [lead_class](attributes/lead_class.md) | Kelas lead time dari kedatangan work group ini sesuai `LeadClass`. |
+| [name](attributes/name.md) | Nama work group material sebagaimana tercatat di ERP. |
+| [objects](attributes/objects.md) | Manager model berbasis `GuardedQuerySet` untuk kueri `LeadTimeArrival`. |
+| [project_code](attributes/project_code.md) | Kode proyek kapal pemilik work group terkait. |
+| [swbs_group](attributes/swbs_group.md) | Nama akar simpul WBS pada IM4 yang menaungi work group ini. |
+| [vendor](attributes/vendor.md) | Nama vendor dari PO yang dirujuk work group, atau kosong jika tidak ditemukan. |
 
 ## Nested Classes
 

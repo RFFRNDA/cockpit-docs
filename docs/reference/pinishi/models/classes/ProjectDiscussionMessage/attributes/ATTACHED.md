@@ -1,5 +1,7 @@
 # ATTACHED
 
+Format teks penanda lampiran ('Lampiran {kinds}') saat pesan dikutip.
+
 ## Definition
 
 - **Type:** Attribute

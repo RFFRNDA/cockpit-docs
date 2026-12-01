@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form ProjectForm yang digunakan untuk membuat proyek.
+
 ## Definition
 
 - **Type:** Attribute

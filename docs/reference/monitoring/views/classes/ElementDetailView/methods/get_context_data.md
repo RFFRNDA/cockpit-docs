@@ -1,5 +1,7 @@
 # get_context_data
 
+Menginisialisasi lifecycle elemen lalu menyertakan `stages` dan `reports` ke dalam konteks template.
+
 ## Definition
 
 - **Type:** Method

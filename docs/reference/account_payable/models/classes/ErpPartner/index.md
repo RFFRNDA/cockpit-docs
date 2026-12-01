@@ -27,14 +27,14 @@ empty when ERP gave none that reads as one (`vendor_matching.clean_tax_number`).
 
 | Attribute | Description |
 | :--- | :--- |
-| [name](attributes/name.md) | - |
-| [objects](attributes/objects.md) | - |
-| [source_id](attributes/source_id.md) | - |
-| [synced_at](attributes/synced_at.md) | - |
-| [tax_number](attributes/tax_number.md) | - |
+| [name](attributes/name.md) | Nama partner ERP (`res_partner`) yang disinkronkan dan disimpan untuk tampilan. |
+| [objects](attributes/objects.md) | Manager bawaan `ErpPartner` yang menggunakan `GuardedQuerySet`. |
+| [source_id](attributes/source_id.md) | ID unik record `res_partner` pada sistem ERP. |
+| [synced_at](attributes/synced_at.md) | Timestamp pembaruan terakhir data partner ini oleh proses sync. |
+| [tax_number](attributes/tax_number.md) | Nomor NPWP partner hasil pembersihan (15 atau 16 digit), atau string kosong bila tidak valid. |
 
 ## Nested Classes
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `ErpPartner` yang menambahkan constraint format 15–16 digit angka atau kosong pada `tax_number`. |

@@ -1,5 +1,7 @@
 # kanban_issue_update
 
+View GET/POST untuk memperbarui data dan lampiran satu card Kanban menggunakan IssueForm.
+
 ## Definition
 
 - **Type:** Function

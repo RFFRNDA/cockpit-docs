@@ -1,5 +1,7 @@
 # model_name
 
+Nama model LLM yang digunakan untuk menghasilkan laporan AI.
+
 ## Definition
 
 - **Type:** Attribute

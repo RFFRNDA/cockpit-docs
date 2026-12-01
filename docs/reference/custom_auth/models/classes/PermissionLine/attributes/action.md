@@ -1,5 +1,7 @@
 # action
 
+Jenis aksi RBAC pada baris izin (view, add, change, delete, atau edit).
+
 ## Definition
 
 - **Type:** Attribute

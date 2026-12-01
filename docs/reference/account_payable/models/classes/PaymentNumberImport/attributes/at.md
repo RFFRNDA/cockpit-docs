@@ -1,5 +1,7 @@
 # at
 
+Timestamp saat impor daftar nomor pembayaran dicatat.
+
 ## Definition
 
 - **Type:** Attribute

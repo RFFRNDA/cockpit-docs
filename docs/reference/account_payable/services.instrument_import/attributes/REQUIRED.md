@@ -1,5 +1,7 @@
 # REQUIRED
 
+Tuple kolom yang wajib diisi pada setiap baris file impor serta form tambah/ubah AP LC dan SKBDN.
+
 ## Definition
 
 - **Type:** Attribute

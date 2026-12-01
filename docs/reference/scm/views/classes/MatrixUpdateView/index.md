@@ -1,5 +1,7 @@
 # MatrixUpdateView
 
+View endpoint untuk memperbarui atribut dan harga efektif pada `VendorCandidateMatrix`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class MatrixUpdateView
 
 | Method | Description |
 | :--- | :--- |
-| [post](methods/post.md) | - |
+| [post](methods/post.md) | Memperbarui lead time, MOQ, catatan, serta mencatat harga baru via `set_price` pada `VendorCandidateMatrix`. |

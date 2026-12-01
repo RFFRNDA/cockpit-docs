@@ -1,5 +1,7 @@
 # investment_round
 
+Relasi ForeignKey opsional ke `InvestmentRound` terkait dengan perilaku `SET_NULL` saat round dihapus.
+
 ## Definition
 
 - **Type:** Attribute

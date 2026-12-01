@@ -1,5 +1,7 @@
 # TaskDeleteView
 
+DeleteView untuk menghapus satu instance Task.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class TaskDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
+| [model](attributes/model.md) | Model Task yang dihapus oleh view ini. |

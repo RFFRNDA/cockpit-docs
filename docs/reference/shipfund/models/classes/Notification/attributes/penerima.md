@@ -1,5 +1,7 @@
 # penerima
 
+Relasi ForeignKey ke akun pengguna penerima notifikasi.
+
 ## Definition
 
 - **Type:** Attribute

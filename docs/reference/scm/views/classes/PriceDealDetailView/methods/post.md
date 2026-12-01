@@ -1,5 +1,7 @@
 # post
 
+Menyimpan pembaruan `PriceDealForm` dan membuat atau mengarahkan ke draft `PurchaseOrderIssue` bila deal disetujui yard.
+
 ## Definition
 
 - **Type:** Method

@@ -1,5 +1,7 @@
 # STATUS_CHOICES
 
+Daftar pilihan status pembayaran dividen (`PENDING`, `PAID`).
+
 ## Definition
 
 - **Type:** Attribute

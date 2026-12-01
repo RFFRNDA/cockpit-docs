@@ -1,5 +1,7 @@
 # reviewed_at
 
+Timestamp pencatatan verifikasi vendor.
+
 ## Definition
 
 - **Type:** Attribute

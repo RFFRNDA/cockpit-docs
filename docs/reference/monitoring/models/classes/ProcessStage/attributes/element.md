@@ -1,5 +1,7 @@
 # element
 
+FK ke `ShipElement` pemilik tahapan proses.
+
 ## Definition
 
 - **Type:** Attribute

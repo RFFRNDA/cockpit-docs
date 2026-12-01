@@ -1,5 +1,7 @@
 # confirmation
 
+Status konfirmasi milestone fabrikasi dari supplier.
+
 ## Definition
 
 - **Type:** Attribute

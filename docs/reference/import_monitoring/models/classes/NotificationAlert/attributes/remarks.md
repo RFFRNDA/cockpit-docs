@@ -1,5 +1,7 @@
 # remarks
 
+Isi pesan atau keterangan peristiwa pada log notifikasi.
+
 ## Definition
 
 - **Type:** Attribute

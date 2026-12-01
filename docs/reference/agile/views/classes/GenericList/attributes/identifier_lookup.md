@@ -1,5 +1,7 @@
 # identifier_lookup
 
+Tuple path lookup ORM yang digunakan kotak pencarian pada kolom identifier.
+
 ## Definition
 
 - **Type:** Attribute

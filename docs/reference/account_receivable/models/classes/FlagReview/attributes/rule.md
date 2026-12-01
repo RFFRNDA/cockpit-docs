@@ -1,5 +1,7 @@
 # rule
 
+CharField kunci aturan watchlist (`watchlist.RULES`) yang ditinjau.
+
 ## Definition
 
 - **Type:** Attribute

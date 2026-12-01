@@ -1,5 +1,7 @@
 # filled
 
+Jumlah node WBS yang telah mengisi kolom tersebut.
+
 ## Definition
 
 - **Type:** Attribute

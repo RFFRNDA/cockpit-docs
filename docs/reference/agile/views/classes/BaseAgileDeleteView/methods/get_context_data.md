@@ -1,5 +1,7 @@
 # get_context_data
 
+Menyertakan nama model dan nama rute daftar model terkait ke dalam konteks template.
+
 ## Definition
 
 - **Type:** Method

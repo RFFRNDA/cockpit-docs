@@ -35,14 +35,14 @@ app_label, which keeps it so today.
 
 | Attribute | Description |
 | :--- | :--- |
-| [app_label](attributes/app_label.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [model_name](attributes/model_name.md) | - |
-| [provider](attributes/provider.md) | - |
-| [report_id](attributes/report_id.md) | - |
-| [report_type](attributes/report_type.md) | - |
-| [status_summary](attributes/status_summary.md) | - |
-| [target_repr](attributes/target_repr.md) | - |
+| [app_label](attributes/app_label.md) | Label aplikasi Django asal laporan AI yang diindeks. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan laporan AI pada model asalnya yang diindeks. |
+| [model_name](attributes/model_name.md) | Nama model LLM yang menghasilkan laporan terindeks. |
+| [provider](attributes/provider.md) | Nama penyedia layanan LLM yang menghasilkan laporan terindeks. |
+| [report_id](attributes/report_id.md) | Primary key laporan pada tabel model laporan masing-masing aplikasi. |
+| [report_type](attributes/report_type.md) | Jenis laporan AI dengan nilai bawaan 'analysis'. |
+| [status_summary](attributes/status_summary.md) | Ringkasan teks status dari laporan AI yang diindeks. |
+| [target_repr](attributes/target_repr.md) | Representasi teks objek target yang dianalisis oleh laporan AI. |
 
 ## Methods
 
@@ -54,4 +54,4 @@ app_label, which keeps it so today.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi metadata AiReportIndex untuk pengurutan, index (app_label, report_type), serta constraint unik (app_label, report_type, report_id). |

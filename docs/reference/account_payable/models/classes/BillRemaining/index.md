@@ -31,5 +31,5 @@ until the next sync. A read time on this row, shown beside the line, removes it.
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [claim](attributes/claim.md) | - |
+| [amount](attributes/amount.md) | Nominal sisa tagihan vendor yang masih belum terbayar di ERP menurut `account_move.amount_residual`. |
+| [claim](attributes/claim.md) | Relasi one-to-one ke `APEntrySource` yang mewakili klaim tagihan vendor terkait. |

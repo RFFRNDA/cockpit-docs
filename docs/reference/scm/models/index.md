@@ -1,5 +1,7 @@
 # scm.models
 
+Model domain SCM yang mencakup katalog material, daftar vendor, matriks kandidat, tender/bidding, negosiasi harga, penerbitan PO, serta klasifikasi dan lead time work group dari ERP.
+
 ## Definition
 
 - **Type:** Module
@@ -34,5 +36,5 @@
 
 | Attribute | Description |
 | :--- | :--- |
-| [CLASS_SOCIETIES](attributes/CLASS_SOCIETIES.md) | - |
-| [CURRENCIES](attributes/CURRENCIES.md) | - |
+| [CLASS_SOCIETIES](attributes/CLASS_SOCIETIES.md) | Daftar kode badan klasifikasi maritim standar yang diinstal ke tabel `ClassSociety`. |
+| [CURRENCIES](attributes/CURRENCIES.md) | Daftar pilihan pasangan kode dan label mata uang yang ditawarkan saat membuat entri baru di SCM. |

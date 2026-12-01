@@ -1,5 +1,7 @@
 # number
 
+CharField nomor dokumen piutang dari ERP.
+
 ## Definition
 
 - **Type:** Attribute

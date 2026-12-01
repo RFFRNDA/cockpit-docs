@@ -1,5 +1,7 @@
 # HARI
 
+Pilihan satuan lead time dalam hari.
+
 ## Definition
 
 - **Type:** Attribute

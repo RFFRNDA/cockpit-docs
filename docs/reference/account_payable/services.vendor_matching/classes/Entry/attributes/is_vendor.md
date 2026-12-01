@@ -1,5 +1,7 @@
 # is_vendor
 
+Penanda boolean opsional untuk menimpa aturan deteksi nama PT/CV bila status vendor sudah diketahui pemanggil.
+
 ## Definition
 
 - **Type:** Attribute

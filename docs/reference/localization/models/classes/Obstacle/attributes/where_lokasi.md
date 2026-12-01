@@ -1,5 +1,7 @@
 # where_lokasi
 
+Lokasi terjadinya kendala (`Where`).
+
 ## Definition
 
 - **Type:** Attribute

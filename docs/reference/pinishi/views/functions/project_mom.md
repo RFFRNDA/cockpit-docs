@@ -1,5 +1,7 @@
 # project_mom
 
+View halaman MoM proyek yang menampilkan, mencari, menyaring format dokumen, serta menangani unggah `RelatedDocument` baru.
+
 ## Definition
 
 - **Type:** Function

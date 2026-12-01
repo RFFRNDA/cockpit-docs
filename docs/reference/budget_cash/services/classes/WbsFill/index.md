@@ -1,5 +1,7 @@
 # WbsFill
 
+Dataclass rekap keterisian seluruh kolom WBS (`fields`) terhadap total node (`total`).
+
 ## Definition
 
 - **Type:** Class
@@ -13,5 +15,5 @@ class WbsFill(total: int, fields: list[FieldFill])
 
 | Attribute | Description |
 | :--- | :--- |
-| [fields](attributes/fields.md) | - |
-| [total](attributes/total.md) | - |
+| [fields](attributes/fields.md) | Daftar objek `FieldFill` untuk tiap kolom WBS yang dievaluasi. |
+| [total](attributes/total.md) | Jumlah total node WBS pada kelompok yang dievaluasi. |

@@ -1,5 +1,7 @@
 # LONGEST_NUMBER
 
+Panjang karakter maksimum nomor dokumen mengikuti field `FacilityUsageDocument.number`.
+
 ## Definition
 
 - **Type:** Attribute

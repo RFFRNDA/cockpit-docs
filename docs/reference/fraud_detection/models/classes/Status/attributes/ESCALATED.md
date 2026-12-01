@@ -1,5 +1,7 @@
 # ESCALATED
 
+Pilihan status `'escalated'` saat kasus diteruskan ke Internal Audit.
+
 ## Definition
 
 - **Type:** Attribute

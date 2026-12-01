@@ -1,5 +1,7 @@
 # done
 
+Penanda boolean apakah item pekerjaan sudah berstatus selesai.
+
 ## Definition
 
 - **Type:** Attribute

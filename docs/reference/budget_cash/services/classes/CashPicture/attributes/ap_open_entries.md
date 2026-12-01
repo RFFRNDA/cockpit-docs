@@ -1,5 +1,7 @@
 # ap_open_entries
 
+Jumlah dokumen `APEntry` proyek yang masih terbuka.
+
 ## Definition
 
 - **Type:** Attribute

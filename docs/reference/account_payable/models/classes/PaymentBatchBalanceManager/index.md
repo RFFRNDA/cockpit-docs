@@ -1,5 +1,7 @@
 # PaymentBatchBalanceManager
 
+Manager kustom untuk `PaymentBatchBalance` yang selalu melakukan `select_related` pada mata uang, pencatat, dan sumber saldo.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class PaymentBatchBalanceManager
 
 | Method | Description |
 | :--- | :--- |
-| [get_queryset](methods/get_queryset.md) | - |
+| [get_queryset](methods/get_queryset.md) | Mengembalikan queryset `PaymentBatchBalance` yang telah digabungkan dengan relasi `balance__currency`, `balance__entered_by`, dan `balance__source`. |

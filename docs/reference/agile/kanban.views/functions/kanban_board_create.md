@@ -1,5 +1,7 @@
 # kanban_board_create
 
+View GET/POST untuk membuat papan Kanban baru baik melalui dialog modal maupun halaman form.
+
 ## Definition
 
 - **Type:** Function

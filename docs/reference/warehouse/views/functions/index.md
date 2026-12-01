@@ -10,5 +10,5 @@
 | [moves](moves.md) | Recent stock moves, of every project or of one (`project`), or the whole history of one holding: `project` with`for_material` (`links.holding_path`). |
 | [receipts](receipts.md) | Every receipt of a PO line since `review.lead_time_since`, with its PO, vendor, value, and how far its PO line is billed, of every project or of one (`project`). The totals are over the project's or the whole read's, as Stock's are. |
 | [review](review.md) | The state of PR and PO data in IM4, as counts, for review; no value here is estimated. |
-| [stock](stock.md) | - |
+| [stock](stock.md) | View GET yang merender halaman stok gudang (`warehouse/stock.html`) dari snapshot ERP tersimpan beserta filter proyek dan total stok. |
 | [transfer_text](transfer_text.md) | The transfers as tab-separated lines, ready to paste into a spreadsheet or a message. |

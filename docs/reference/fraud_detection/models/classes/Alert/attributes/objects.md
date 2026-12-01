@@ -1,5 +1,7 @@
 # objects
 
+Manager default `Alert` berbasis `AlertQuerySet`.
+
 ## Definition
 
 - **Type:** Attribute

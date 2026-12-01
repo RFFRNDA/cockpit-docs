@@ -1,5 +1,7 @@
 # vac
 
+Variance at Completion proyek yang dihitung dari selisih `cb - eac`.
+
 ## Definition
 
 - **Type:** Attribute

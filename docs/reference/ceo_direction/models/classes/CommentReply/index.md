@@ -1,5 +1,7 @@
 # CommentReply
 
+Model balasan terhadap satu CeoComment.
+
 ## Definition
 
 - **Type:** Class
@@ -14,8 +16,8 @@ class CommentReply
 
 | Attribute | Description |
 | :--- | :--- |
-| [author](attributes/author.md) | - |
-| [ceo_comment](attributes/ceo_comment.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [reply](attributes/reply.md) | - |
-| [updated_at](attributes/updated_at.md) | - |
+| [author](attributes/author.md) | Relasi ke pengguna yang menulis balasan komentar. |
+| [ceo_comment](attributes/ceo_comment.md) | Relasi ke CeoComment yang dibalas. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan balasan yang diisi otomatis saat dibuat. |
+| [reply](attributes/reply.md) | Isi teks balasan komentar. |
+| [updated_at](attributes/updated_at.md) | Waktu pembaruan terakhir balasan yang diperbarui otomatis saat disimpan. |

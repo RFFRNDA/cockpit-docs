@@ -1,5 +1,7 @@
 # Epic
 
+Model pengelompokan tema kerja besar dalam satu Project Scrum yang menaungi beberapa UserStory.
+
 ## Definition
 
 - **Type:** Class
@@ -14,10 +16,10 @@ class Epic
 
 | Attribute | Description |
 | :--- | :--- |
-| [color_code](attributes/color_code.md) | - |
-| [project](attributes/project.md) | - |
-| [summary](attributes/summary.md) | - |
-| [title](attributes/title.md) | - |
+| [color_code](attributes/color_code.md) | Kode warna hex untuk tag tampilan epic dengan bawaan #3B82F6. |
+| [project](attributes/project.md) | Relasi ke Project Scrum pemilik epic. |
+| [summary](attributes/summary.md) | Ringkasan deskriptif mengenai tema atau cakupan epic. |
+| [title](attributes/title.md) | Judul epic. |
 
 ## Methods
 

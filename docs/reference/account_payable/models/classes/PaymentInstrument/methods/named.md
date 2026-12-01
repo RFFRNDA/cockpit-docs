@@ -1,5 +1,7 @@
 # named
 
+Method kelas untuk mencari atau membuat `PaymentInstrument` dari ejaan kanonik nama instrumen.
+
 ## Definition
 
 - **Type:** Method

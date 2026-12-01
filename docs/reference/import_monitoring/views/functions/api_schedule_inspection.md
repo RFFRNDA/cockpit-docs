@@ -1,5 +1,7 @@
 # api_schedule_inspection
 
+Endpoint POST untuk mencatat `NotificationAlert` penjadwalan inspeksi QC atas sebuah PO.
+
 ## Definition
 
 - **Type:** Function

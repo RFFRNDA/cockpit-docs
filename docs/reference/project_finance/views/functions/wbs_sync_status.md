@@ -1,5 +1,7 @@
 # wbs_sync_status
 
+View JSON yang mengembalikan status terkini proses penarikan WBS dari ERP via `erp_run.status_view`.
+
 ## Definition
 
 - **Type:** Function

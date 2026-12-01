@@ -1,5 +1,7 @@
 # secretary.models
 
+Mendefinisikan model ChatSession dan Exchange untuk mencatat sesi percakapan serta riwayat tanya-jawab Secretary di portal modul maupun WhatsApp.
+
 ## Definition
 
 - **Type:** Module

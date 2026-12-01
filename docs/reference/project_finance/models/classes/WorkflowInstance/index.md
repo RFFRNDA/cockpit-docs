@@ -16,6 +16,6 @@ class WorkflowInstance
 
 | Attribute | Description |
 | :--- | :--- |
-| [cost_item](attributes/cost_item.md) | - |
-| [started_at](attributes/started_at.md) | - |
-| [workflow](attributes/workflow.md) | - |
+| [cost_item](attributes/cost_item.md) | OneToOneField (`CASCADE`) ke `CostItem` yang menjalankan alur workflow ini. |
+| [started_at](attributes/started_at.md) | DateTimeField (`auto_now_add=True`) waktu dimulainya instance workflow. |
+| [workflow](attributes/workflow.md) | ForeignKey (`PROTECT`) ke `WorkflowTemplate` yang diacu instance ini. |

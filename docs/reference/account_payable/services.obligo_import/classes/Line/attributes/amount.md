@@ -1,5 +1,7 @@
 # amount
 
+Nominal Tagihan bertipe `Decimal` hasil parsing baris Obligo, atau None bila kosong.
+
 ## Definition
 
 - **Type:** Attribute

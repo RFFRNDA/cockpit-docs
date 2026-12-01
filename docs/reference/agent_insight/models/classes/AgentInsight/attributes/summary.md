@@ -1,5 +1,7 @@
 # summary
 
+Ringkasan teks utama dari insight agent.
+
 ## Definition
 
 - **Type:** Attribute

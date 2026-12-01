@@ -1,5 +1,7 @@
 # uom_name
 
+Satuan stok standar komponen di gudang atau katalog ERP.
+
 ## Definition
 
 - **Type:** Attribute

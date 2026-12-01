@@ -1,5 +1,7 @@
 # target_date
 
+Tanggal target penyelesaian permintaan BoD.
+
 ## Definition
 
 - **Type:** Attribute

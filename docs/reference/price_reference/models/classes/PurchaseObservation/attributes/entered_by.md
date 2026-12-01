@@ -1,5 +1,7 @@
 # entered_by
 
+Relasi ForeignKey opsional ke pengguna yang menginput harga manual.
+
 ## Definition
 
 - **Type:** Attribute

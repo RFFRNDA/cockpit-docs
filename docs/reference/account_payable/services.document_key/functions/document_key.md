@@ -1,5 +1,7 @@
 # document_key
 
+Menormalisasi nomor dokumen atau nama menjadi huruf kecil dan angka saja dengan menghapus seluruh karakter non-alfanumerik.
+
 ## Definition
 
 - **Type:** Function

@@ -25,12 +25,12 @@ menerima satu pun.
 
 | Attribute | Description |
 | :--- | :--- |
-| [pattern_name](attributes/pattern_name.md) | - |
-| [permanent](attributes/permanent.md) | - |
-| [query_string](attributes/query_string.md) | - |
+| [pattern_name](attributes/pattern_name.md) | Nama rute URL tujuan pengalihan ke daftar center (`'finance:center_list'`). |
+| [permanent](attributes/permanent.md) | Penanda bahwa redirect ke daftar center bersifat sementara (`False`). |
+| [query_string](attributes/query_string.md) | Penanda agar query string permintaan lama tidak diteruskan saat redirect (`False`). |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [get_redirect_url](methods/get_redirect_url.md) | - |
+| [get_redirect_url](methods/get_redirect_url.md) | Mengembalikan URL `finance:center_list` via `super().get_redirect_url()` tanpa meneruskan kwarg URL. |

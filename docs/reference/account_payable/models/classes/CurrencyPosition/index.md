@@ -20,7 +20,7 @@ class CurrencyPosition
 
 | Attribute | Description |
 | :--- | :--- |
-| [approved](attributes/approved.md) | - |
-| [balance](attributes/balance.md) | - |
+| [approved](attributes/approved.md) | Total nominal yang disetujui pada kolom proposal dalam satuan mata uang `symbol`. |
+| [balance](attributes/balance.md) | Sisa kas yang tersedia pada mata uang `symbol` setelah dikurangi persetujuan tunai, atau None bila proposal tidak bertumpu pada saldo kas. |
 | [prefix](attributes/prefix.md) | How a screen writes the currency before an amount: `Rp` for rupiah, else the symbol. |
-| [symbol](attributes/symbol.md) | - |
+| [symbol](attributes/symbol.md) | Kode simbol mata uang dari posisi kas proposal tersebut. |

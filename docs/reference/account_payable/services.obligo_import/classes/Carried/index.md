@@ -16,7 +16,7 @@ class Carried
 
 | Attribute | Description |
 | :--- | :--- |
-| [amount](attributes/amount.md) | - |
-| [disbursed_on](attributes/disbursed_on.md) | - |
-| [due_date](attributes/due_date.md) | - |
-| [vendor_id](attributes/vendor_id.md) | - |
+| [amount](attributes/amount.md) | Nominal Tagihan yang diwarisi dari baris BTD sama pada daftar Obligo sebelumnya. |
+| [disbursed_on](attributes/disbursed_on.md) | Tanggal pencairan yang diwarisi dari baris BTD sama pada daftar Obligo sebelumnya. |
+| [due_date](attributes/due_date.md) | Tanggal jatuh tempo yang diwarisi dari baris BTD sama pada daftar Obligo sebelumnya. |
+| [vendor_id](attributes/vendor_id.md) | ID vendor yang diwarisi dari baris BTD sama pada daftar Obligo sebelumnya. |

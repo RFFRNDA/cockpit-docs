@@ -1,5 +1,7 @@
 # delete_workflow_node
 
+Endpoint POST JSON untuk menghapus satu `WorkflowNode` beserta tugasnya sambil mengosongkan referensi pada `CostItem` dan `EVMSnapshot`.
+
 ## Definition
 
 - **Type:** Function

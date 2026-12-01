@@ -1,5 +1,7 @@
 # proposal
 
+Relasi ForeignKey ke VotingProposal yang diberi suara.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # project
 
+FK ke `Project` yang dianalisis.
+
 ## Definition
 
 - **Type:** Attribute

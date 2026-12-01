@@ -1,5 +1,7 @@
 # overcommitted
 
+Property boolean yang bernilai `True` jika nilai `headroom` negatif.
+
 ## Definition
 
 - **Type:** Attribute

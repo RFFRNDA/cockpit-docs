@@ -1,5 +1,7 @@
 # form_class
 
+Kelas form komentar aktivitas (`PurchasingActivityCommentForm`).
+
 ## Definition
 
 - **Type:** Attribute

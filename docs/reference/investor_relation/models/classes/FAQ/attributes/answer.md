@@ -1,5 +1,7 @@
 # answer
 
+Teks jawaban atas pertanyaan FAQ.
+
 ## Definition
 
 - **Type:** Attribute

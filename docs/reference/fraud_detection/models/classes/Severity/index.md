@@ -1,5 +1,7 @@
 # Severity
 
+Kelas `TextChoices` tingkat keparahan risiko temuan Fraud (`HIGH`, `MEDIUM`, `LOW`).
+
 ## Definition
 
 - **Type:** Class
@@ -14,6 +16,6 @@ class Severity
 
 | Attribute | Description |
 | :--- | :--- |
-| [HIGH](attributes/HIGH.md) | - |
-| [LOW](attributes/LOW.md) | - |
-| [MEDIUM](attributes/MEDIUM.md) | - |
+| [HIGH](attributes/HIGH.md) | Pilihan tingkat keparahan risiko tinggi (`'high'`, label `'Tinggi'`). |
+| [LOW](attributes/LOW.md) | Pilihan tingkat keparahan risiko rendah (`'low'`, label `'Rendah'`). |
+| [MEDIUM](attributes/MEDIUM.md) | Pilihan tingkat keparahan risiko sedang (`'medium'`, label `'Sedang'`). |

@@ -1,5 +1,7 @@
 # PurchaseOrderIssueDetailView
 
+View untuk melengkapi dan menerbitkan dokumen `PurchaseOrderIssue`.
+
 ## Definition
 
 - **Type:** Class
@@ -14,5 +16,5 @@ class PurchaseOrderIssueDetailView
 
 | Method | Description |
 | :--- | :--- |
-| [get](methods/get.md) | - |
-| [post](methods/post.md) | - |
+| [get](methods/get.md) | Menampilkan `PurchaseOrderIssueForm` untuk objek PO terkait pada template `scm/po_issue.html`. |
+| [post](methods/post.md) | Menyimpan `PurchaseOrderIssueForm` dan memicu `generate_po_pdf` jika status PO adalah `'ISSUED'` atau `'ACKNOWLEDGED'`. |

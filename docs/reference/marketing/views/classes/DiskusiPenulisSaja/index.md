@@ -16,10 +16,10 @@ class DiskusiPenulisSaja
 
 | Attribute | Description |
 | :--- | :--- |
-| [model](attributes/model.md) | - |
+| [model](attributes/model.md) | Menentukan model ProjectDiscussionMessage yang dibatasi akses ubah/hapusnya hanya untuk penulis. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [url_project](methods/url_project.md) | - |
+| [url_project](methods/url_project.md) | Mengembalikan URL tab diskusi proyek tujuan melalui helper url_diskusi. |

@@ -1,5 +1,7 @@
 # update_workflow_node
 
+Endpoint POST JSON untuk menyunting atribut `WorkflowNode` dan tanggal tugasnya lalu mengembalikan daftar milestone terbaru.
+
 ## Definition
 
 - **Type:** Function

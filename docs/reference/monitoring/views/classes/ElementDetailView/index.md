@@ -1,5 +1,7 @@
 # ElementDetailView
 
+View detail `ShipElement` yang menampilkan tahapan lifecycle dan riwayat laporan progresnya.
+
 ## Definition
 
 - **Type:** Class
@@ -14,12 +16,12 @@ class ElementDetailView
 
 | Attribute | Description |
 | :--- | :--- |
-| [context_object_name](attributes/context_object_name.md) | - |
-| [model](attributes/model.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [context_object_name](attributes/context_object_name.md) | Nama variabel konteks template untuk objek elemen ('element'). |
+| [model](attributes/model.md) | Model target yang ditampilkan, yaitu `ShipElement`. |
+| [template_name](attributes/template_name.md) | Template halaman detail elemen ('monitoring/element_detail.html'). |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [get_context_data](methods/get_context_data.md) | - |
+| [get_context_data](methods/get_context_data.md) | Menginisialisasi lifecycle elemen lalu menyertakan `stages` dan `reports` ke dalam konteks template. |

@@ -1,5 +1,7 @@
 # izin
 
+Tuple scope izin kemampuan.CAMPAIGNS yang membatasi perencanaan tahap milestone.
+
 ## Definition
 
 - **Type:** Attribute

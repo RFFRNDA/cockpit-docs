@@ -1,5 +1,7 @@
 # MoM
 
+Model Minutes of Meeting (MoM) yang mencatat judul, tanggal, lokasi, dan peserta rapat proyek Marketing.
+
 ## Definition
 
 - **Type:** Class
@@ -14,10 +16,10 @@ class MoM
 
 | Attribute | Description |
 | :--- | :--- |
-| [attendance](attributes/attendance.md) | - |
-| [created_at](attributes/created_at.md) | - |
-| [date](attributes/date.md) | - |
-| [location](attributes/location.md) | - |
-| [project](attributes/project.md) | - |
-| [title](attributes/title.md) | - |
-| [updated_at](attributes/updated_at.md) | - |
+| [attendance](attributes/attendance.md) | Daftar teks peserta yang hadir dalam rapat. |
+| [created_at](attributes/created_at.md) | Waktu pembuatan catatan MoM secara otomatis. |
+| [date](attributes/date.md) | Tanggal pelaksanaan rapat. |
+| [location](attributes/location.md) | Lokasi pelaksanaan rapat. |
+| [project](attributes/project.md) | Relasi opsional ke Project terkait MoM. |
+| [title](attributes/title.md) | Judul rapat pada MoM. |
+| [updated_at](attributes/updated_at.md) | Waktu pembaruan terakhir catatan MoM secara otomatis. |

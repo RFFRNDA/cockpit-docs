@@ -24,14 +24,14 @@ sudah menuliskan halaman itu di parameter `next`.
 
 | Attribute | Description |
 | :--- | :--- |
-| [canvas](attributes/canvas.md) | - |
-| [template_name](attributes/template_name.md) | - |
+| [canvas](attributes/canvas.md) | Flag boolean yang menentukan apakah tampilan merender pohon modul penuh (canvas) alih-alih intent bar. |
+| [template_name](attributes/template_name.md) | Nama template HTML (landing.html) yang dirender oleh LandingView. |
 
 ## Methods
 
 | Method | Description |
 | :--- | :--- |
-| [get](methods/get.md) | - |
-| [get_context_data](methods/get_context_data.md) | - |
-| [post](methods/post.md) | - |
+| [get](methods/get.md) | Menangani permintaan GET dengan mengalihkan pengunjung tanpa sesi ke halaman login apabila canvas bernilai True. |
+| [get_context_data](methods/get_context_data.md) | Menyusun context halaman depan berisi statistik ShipElement dan StrategicDirection, daftar proyek lokalisasi, status SSO, next_url, serta data navigasi bagi pengguna terautentikasi. |
+| [post](methods/post.md) | Memproses POST logout (termasuk logout SSO Keycloak) atau autentikasi kredensial username dan password yang diteruskan ke two_factor_views.begin. |
 | [tujuan_setelah_login](methods/tujuan_setelah_login.md) | `tujuan` kalau ia masih halaman di host ini, kalau tidak halaman depan. |

@@ -1,5 +1,7 @@
 # activity
 
+FK ke `PurchasingActivity` yang dikomentari.
+
 ## Definition
 
 - **Type:** Attribute

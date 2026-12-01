@@ -1,5 +1,7 @@
 # start_date
 
+Tanggal dimulainya periode pemungutan suara proposal.
+
 ## Definition
 
 - **Type:** Attribute

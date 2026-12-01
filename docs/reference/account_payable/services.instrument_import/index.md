@@ -32,7 +32,7 @@ rows already went in.
 
 | Class | Description |
 | :--- | :--- |
-| [ImportResult](classes/ImportResult/index.md) | - |
+| [ImportResult](classes/ImportResult/index.md) | Dataclass turunan `TableResult` yang mencatat jumlah AP baru, diperbarui, dan tidak berubah dari impor LC/SKBDN. |
 
 ## Functions
 
@@ -50,8 +50,8 @@ rows already went in.
 
 | Attribute | Description |
 | :--- | :--- |
-| [DECIDED_FIELDS](attributes/DECIDED_FIELDS.md) | - |
-| [OPTIONAL_HEADER](attributes/OPTIONAL_HEADER.md) | - |
-| [REQUIRED](attributes/REQUIRED.md) | - |
-| [TEMPLATE_HEADER](attributes/TEMPLATE_HEADER.md) | - |
-| [TREASURY_HEADERS](attributes/TREASURY_HEADERS.md) | - |
+| [DECIDED_FIELDS](attributes/DECIDED_FIELDS.md) | Set nama field (`'amount'`, `'currency'`) yang tidak boleh diubah apabila AP sudah masuk ke proposal yang diajukan atau final. |
+| [OPTIONAL_HEADER](attributes/OPTIONAL_HEADER.md) | Tuple kolom opsional (`('Due Date',)`) yang boleh dihilangkan dari header file Excel impor instrumen. |
+| [REQUIRED](attributes/REQUIRED.md) | Tuple kolom yang wajib diisi pada setiap baris file impor serta form tambah/ubah AP LC dan SKBDN. |
+| [TEMPLATE_HEADER](attributes/TEMPLATE_HEADER.md) | Daftar delapan nama kolom standar pada template Excel impor AP LC dan SKBDN. |
+| [TREASURY_HEADERS](attributes/TREASURY_HEADERS.md) | Pemetaan nama kolom alternatif dari sheet internal Treasury ke nama kolom `TEMPLATE_HEADER`. |

@@ -1,5 +1,7 @@
 # title
 
+Judul ringkas User Story.
+
 ## Definition
 
 - **Type:** Attribute

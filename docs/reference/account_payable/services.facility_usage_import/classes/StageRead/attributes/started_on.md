@@ -1,5 +1,7 @@
 # started_on
 
+Tanggal mulai tahap UPAS dari kolom `Tanggal mulai UPAS`.
+
 ## Definition
 
 - **Type:** Attribute

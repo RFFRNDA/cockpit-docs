@@ -1,5 +1,7 @@
 # action_slug
 
+Slug nama aksi non-terjemahan dari ACTION_SLUG untuk membentuk kelas CSS badge pada tampilan log.
+
 ## Definition
 
 - **Type:** Attribute

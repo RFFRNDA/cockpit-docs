@@ -1,5 +1,7 @@
 # document
 
+Relasi foreign key ke `FacilityUsageDocument` induk dari tahap UPAS ini.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # to_cursor
 
+Nilai kursor akhir yang dicapai pada penarikan feed.
+
 ## Definition
 
 - **Type:** Attribute

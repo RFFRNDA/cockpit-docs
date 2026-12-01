@@ -1,5 +1,7 @@
 # created_at
 
+Timestamp saat catatan pembayaran manual ini dibuat.
+
 ## Definition
 
 - **Type:** Attribute

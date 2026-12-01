@@ -1,5 +1,7 @@
 # assess_staff
 
+Menampilkan dan memproses formulir penilaian per kriteria serta penetapan final_grade bagi seorang Staff dengan validasi kuota grade.
+
 ## Definition
 
 - **Type:** Function

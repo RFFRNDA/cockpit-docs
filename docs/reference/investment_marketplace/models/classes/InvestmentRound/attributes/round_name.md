@@ -1,5 +1,7 @@
 # round_name
 
+Nama tranche atau round pendanaan.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # Currency
 
+Model master mata uang dengan method pencarian nama dan konversi ke IDR maupun antar mata uang.
+
 ## Definition
 
 - **Type:** Class
@@ -15,10 +17,10 @@ class Currency
 | Attribute | Description |
 | :--- | :--- |
 | [latest_conversion](attributes/latest_conversion.md) | The rate of the latest date; of that date's rates, the one ERP gave (`CurrencyConverter.erp_first`). |
-| [latest_value_to_idr](attributes/latest_value_to_idr.md) | - |
-| [objects](attributes/objects.md) | - |
-| [remark](attributes/remark.md) | - |
-| [symbol](attributes/symbol.md) | - |
+| [latest_value_to_idr](attributes/latest_value_to_idr.md) | Property yang mengembalikan angka kurs ke IDR dari `latest_conversion`, atau `None` jika belum ada kurs. |
+| [objects](attributes/objects.md) | Manager default `Currency` berbasis `GuardedQuerySet`. |
+| [remark](attributes/remark.md) | TextField opsional catatan atau keterangan tambahan untuk mata uang. |
+| [symbol](attributes/symbol.md) | CharField unik kode simbol mata uang (maksimal 10 karakter). |
 
 ## Methods
 
@@ -34,4 +36,4 @@ class Currency
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `Currency` yang mempertahankan nama tabel database `finance_currency`. |

@@ -1,5 +1,7 @@
 # workflow
 
+ForeignKey (`CASCADE`) ke `WorkflowTemplate` pemilik node ini.
+
 ## Definition
 
 - **Type:** Attribute

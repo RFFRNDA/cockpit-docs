@@ -1,5 +1,7 @@
 # score
 
+Skor kemiripan Dice antar-trigram kedua nama vendor dalam bentuk `Fraction`.
+
 ## Definition
 
 - **Type:** Attribute

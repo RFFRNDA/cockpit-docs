@@ -1,5 +1,7 @@
 # post
 
+Memvalidasi teks pertanyaan dari POST, menyimpan baris `ProjectQA` dengan investor simulasi saat ini, dan mengalihkan kembali ke halaman detail campaign.
+
 ## Definition
 
 - **Type:** Method

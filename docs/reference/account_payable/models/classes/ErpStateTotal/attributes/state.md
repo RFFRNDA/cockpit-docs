@@ -1,5 +1,7 @@
 # state
 
+Nilai string status pembayaran ERP yang diringkas.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # model
 
+Menentukan model BodRequest untuk view pembuatan.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # kind
 
+Kode jenis peristiwa proposal (`REVIEW_STARTED`, `REVIEW_RETURNED`, atau `SUBMITTED`).
+
 ## Definition
 
 - **Type:** Attribute

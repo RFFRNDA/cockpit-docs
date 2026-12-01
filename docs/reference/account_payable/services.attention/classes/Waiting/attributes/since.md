@@ -1,5 +1,7 @@
 # since
 
+Timestamp mulai item menunggu perhatian berdasarkan waktu penahanan, perubahan ERP, atau pencatatan daftar.
+
 ## Definition
 
 - **Type:** Attribute

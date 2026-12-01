@@ -1,5 +1,7 @@
 # actual_cost
 
+DecimalField opsional biaya aktual kumulatif (AC) hingga `snapshot_date`.
+
 ## Definition
 
 - **Type:** Attribute

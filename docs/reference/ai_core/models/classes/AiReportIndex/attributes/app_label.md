@@ -1,5 +1,7 @@
 # app_label
 
+Label aplikasi Django asal laporan AI yang diindeks.
+
 ## Definition
 
 - **Type:** Attribute

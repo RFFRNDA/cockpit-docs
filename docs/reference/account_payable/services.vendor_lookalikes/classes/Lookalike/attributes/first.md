@@ -1,5 +1,7 @@
 # first
 
+UUID vendor pertama (ID lebih kecil) pada pasangan nama mirip.
+
 ## Definition
 
 - **Type:** Attribute

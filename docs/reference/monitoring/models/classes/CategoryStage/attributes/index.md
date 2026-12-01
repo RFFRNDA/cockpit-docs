@@ -2,6 +2,6 @@
 
 | Attribute | Annotation | Description |
 | :--- | :--- | :--- |
-| [category](category.md) | - | - |
-| [order](order.md) | - | - |
-| [stage_name](stage_name.md) | - | - |
+| [category](category.md) | - | FK ke `Category` pemilik tahap proses ini. |
+| [order](order.md) | - | Urutan langkah tahap di dalam kategori. |
+| [stage_name](stage_name.md) | - | Nama tahapan proses pada kategori. |

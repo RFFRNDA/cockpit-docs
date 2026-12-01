@@ -21,11 +21,11 @@ tally used to be: who cast those votes was never recorded.
 
 | Attribute | Description |
 | :--- | :--- |
-| [cast_at](attributes/cast_at.md) | - |
-| [choice](attributes/choice.md) | - |
-| [CHOICES](attributes/CHOICES.md) | - |
-| [proposal](attributes/proposal.md) | - |
-| [voter](attributes/voter.md) | - |
+| [cast_at](attributes/cast_at.md) | Waktu pemberian suara yang dicatat otomatis. |
+| [choice](attributes/choice.md) | Pilihan suara yang diberikan sesuai daftar pada CHOICES. |
+| [CHOICES](attributes/CHOICES.md) | Daftar pilihan suara voting yaitu 'yes', 'no', dan 'abstain'. |
+| [proposal](attributes/proposal.md) | Relasi ForeignKey ke VotingProposal yang diberi suara. |
+| [voter](attributes/voter.md) | Relasi ForeignKey opsional ke akun pemilih dengan batasan unik satu suara per proposal bila voter terisi. |
 
 ## Nested Classes
 

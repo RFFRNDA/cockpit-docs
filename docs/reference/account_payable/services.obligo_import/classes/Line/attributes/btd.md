@@ -1,5 +1,7 @@
 # btd
 
+Nomor BTD hasil parsing dan normalisasi baris Obligo.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # remaining
 
+Total sisa batas limit gabungan dari seluruh fasilitas yang berhasil dihitung, atau None bila tidak ada yang terhitung.
+
 ## Definition
 
 - **Type:** Attribute

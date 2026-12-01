@@ -1,5 +1,7 @@
 # po
 
+Kode atau nomor unik Purchase Order.
+
 ## Definition
 
 - **Type:** Attribute

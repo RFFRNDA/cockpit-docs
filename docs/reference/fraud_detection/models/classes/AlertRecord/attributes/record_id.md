@@ -1,5 +1,7 @@
 # record_id
 
+CharField ID baris sumber bukti dalam bentuk string.
+
 ## Definition
 
 - **Type:** Attribute

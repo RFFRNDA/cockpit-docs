@@ -1,5 +1,7 @@
 # status
 
+CharField status pembukuan entri GL (default `'Posted'`).
+
 ## Definition
 
 - **Type:** Attribute

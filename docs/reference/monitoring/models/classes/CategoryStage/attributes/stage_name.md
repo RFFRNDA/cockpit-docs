@@ -1,5 +1,7 @@
 # stage_name
 
+Nama tahapan proses pada kategori.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # supplier
 
+Relasi ForeignKey ke `Supplier` penyedia PO ini.
+
 ## Definition
 
 - **Type:** Attribute

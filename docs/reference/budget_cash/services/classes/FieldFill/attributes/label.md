@@ -1,5 +1,7 @@
 # label
 
+Label tampilan kolom WBS dalam bahasa Indonesia.
+
 ## Definition
 
 - **Type:** Attribute

@@ -1,5 +1,7 @@
 # ObstacleCommentDeleteView
 
+View berbasis DeleteView dan ObstacleCommentPenulisSaja untuk menghapus komentar diskusi kendala milik penulis sendiri.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class ObstacleCommentDeleteView
 
 | Attribute | Description |
 | :--- | :--- |
-| [template_name](attributes/template_name.md) | - |
+| [template_name](attributes/template_name.md) | Menentukan template konfirmasi penghapusan 'marketing/generic_confirm_delete.html'. |

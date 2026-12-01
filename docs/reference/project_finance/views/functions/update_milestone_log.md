@@ -1,5 +1,7 @@
 # update_milestone_log
 
+Endpoint POST JSON untuk memperbarui `planned_finish` dan `actual_finish` pada `WorkflowTask` serta menyinkronkan `CostItem.actual_step`.
+
 ## Definition
 
 - **Type:** Function

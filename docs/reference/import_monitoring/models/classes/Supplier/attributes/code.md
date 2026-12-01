@@ -1,5 +1,7 @@
 # code
 
+Kode identitas unik untuk supplier impor.
+
 ## Definition
 
 - **Type:** Attribute

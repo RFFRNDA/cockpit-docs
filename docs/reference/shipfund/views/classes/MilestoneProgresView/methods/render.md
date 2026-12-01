@@ -1,5 +1,7 @@
 # render
 
+Mengembalikan TemplateResponse berisi milestone, campaign, MilestoneProgresForm, DocumentForm, dan flag izin pengelola bukti.
+
 ## Definition
 
 - **Type:** Method

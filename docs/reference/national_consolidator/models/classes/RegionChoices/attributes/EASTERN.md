@@ -1,5 +1,7 @@
 # EASTERN
 
+Konstanta pilihan wilayah untuk Wilayah Timur (Eastern Region).
+
 ## Definition
 
 - **Type:** Attribute

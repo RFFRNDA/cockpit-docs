@@ -1,5 +1,7 @@
 # name
 
+CharField nama template workflow.
+
 ## Definition
 
 - **Type:** Attribute

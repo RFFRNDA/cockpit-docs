@@ -1,5 +1,7 @@
 # vendor
 
+Relasi foreign key ke `Vendor` pemilik alias nama ini.
+
 ## Definition
 
 - **Type:** Attribute

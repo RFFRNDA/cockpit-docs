@@ -3,13 +3,13 @@
 | Class | Description |
 | :--- | :--- |
 | [CampaignCancelView](CampaignCancelView/index.md) | Admin membatalkan campaign, dan dana investornya diinstruksikan pulang. |
-| [CampaignCreateView](CampaignCreateView/index.md) | - |
-| [CampaignDetailView](CampaignDetailView/index.md) | - |
+| [CampaignCreateView](CampaignCreateView/index.md) | Turunan CampaignFormView untuk membuat campaign pendanaan baru beserta skema imbal hasil dan rekening escrow-nya. |
+| [CampaignDetailView](CampaignDetailView/index.md) | DetailView untuk menampilkan halaman detail satu campaign beserta simulasi skenario imbal hasil, jadwal, milestone, pencairan, dan dokumennya. |
 | [CampaignFormView](CampaignFormView/index.md) | Menerbitkan campaign, atau menyuntingnya. |
 | [CampaignReviewView](CampaignReviewView/index.md) | Admin menyetujui atau menolak satu campaign. |
 | [CampaignSubmitView](CampaignSubmitView/index.md) | Project owner mengajukan campaign draft ke meja admin. |
-| [CampaignUpdateView](CampaignUpdateView/index.md) | - |
-| [CatalogView](CatalogView/index.md) | - |
+| [CampaignUpdateView](CampaignUpdateView/index.md) | Turunan CampaignFormView untuk menyunting data campaign dan skema imbal hasil yang sudah ada. |
+| [CatalogView](CatalogView/index.md) | ListView untuk menampilkan katalog penawaran campaign yang sudah lolos peninjauan beserta ringkasan pendanaan dan filter tipe skema. |
 | [DisbursementApproveView](DisbursementApproveView/index.md) | Admin menyetujui satu pengajuan pencairan. |
 | [DisbursementCreateView](DisbursementCreateView/index.md) | Mengajukan pencairan dana atas satu milestone yang sudah lolos. |
 | [DisbursementRejectView](DisbursementRejectView/index.md) | Admin rejects one disbursement request, with a required reason. |

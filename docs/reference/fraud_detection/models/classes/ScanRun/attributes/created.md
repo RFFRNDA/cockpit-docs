@@ -1,5 +1,7 @@
 # created
 
+PositiveIntegerField jumlah alert baru yang dibuat selama satu kali pemindaian.
+
 ## Definition
 
 - **Type:** Attribute

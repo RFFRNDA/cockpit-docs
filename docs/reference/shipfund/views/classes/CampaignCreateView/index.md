@@ -1,5 +1,7 @@
 # CampaignCreateView
 
+Turunan CampaignFormView untuk membuat campaign pendanaan baru beserta skema imbal hasil dan rekening escrow-nya.
+
 ## Definition
 
 - **Type:** Class
@@ -14,4 +16,4 @@ class CampaignCreateView
 
 | Attribute | Description |
 | :--- | :--- |
-| [judul_halaman](attributes/judul_halaman.md) | - |
+| [judul_halaman](attributes/judul_halaman.md) | Judul halaman 'New Campaign' yang dirender pada formulir pembuatan campaign baru. |

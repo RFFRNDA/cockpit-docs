@@ -1,5 +1,7 @@
 # approved_amount
 
+Nominal pembiayaan invoice yang disetujui dari fasilitas kredit.
+
 ## Definition
 
 - **Type:** Attribute

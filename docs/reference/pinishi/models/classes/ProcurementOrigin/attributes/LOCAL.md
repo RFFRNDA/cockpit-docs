@@ -1,5 +1,7 @@
 # LOCAL
 
+Pilihan asal pengadaan dalam negeri (`Lokal`).
+
 ## Definition
 
 - **Type:** Attribute

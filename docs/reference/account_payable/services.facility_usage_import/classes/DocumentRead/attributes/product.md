@@ -1,5 +1,7 @@
 # product
 
+Nama produk instrumen dalam bentuk kanonik (`PaymentInstrument.canonical`) dari kolom `Produk`.
+
 ## Definition
 
 - **Type:** Attribute

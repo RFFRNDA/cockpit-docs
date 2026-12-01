@@ -25,19 +25,19 @@ cell is in, not when it was written.
 
 | Attribute | Description |
 | :--- | :--- |
-| [APPROVAL](attributes/APPROVAL.md) | - |
-| [approved](attributes/approved.md) | - |
-| [audit_prefetch](attributes/audit_prefetch.md) | - |
+| [APPROVAL](attributes/APPROVAL.md) | Konstanta tahap (`'approval'`) untuk keputusan pada fase persetujuan setelah proposal diajukan. |
+| [approved](attributes/approved.md) | Nilai boolean keputusan pada sel approval matrix (`True` untuk setuju, `False` untuk tolak). |
+| [audit_prefetch](attributes/audit_prefetch.md) | Tuple relasi (`line__installment__ap_entry`, `decided_by`) yang di-prefetch oleh `audit.batch` sebelum penghapusan massal. |
 | [carried](attributes/carried.md) | Is this a suggestion from her own earlier answer, not from what the others answered? |
-| [decided_at](attributes/decided_at.md) | - |
-| [decided_by](attributes/decided_by.md) | - |
-| [line](attributes/line.md) | - |
-| [objects](attributes/objects.md) | - |
-| [remark](attributes/remark.md) | - |
-| [REVIEW](attributes/REVIEW.md) | - |
-| [stage](attributes/stage.md) | - |
-| [STAGE_CHOICES](attributes/STAGE_CHOICES.md) | - |
-| [suggested](attributes/suggested.md) | - |
+| [decided_at](attributes/decided_at.md) | Timestamp pembaruan terakhir atas jawaban pada sel ini. |
+| [decided_by](attributes/decided_by.md) | Relasi foreign key ke pengguna yang memberikan keputusan pada sel ini. |
+| [line](attributes/line.md) | Relasi foreign key ke `PaymentBatchLine` yang dinilai. |
+| [objects](attributes/objects.md) | Manager bawaan `LineDecision` yang menggunakan `LineDecisionQuerySet`. |
+| [remark](attributes/remark.md) | Catatan penjelasan opsional dari penilai atas keputusan pada baris ini. |
+| [REVIEW](attributes/REVIEW.md) | Konstanta tahap (`'review'`) untuk keputusan pada fase review Treasury. |
+| [stage](attributes/stage.md) | Tahap keputusan (`REVIEW` atau `APPROVAL`) tempat sel ini berada. |
+| [STAGE_CHOICES](attributes/STAGE_CHOICES.md) | Daftar pilihan tuple `(kode, label)` untuk field `stage`. |
+| [suggested](attributes/suggested.md) | Penanda sumber jawaban saran yang tidak disimpan (`'agreed'`, `'earlier'`, atau string kosong untuk sel tersimpan). |
 | [verdict](attributes/verdict.md) | 'approved' or 'rejected': the word the matrix and its PDF give the answer. |
 
 ## Methods
@@ -50,4 +50,4 @@ cell is in, not when it was written.
 
 | Class | Description |
 | :--- | :--- |
-| `Meta` | - |
+| `Meta` | Konfigurasi model `LineDecision` yang menjamin keunikan kombinasi `line`, `decided_by`, dan `stage`. |
