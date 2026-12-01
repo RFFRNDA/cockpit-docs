@@ -51,7 +51,7 @@ Proyek Django `ship_monitor` terdiri dari sekumpulan *Django app* yang masing-ma
 | [`warehouse`](../../reference/warehouse/index.md) | Pengelolaan gudang dan stok material |
 | [`hcm_system`](../../reference/hcm_system/index.md) | Struktur organisasi *Superordinate–Subordinate*, kriteria kinerja, dan penilaian karyawan (`Staff`, `Assessment`) |
 | [`marketing`](../../reference/marketing/index.md) | Pemantauan aktivitas pemasaran dan laporan *Board of Directors* |
-| [`mro`](../../reference/mro/index.md) | *Maintenance, Repair, and Overhaul* |
+| `mro` | *Maintenance, Repair, and Overhaul* |
 | [`agile`](../../reference/agile/index.md) | Papan kerja, *sprint/kanban*, dan sinkronisasi *task* dengan GitLab |
 
 ## 5. AI, Dokumen & Integrasi
