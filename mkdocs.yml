@@ -46,12 +46,36 @@ markdown_extensions:
       permalink: true
   - pymdownx.highlight:
       anchor_linenums: true
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - tables
 
 nav:
-  - User Manual:
-      - Beranda: index.md
-      - Getting Started: getting-started.md
+  - Developer Manual:
+      - index.md
+      - Get Started:
+          - developer-manual/get-started/index.md
+          - Apa itu Cockpit?: developer-manual/get-started/what-is-cockpit.md
+          - Arsitektur & Modul: developer-manual/get-started/architecture.md
+      - Setup & Installation:
+          - developer-manual/setup/index.md
+          - Prasyarat & Clone: developer-manual/setup/prerequisites-and-clone.md
+          - Instalasi Dependency & Environment: developer-manual/setup/installation.md
+          - Menjalankan Aplikasi Lokal: developer-manual/setup/running-locally.md
+      - Deployment:
+          - developer-manual/deployment/index.md
+          - Panduan Deployment: developer-manual/deployment/overview.md
+      - Aturan Kerja & Kontribusi:
+          - developer-manual/guidelines/index.md
+          - Struktur Branch & Worktree: developer-manual/guidelines/branches-and-worktree.md
+          - Aturan Commit & PR: developer-manual/guidelines/commit-and-pr.md
+          - Aturan Penulisan Kode: developer-manual/guidelines/coding-standards.md
+          - Panduan Kontribusi Dokumentasi: developer-manual/guidelines/contributing-docs.md
   - Scripting API:
     - reference/index.md
     - Inti & Autentikasi:
